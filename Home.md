@@ -1,6 +1,6 @@
-# Welcome to the SoarOTX wiki!
+Currently, only FrSky Taranis QX7, X9D, and X9D+ transmitters are supported.
 
-Currently, there are two programs available:
+There are two different programs available:
 
 *  [F3K](https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program) for DLG hand launch gliders.
 
