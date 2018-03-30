@@ -1,4 +1,4 @@
-Currently, only FrSky Taranis QX7, X9D, and X9D+ transmitters are supported.
+So far, FrSky Taranis QX7, X9D, and X9D+ transmitters are supported.
 
 There are two different programs available:
 
