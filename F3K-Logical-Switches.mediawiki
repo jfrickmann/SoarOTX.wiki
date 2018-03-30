@@ -1,5 +1,4 @@
-=Logical Switches=
-
+__NOTOC__
 ==Switch assignment==
 
 {| class="prettytable"
