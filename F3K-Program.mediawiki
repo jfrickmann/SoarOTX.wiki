@@ -1,5 +1,3 @@
-=Overview=
-
 This program provides the following features:
 
 * Timing and score keeping for all of the official FAI F3K tasks.
@@ -14,6 +12,4 @@ This program provides the following features:
 * Mixes for snap flap, flap-to-elevator, aileron differential, and aileron-to-rudder can easily be adjusted with trim buttons.
 * Flaperon travel can be adjusted on five-point curves, and the curves can be easily adjusted with the aileron trim button at each of the five points, to get perfect alignment of the flaperons.
 * Channels can easily be moved around, and servo directions, centering, and end points set with the channel configurator.
-
-
 
