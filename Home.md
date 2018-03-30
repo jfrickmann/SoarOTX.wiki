@@ -1,3 +1,3 @@
 Welcome to the SoarOTX wiki!
-Currently, there are two programs available; one for F3K hand launch gliders, and one for F5J electric gliders.
+Currently, there are two programs available; [one for F3K hand launch gliders](https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program), and one for F5J electric gliders.
 
