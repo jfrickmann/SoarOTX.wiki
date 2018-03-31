@@ -25,8 +25,6 @@ Now that the receiver is bound, and telemetry has been set up, it is time to div
 
 The first sub menu is the Channel Configurator. The small black triangles show the current servo positions. Use ± or Rotary to select a channel. Press ENTER to edit. Use ± or Rotary to select what to edit for the channel. Press ENTER again to edit (selection is blinking). The following items can be edited.
 
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
-
 # Channel number. This moves the channel up or down on the list. 
 # Servo direction.
 # The entire servo interval. This keeps the center point in the middle between min. and max. and moves all three points up or down. If necessary, the interval is scaled to avoid exceeding ±125%.
@@ -36,6 +34,8 @@ The first sub menu is the Channel Configurator. The small black triangles show t
 # Maximum point.
 
 Press EXIT when you are done.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
 
 The second menu is for aligning the 5-point output curves for flaperon servos between the left and right sides. Use the throttle stick to move between the five points, and aileron trim to align the flaperons at each point.
 
