@@ -515,9 +515,9 @@ Disable aileron and camber for these two adjustment functions.
 
 =Mixers=
 
-{| class="prettytable"
+{| class="prettytable" 
 |-
-||
+|
 
 CH1:Rudd 
 
