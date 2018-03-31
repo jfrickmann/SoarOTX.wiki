@@ -512,3 +512,154 @@ L41 OR L42
 Disable aileron and camber for these two adjustment functions.
 
 |}
+
+=Mixers=
+
+{| class="prettytable"
+|-
+||
+
+CH1:Rudd 
+
+|
+
+I1:Rudd Weight(+100%)<br>
++= I3:Aile Weight(+GV3:AiR) NoTrim [AilRud]
+
+|
+
+Rudder.
+
+|-
+|
+CH2:Elev 
+
+|
+
+I2:Elev Weight(+100%)<br>
++= CH26:Brake Weight(-GV5:BkE) Offset(GV5:BkE) Curve(CV3:BrF) [BrkEle]
+
+|
+
+Elevator.
+
+|-
+|
+CH3:Left 
+
+|
+
+I3:Aile Weight(+GV1:Ail) Switch(&#33;L44) Diff(-GV4:Dif)<br>
++= CH32:Flap Weight(-100%)
+
+|
+
+Left flaperon.
+
+|-
+|
+CH4:Right 
+
+|
+
+I3:Aile Weight(+GV1:Ail) Switch(&#33;L44) Diff(GV4:Dif)<br>
++= CH32:Flap Weight(+100%)
+
+|
+
+Right flaperon.
+
+|-
+|
+CH26:Brake 
+
+|
+
+I4:Brk Weight(+100%) Curve(CV6:DB)<br>
+:= MAX Weight(+100%) Switch(L22) [BrakeOff]
+
+|
+
+Air brake input.
+
+|-
+|
+CH27:SnpFlp 
+
+|
+
+I5:CbPS Weight(+100%) Offset(-GV6:Snp) [Cbr-Snp]<br>
+*= I2:Elev Weight(+100%) NoTrim Curve(CV4:Snp)
+
+|
+
+Snap-flap, compensated for camber preset.
+
+|-
+|
+CH28:Camber 
+
+|
+
+I6:Cmb Weight(+GV7:Cmb) Flight modes(Cruise, Speed, Float) 
+Offset(-GV7:Cmb) Curve(CV6:DB) [Slider]<br>
++= I5:CbPS Weight(+100%)<br>
++= CH27:SnpFlp Weight(+100%) Diff(-100%)
+
+|
+
+Camber from slider (if enabled), flight mode preset (throttle trim), and snap-flap.
+
+|-
+|
+CH29:Flap 
+
+|
+
+CH26:Brake Weight(+GV2:Brk) Curve(CV3:BrF)<br>
++= MAX Weight(+GV2:Brk) Offset(-100%) [Offset]<br>
++= CH28:Camber Weight(+100%) Switch(&#33;L42)
+
+|
+
+Flap movement from air brake and camber.
+
+|-
+|
+CH30:AbsAil 
+
+|
+
+I3:Aile Weight(+GV1:Ail) NoTrim Curve(CV5:Abs)
+
+|
+
+Absolute aileron deflection.
+
+|-
+|
+CH31:DnExc 
+
+|
+
+CH29:Flap Weight(+100%) Offset(100%)<br>
++= CH30:AbsAil Weight(-100%) Diff(GV4:Dif) [AilDown]
+
+|
+
+Amount that total flaperon down travel exceeds -100%.
+
+|-
+|
+CH32:Flap 
+
+|
+
+CH29:Flap Weight(+100%)<br>
++= CH31:DnExc Weight(-100%) Switch(&#33;L42) Diff(100%) [BmpUp]<br>
+:= I7:Aln Weight(+100%) Switch(L41) [Align]
+
+|
+
+Flap movement, bumped up if necessary, to allow aileron travel.
+| }
