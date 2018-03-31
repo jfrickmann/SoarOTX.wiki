@@ -36,7 +36,7 @@ The program uses receiver battery voltage, altitude, and flight mode (FM) intern
 {| class="prettytable"
 |-
 |
-'''Do not delete these three sensors! If you did it anyway, please read the section “If you deleted the telemetry sensors” later in this document.'''
+'''Do not delete these three sensors! If you did it anyway, please read the section [https://github.com/jfrickmann/SoarOTX/wiki/Installation/#if-you-deleted-the-telemetry-sensors If you deleted the telemetry sensors] later in this document'''
 |}
 
 Dive into the TELEMETRY menu and select “Discover new sensors”. Then set the sources for “RBat” and “Alti” to the actual sensors.
@@ -56,3 +56,16 @@ Also  set Source under Variometer to “VSpd” (find it below sensors in the TE
 Enable logging for the relevant parameters (e.g. “RSSI”, and possibly “VSpd”).
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryLogging.png]]
+
+=If you deleted the telemetry sensors=
+
+If you accidentally deleted the three telemetry sensors that were set up in the program, then you will need to recreate them.
+
+“Rbat” is a calculated sensor. Set “RxBt” or “A1” as the first source. It is used the following places: L09, L10, SF4 by the F3K program, and L11, L12, SF8 by the F5J program. 
+
+“Alti” is also a calculated sensor. Set “Alt” as the first source if you have an altimeter, and check Auto Offset. It is used in SF6, SF7 (Alti+), SF8 by the F3K program, and in SF12, SF14, SF15 (Alti+) by the F5J program. 
+
+“Rbat” and “Alti” are also used in the Top Bar under the DISPLAY menu.
+
+“FM” is a custom sensor, and it must have Id 5050. Check Logs at the bottom of the screen. Otherwise, the graphing screen may not properly identify the individual flights. The FM sensor is updated by the function script <nowiki>JFutil.lu</nowiki>a.
+
