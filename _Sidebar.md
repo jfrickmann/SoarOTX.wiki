@@ -1,4 +1,4 @@
-[Welcome to the SoarOTX wiki!](https://github.com/jfrickmann/SoarOTX/wiki/Home)
+[Home](https://github.com/jfrickmann/SoarOTX/wiki/Home)
 
 [F3K Program](https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program)
 
