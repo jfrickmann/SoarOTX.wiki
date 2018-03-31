@@ -1,3 +1,5 @@
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg]]
+
 So far, FrSky Taranis QX7, X9D, and X9D+ transmitters are supported.
 
 There are two different programs available:
@@ -6,4 +8,4 @@ There are two different programs available:
 
 *  [F5J](https://github.com/jfrickmann/SoarOTX/wiki/F5J-Program) for  electric gliders.
 
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg]]
+Please see the [Installation instructions](https://github.com/jfrickmann/SoarOTX/wiki/Installation).
