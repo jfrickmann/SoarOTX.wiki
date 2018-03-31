@@ -1,7 +1,13 @@
-=Firmware=
+{| class="prettytable"
+|-
+|
 '''Sometimes, the telemetry menus crash the first time they are opened. Just cycle power on your radio, and it should work then. Lua errors do not affect control of the plane. '''
 
 '''If the problem persists, then it is probably because the “luac” option was not selected before downloading the firmware and flashing the radio, as described below.'''
+
+|}
+
+=Firmware=
 
 First of all, your transmitter must be updated to firmware version 2.2, and have the “lua” and “luac” build option checked. Open Companion, go to Settings, and check “lua” and “luac”:
 
@@ -25,7 +31,13 @@ Finally, copy the radio program from the Zip file over to your radio:
 
 The program uses receiver battery voltage, altitude, and flight mode (FM) internally. In order to avoid that things get messed up when you configure the sensors for your plane, I have created the calculated sensors “RBat”, “Alti”, and “FM”. 
 
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetrySensors.png]]
+
+{| class="prettytable"
+|-
+|
 '''Do not delete these three sensors! If you did it anyway, please read the section “If you deleted the telemetry sensors” later in this document.'''
+|}
 
 Dive into the TELEMETRY menu and select “Discover new sensors”. Then set the sources for “RBat” and “Alti” to the actual sensors.
 
@@ -33,8 +45,14 @@ Edit the “RBat” sensor, and set Source 1 to “RxBt” (or “A1” in some 
 
 If you need to change the battery voltage warning threshold, then do so in logical switch line L09.
 
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryRBat.png]]
+
 If you have an altimeter, then edit the “Alti” sensor, and set Source 1 to “Alt”.
 
 Also  set Source under Variometer to “VSpd” (find it below sensors in the TELEMETRY menu).
 
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryAlti.png]]
+
 Enable logging for the relevant parameters (e.g. “RSSI”, and possibly “VSpd”).
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryLogging.png]]
