@@ -576,7 +576,7 @@ CH26:Brake
 |
 
 I4:Brk Weight(+100%) Curve(CV6:DB)<br>
-:= MAX Weight(+100%) Switch(L22) [BrakeOff]
+&#58;= MAX Weight(+100%) Switch(L22) [BrakeOff]
 
 |
 
@@ -589,7 +589,7 @@ CH27:SnpFlp
 |
 
 I5:CbPS Weight(+100%) Offset(-GV6:Snp) [Cbr-Snp]<br>
-*= I2:Elev Weight(+100%) NoTrim Curve(CV4:Snp)
+&#42;= I2:Elev Weight(+100%) NoTrim Curve(CV4:Snp)
 
 |
 
@@ -651,15 +651,16 @@ Amount that total flaperon down travel exceeds -100%.
 
 |-
 |
+
 CH32:Flap 
 
 |
 
 CH29:Flap Weight(+100%)<br>
 += CH31:DnExc Weight(-100%) Switch(&#33;L42) Diff(100%) [BmpUp]<br>
-:= I7:Aln Weight(+100%) Switch(L41) [Align]
+&#58;= I7:Aln Weight(+100%) Switch(L41) [Align]
 
 |
 
 Flap movement, bumped up if necessary, to allow aileron travel.
-| }
+|}
