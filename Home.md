@@ -6,4 +6,4 @@ There are two different programs available:
 
 *  [F5J](https://github.com/jfrickmann/SoarOTX/wiki/F5J-Program) for  electric gliders.
 
-![](https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg)
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg]]
