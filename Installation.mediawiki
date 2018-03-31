@@ -20,7 +20,7 @@ Then click Download and Check for Updates. Save the firmware, and click Write Fi
 
 Next, copy the files from the SCRIPTS and IMAGES folders over to your radio’s SD card. Drag the entire folders over, and merge the files into the existing folders on your radio’s SD card. If prompted, select overwrite existing files.
 
-Finally, copy the radio program from the Zip file over to your radio:
+Finally, copy the radio program over to your radio:
 
 * Open file .OTX for the right transmitter in Companion.
 * Read models and settings from your own radio.
