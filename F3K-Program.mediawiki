@@ -35,6 +35,7 @@ The first sub menu is the Channel Configurator. The small black triangles show t
 
 Press EXIT when you are done.
 
+
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
 
 The second menu is for aligning the 5-point output curves for flaperon servos between the left and right sides. Use the throttle stick to move between the five points, and aileron trim to align the flaperons at each point.
