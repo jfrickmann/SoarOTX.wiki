@@ -1,0 +1,36 @@
+'''Sometimes, the telemetry menus crash the first time they are opened. Just cycle power on your radio, and it should work then. Lua errors do not affect control of the plane. '''
+
+'''If the problem persists, then it is probably because the “luac” option was not selected before downloading the firmware and flashing the radio, as described below.'''
+
+First of all, your transmitter must be updated to firmware version 2.2, and have the “lua” and “luac” build option checked. Open Companion, go to Settings, and check “lua” and “luac”:
+
+![](https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/FirmwareBuildOptions.png)
+
+Then click Download and Check for Updates. Save the firmware, and click Write Firmware to Radio.
+
+Next, copy the files from the SCRIPTS and IMAGES folders over to your radio’s SD card. Drag the entire folders over, and merge the files into the existing folders on your radio’s SD card. If prompted, select overwrite existing files.
+
+Finally, copy the radio program from the Zip file over to your radio:
+
+* Open file .OTX for the right transmitter in Companion.
+* Read models and settings from your own radio.
+* Drag the “JF Fxx” model over to your own radio’s file.
+* Write models and settings to the radio from your own file.
+
+=Telemetry setup=
+
+The program uses receiver battery voltage, altitude, and flight mode (FM) internally. In order to avoid that things get messed up when you configure the sensors for your plane, I have created the calculated sensors “RBat”, “Alti”, and “FM”. 
+
+'''Do not delete these three sensors! If you did it anyway, please read the section “If you deleted the telemetry sensors” later in this document.'''
+
+Dive into the TELEMETRY menu and select “Discover new sensors”. Then set the sources for “RBat” and “Alti” to the actual sensors.
+
+Edit the “RBat” sensor, and set Source 1 to “RxBt” (or “A1” in some cases).
+
+If you need to change the battery voltage warning threshold, then do so in logical switch line L09.
+
+If you have an altimeter, then edit the “Alti” sensor, and set Source 1 to “Alt”.
+
+Also  set Source under Variometer to “VSpd” (find it below sensors in the TELEMETRY menu).
+
+Enable logging for the relevant parameters (e.g. “RSSI”, and possibly “VSpd”).
