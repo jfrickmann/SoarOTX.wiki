@@ -55,7 +55,7 @@ If you want additional camber on a slider, then set it up under Input 6: Cmb, by
 
 Hold the launch switch F when you throw the plane, to activate the Launch flight mode, Flaps are hereby disabled, and the radio yells “Flaps up” if the throttle stick is not pushed forward. Re-enable flaps, and make the radio shut up, by moving the throttle stick all the way forward again. This feature helps you come in for a quick relaunch without having to worry about flaps being down during the launch.
 
-After the launch switch is released, the Zoom flight mode takes over. The plane should be trimmed for a nice straight climb-out in this mode. When you move the right stick to push over for level flight, the Zoom mode is ended.
+After the launch switch is released, the Zoom flight mode takes over. The plane should be trimmed for a nice straight climb-out in this mode. When you move the right stick to push over for level flight, then Zoom mode is ended, and the selected gliding flight mode is activated.
 
 When gliding, the three flight modes Float, Cruise, and Speed can be selected with switch B. Camber and elevator can be trimmed for each flight mode individually.
 
