@@ -16,13 +16,13 @@ First of all, your transmitter must be updated to firmware version 2.2, and have
 
 Then click Download and Check for Updates. Save the firmware, and click Write Firmware to Radio.
 
-=Model .OTX file and SD card files=
+=Model .otx file and SD card files=
 
 Next, copy the files from the SCRIPTS and IMAGES folders over to your radio’s SD card. Drag the entire folders over, and merge the files into the existing folders on your radio’s SD card. If prompted, select overwrite existing files.
 
 Finally, copy the radio program over to your radio:
 
-* Open file .OTX for the right transmitter in Companion.
+* Open the .otx file for your transmitter in Companion.
 * Read models and settings from your own radio.
 * Drag the “JF Fxx” model over to your own radio’s file.
 * Write models and settings to the radio from your own file.
