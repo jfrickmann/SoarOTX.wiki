@@ -60,7 +60,7 @@ The motor has to be armed before starting it. Arm the motor by moving switch C u
 
 When the motor is running, a power-to-elevator mix is active. More power gives more down elevator. This mix can be adjusted with the elevator trim while the motor is running.
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 '''Be careful with the power-to-elevator mix! Too much could make the model dive into the ground under full power after launching.'''
@@ -83,7 +83,7 @@ After motor run and KAPOW, the air brake is disabled, and the radio yells “Fla
 
 If you have an altimeter sensor connected to your receiver, then the program can report your start height and the current altitude. The altimeter is reset every time you arm the motor. The start height is reported 10 sec. after motor stop, when switch A is either up or down. The variometer sound is turned on, when switch A is down. The current altitude is reported when switch H is pulled down and switch A is either up or down.
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 '''When flying contests, you are not allowed to have altitude feedback, hence, switch A should be centered during contests. '''
@@ -115,7 +115,7 @@ Notice that individual flights are identified by time gaps and by the flight mod
 
 ==Switch assignment==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L1
@@ -211,7 +211,7 @@ Switch for announcing current altitude every 15 sec.
 |}
 ==Battery voltage alarm==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L11
@@ -255,7 +255,7 @@ Take a 25 sec. break before repeating the alarm.
 |}
 ==Motor control==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L16
@@ -373,7 +373,7 @@ LUA1a = Tmr is on, and motor is armed: reset the altimeter.
 |}
 ==KAPOW==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L28
@@ -397,7 +397,7 @@ L29
 |}
 ==Disable air brake==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L31
@@ -441,7 +441,7 @@ L34
 |}
 ==Altitude announcement==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L36
@@ -485,7 +485,7 @@ Announce launch altitude.
 |}
 ==Data logging==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L41
@@ -519,7 +519,7 @@ Slow data logging.
 |}
 ==Flight timer==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L45
@@ -563,7 +563,7 @@ Flight timer running.
 |}
 ==Adjustment modes==
 
-{| class="prettytable"
+{| class="wikitable"
 |-
 |
 L50
@@ -617,8 +617,7 @@ Disable aileron and camber for these two adjustment functions.
 |}
 
 =Mixers=
-{| class="prettytable"
-|-
+{| class="wikitable"
 |
 CH1:Rudd 
 |
