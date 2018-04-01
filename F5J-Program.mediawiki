@@ -71,7 +71,7 @@ You can adjust camber preset with throttle trim as for other flight modes, but t
 
 The power response is defined by Curve 9: Mot. I have set it to jump from 75% up to 100% just before the throttle stick is all the way forward. I have done this to avoid “almost full” power, as this can burn out the ESC on hard pressed systems. You can, of course, edit Curve 9 to your own liking.
 
-The motor is stopped by pulling switch F again. If the motor needs to be restarted, then switch C must be moved back to the center position, and then up again to arm, and then switch F must be pulled and released.
+The motor is stopped by pulling switch F again, or it stops automatically after 30 sec. If the motor needs to be restarted, then switch C must be moved back to the center position, and then up again to arm, and then switch F must be pulled and released.
 
 When gliding, the three flight modes Float, Cruise, and Speed can be selected with switch B. Camber and elevator can be trimmed for each flight mode individually.
 
