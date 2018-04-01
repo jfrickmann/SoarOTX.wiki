@@ -32,7 +32,7 @@ The first sub menu is the Channel Configurator. The small black triangles show t
 # Center point.
 # Maximum point.
 
-Press EXIT when you are done.
+Press EXIT when you are done.<br><br>
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
 
