@@ -110,3 +110,508 @@ Data for the current model on the same day is shown. If you want to look at yest
 Notice that individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then check that the FM sensor is working correctly, and that its data is being recorded.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jgraph.png]]
+
+=Logical switches=
+
+==Switch assignment==
+
+{| class="prettytable"
+|-
+|
+L1
+
+|
+&#33;SA- AND L48
+
+|
+Switch allowing altitude announcement 
+
+(should be off during contests).
+
+|-
+|
+L2
+
+|
+SA↓ AND ----
+
+|
+Variometer switch.
+
+|-
+|
+L3
+
+|
+SB↑ AND ----
+
+|
+Switch for speed flight mode.
+
+|-
+|
+L4
+
+|
+SB↓ AND ----
+
+|
+Switch for float flight mode.
+
+|-
+|
+L5
+
+|
+SC↑ AND ----
+
+|
+Arming switch.
+
+|-
+|
+L6
+
+|
+SC↓ AND &#33;FM1
+
+|
+Switch enabling KAPOW mode.
+
+|-
+|
+L7
+
+|
+&#33;SD- AND ----
+
+|
+Data logging switch.
+
+|-
+|
+L8
+
+|
+SF↓ AND ----
+
+|
+Trigger switch (controls motor and timer).
+
+|-
+|
+L9
+
+|
+SH↓ AND L01
+
+|
+Switch for announcing current altitude every 15 sec.
+
+|}
+==Battery voltage alarm==
+
+{| class="prettytable"
+|-
+|
+L11
+
+|
+TELE1:RBat &lt; 5
+
+|
+Low voltage alarm threshold for receiver battery.
+
+|-
+|
+L12
+
+|
+TELE1:RBat &gt; 0
+
+|
+Battery voltage sensor connected (don’t alarm all the time&#33;)
+
+|-
+|
+L13
+
+|
+( L11 AND L12 ) AND &#33;L14
+
+|
+Battery low voltage alarm.
+
+|-
+|
+L14
+
+|
+Sticky(L13, ----) Duration(25s) Delay(0.1s)
+
+|
+Take a 25 sec. break before repeating the alarm.
+
+|}
+==Motor control==
+
+{| class="prettytable"
+|-
+|
+L16
+
+|
+&#33;L08 AND &#33;L20
+
+|
+Trigger switch not pulled and motor off; allow arming.
+
+|-
+|
+L17
+
+|
+( Edge(&#33;<nowiki>L05, [0:0]) ) AND L16</nowiki>
+
+|
+Arm the motor.
+
+|-
+|
+L18
+
+|
+Sticky(L17, L21)
+
+|
+Motor armed.
+
+|-
+|
+L19
+
+|
+<nowiki>( Edge(L08, [0:0]) ) AND L18</nowiki>
+
+|
+Start the motor.
+
+|-
+|
+L20
+
+|
+Sticky(L19, L24)
+
+|
+Motor on (and Motor flight mode). 
+
+Referenced by the LF5Jsk lua script.
+
+|-
+|
+L21
+
+|
+&#33;L05 OR L20
+
+|
+Arming switch off or motor running – disarm motor.
+
+|-
+|
+L22
+
+|
+&#33;L05 OR L08
+
+|
+Arming switch off or trigger switch pulled.
+
+|-
+|
+L23
+
+|
+Timer2 &gt; 29
+
+|
+Motor timer expired.
+
+|-
+|
+L24
+
+|
+L22 OR L23
+
+|
+Stop the motor.
+
+|-
+|
+L25
+
+|
+L08 AND &#33;L18
+
+|
+Trigger pulled and not armed. 
+
+Referenced by the LF5Jsk lua script.
+
+|-
+|
+L26
+
+|
+( LUA1a &gt; 0 ) AND L17
+
+|
+LUA1a = Tmr is on, and motor is armed: reset the altimeter.
+
+|}
+==KAPOW==
+
+{| class="prettytable"
+|-
+|
+L28
+
+|
+( I5:Brk &lt; 0 ) AND L06
+
+|
+Airbrake on and KAPOW enabled.
+
+|-
+|
+L29
+
+|
+( Ele &gt; 90 ) AND L28
+
+|
+… and elevator down: KAPOW flight mode.
+
+|}
+==Disable air brake==
+
+{| class="prettytable"
+|-
+|
+L31
+
+|
+L20 OR L29
+
+|
+Motor running or KAPOW: disable airbrake.
+
+|-
+|
+L32
+
+|
+( I5:Brk &gt; 90 ) AND &#33;L31
+
+|
+Stick up: re-enable airbrake.
+
+|-
+|
+L33
+
+|
+Sticky(L31, L32)
+
+|
+Air brake disabled.
+
+|-
+|
+L34
+
+|
+( L33 AND &#33;L31 ) AND &#33;L32 Delay(3s)
+
+|
+“Flaps up” warning.
+
+|}
+==Altitude announcement==
+
+{| class="prettytable"
+|-
+|
+L36
+
+|
+<nowiki>Edge(L20, [0:0])</nowiki>
+
+|
+Motor is stopped, and altitude announcement is allowed.
+
+|-
+|
+L37
+
+|
+Sticky(L36, ----) Duration(10s)
+
+|
+Wait 10 sec. after motor stopped.
+
+|-
+|
+L38
+
+|
+<nowiki>Edge(L37, [0:0])</nowiki>
+
+|
+End of 10 sec. window.
+
+|-
+|
+L39
+
+|
+L38 AND L01
+
+|
+Announce launch altitude.
+
+|}
+==Data logging==
+
+{| class="prettytable"
+|-
+|
+L41
+
+|
+Sticky(L19, L38)
+
+|
+From motor started until 10 sec. after motor stopped.
+
+|-
+|
+L42
+
+|
+( L07 AND L48 ) AND L41
+
+|
+Fast data logging.
+
+|-
+|
+L43
+
+|
+( L07 AND L48 ) AND &#33;L41
+
+|
+Slow data logging.
+
+|}
+==Flight timer==
+
+{| class="prettytable"
+|-
+|
+L45
+
+|
+( LUA1a = 1 ) AND L19
+
+|
+LUA1a = Tmr is on, and motor is started: start the flight timer.
+
+|-
+|
+L46
+
+|
+( LUA1a = 0 ) AND L08
+
+|
+LUA1a = Tmr is off, and the trigger switch is pulled.
+
+|-
+|
+L47
+
+|
+L46 AND &#33;L41
+
+|
+AND 10 sec. after the motor was stopped: stop the flight timer.
+
+|-
+|
+L48
+
+|
+Sticky(L45, L47)
+
+|
+Flight timer running.
+
+|}
+==Adjustment modes==
+
+{| class="prettytable"
+|-
+|
+L50
+
+|
+LUA1b = 1
+
+|
+LUA1a = Adj = 1: align flaps and aileron output curves.
+
+|-
+|
+L51
+
+|
+LUA1b = 2
+
+|
+LUA1a = Adj = 2: adjust airbrake curves.
+
+|-
+|
+L52
+
+|
+LUA1b = 3
+
+|
+LUA1a = Adj = 3: adjust flaperon, aileron, and aileron camber.
+
+|-
+|
+L53
+
+|
+LUA1b = 4
+
+|
+LUA1a = Adj = 4: adjust aileron-rudder, differential, brake-elevator, and snap-flap mixes.
+
+|-
+|
+L54
+
+|
+L50 OR L51
+
+|
+Disable aileron and camber for these two adjustment functions.
+
+|}
