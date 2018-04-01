@@ -98,6 +98,8 @@ The window timer is stopped automatically when a task is complete, but you can a
 
 To view the scores that have been saved to the SD card, go to the second telemetry screen by pressing PAGE. Use ± or Rotary to browse the saved scores. If you see the text “Log getting too large” flashing, then it is time to delete all, or some, of your log file located in “/LOGS/JF&nbsp;F3K <nowiki>Scores.cs</nowiki>v”, before you run out of memory.
 
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksb.png]]
+
 =Graphing of log data=
 
 The third telemetry screen is a graph of log data. Use ± or Rotary to change the flight, press ENTER to change the parameter being plotted, and press MENU to view summary statistics.
@@ -105,6 +107,8 @@ The third telemetry screen is a graph of log data. Use ± or Rotary to change th
 Data for the current model on the same day is shown. If you want to look at yesterday's file, then you must either set back the date on your radio, or rename the file in the transmitter’s SD CARD menu.
 
 Individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then please check that the FM sensor is working correctly, and that its data is being recorded.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kgraph.png]]
 
 =Logical switches=
 
