@@ -1,0 +1,108 @@
+=Overview=
+
+This program for electric gliders comes with powerful configuration features, making setup of a new model quick and easy. It also provides timing and score keeping, as well as graphing of telemetry data.
+
+* Air brake responses for flaps and ailerons can be set arbitrarily with 5-point curves, so e.g. flaps or crow can be configured.
+* Mixes for power-to-elevator, aileron differential, aileron-to-rudder, flap-to-elevator, and snap-flap.
+* Camber preset for the current flight mode is set by the throttle trim. With the motor on, camber preset is reduced with increasing power.
+* Full aileron response is available for any air brake position, as ailerons on both sides are “bumped” up or down, if necessary.
+* Controls can easily be re-assigned to meet personal preferences. By default, the throttle stick is used for both motor and air brakes, but either can be re-assigned to e.g. a slider. 
+* Switches are each set up on a single logical switch line each, and can therefore easily be changed.
+* Everything, including channel assignment, servo directions, centering, end points, mixes, and 5-point curves for air brakes and servo outputs for flaps and ailerons, can be configured easily in five sub-menus, where the trim buttons are used to adjust the various parameters.
+* Timing and electronic score card for F5J contests. For launch height, you can use telemetry values (for practice and informal contests) or you can enter the value from an official unit like CamF5J or Altis. Scores are saved to the SD card, and can be recalled later.
+* Graphing of telemetry log data. You can view receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
+
+=Model setup=
+
+The program comes with both rudder, elevator, and left and right v-tail channels; there are not separate versions for cross- and v-tail. This is because the channel outputs can be moved around very easily with the Channel Configurator sub-menu, as described below. Just move the unused channels out of the way.
+
+All global variables should be changed by the menus below; there is no need to change global variables directly. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
+
+Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with five different sub-menus.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jcf.png]]
+
+The first sub menu is the Channel Configurator. The small black triangles show the current servo positions. Use ± or Rotary to select a channel. Press ENTER to edit. Use ± or Rotary to select what to edit for the channel. Press ENTER again to edit (selection is blinking). The following items can be edited.
+
+# Channel number. This moves the channel up or down on the list. 
+# Servo direction.
+# The entire servo interval. This keeps the center point in the middle between min. and max. and moves all three points up or down. If necessary, the interval is scaled to avoid exceeding ±125%.
+# Servo end points. Adjusts the range while keeping the end points symmetrical around the center.
+# Minimum point.
+# Center point.
+# Maximum point.
+
+Press EXIT when you are done.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
+
+The second menu is for aligning the 5-point output curves for flap and aileron servos between the left and right sides. Use the throttle stick to move between the five points, and use rudder and aileron trims, respectively, to align flaps and ailerons at each point.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jalign.png]]
+
+The third menu is for adjusting the air brake curves. Use the throttle stick to move between the five points, and use throttle and elevator trims, respectively, to set flaps and aileron positions at each point. First, you want to push the throttle stick all the way forward, and set the point where no air brake is applied. Both flaps and ailerons should be in the maximum reflex position here. This is usually where flaps and ailerons are flush with the trailing edge of the wing. Then, move the stick back and set the desired flap and aileron positions at each of the four other points.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jbrkcrv.png]]
+
+The fourth menu is for setting aileron travels for ailerons and flaps, and camber travel for the ailerons. Aileron camber is the amount that the ailerons move when camber is applied by flight mode presets, snap-flaps, and camber on the slider, if it is enabled. Typically, you want to have about the same amount of camber movement for the ailerons as for the flaps.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jailcmb.png]]
+
+The fifth and last menu is for adjusting various mixes. 
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jadjmix.png]]
+
+If you want additional camber on a slider, then set it up under Input 7: Cmb, by changing the input source from MAX to the desired slider.
+
+=Flying=
+
+The motor has to be armed before starting it. Arm the motor by moving switch C up from the center position. When the motor is armed, the transmitter will warn you with a siren sound and shake. The motor is then started by pulling and releasing switch F. This also starts the timers.
+
+When the motor is running, a power-to-elevator mix is active. More power gives more down elevator. This mix can be adjusted with the elevator trim while the motor is running.
+
+{| class="prettytable"
+|-
+|
+'''Be careful with the power-to-elevator mix! Too much could make the model dive into the ground under full power after launching.'''
+
+|}
+
+You can adjust camber preset with throttle trim as for other flight modes, but the camber is reduced to zero as power is increased to maximum. 
+
+The power response is defined by Curve 9: Mot. I have set it to jump from 75% up to 100% just before the throttle stick is all the way forward. I have done this to avoid “almost full” power, as this can burn out the ESC on hard pressed systems. You can, of course, edit Curve 9 to your own liking.
+
+The motor is stopped by pulling switch F again. If the motor needs to be restarted, then switch C must be moved back to the center position, and then up again to arm, and then switch F must be pulled and released.
+
+When gliding, the three flight modes Float, Cruise, and Speed can be selected with switch B. Camber and elevator can be trimmed for each flight mode individually.
+
+The KAPOW mode for landing moves ailerons and flaps 100% up, and the elevator goes to a fixed position that can be adjusted with the elevator trim. in “classic” KAPOW, the elevator is set to full down, to “dork” the plane into the ground. I do not want to “dork” my electric gliders, so I use a neutral elevator position to get a “belly flop” instead. KAPOW is enabled by moving switch C to the down position. The radio announces “Landing mode”. KAPOW is then activated by giving more than half air brake and full down elevator.
+
+After motor run and KAPOW, the air brake is disabled, and the radio yells “Flaps up”. Re-enable the air brake, and make the radio shut up, by moving the throttle stick all the way forward again.
+
+=Altimeter=
+
+If you have an altimeter sensor connected to your receiver, then the program can report your start height and the current altitude. The altimeter is reset every time you arm the motor. The start height is reported 10 sec. after motor stop, when switch A is either up or down. The variometer sound is turned on, when switch A is down. The current altitude is reported when switch H is pulled down and switch A is either up or down.
+
+{| class="prettytable"
+|-
+|
+'''When flying contests, you are not allowed to have altitude feedback, hence, switch A should be centered during contests. '''
+
+|}
+=Timing and score keeping=
+
+The first telemetry screen is used for timing and score keeping. Before arming the motor, use ± or Rotary to set the target time between 1 and 99 minutes.
+
+After landing, set landing points with ± or Rotary, and press ENTER. Then set the start height and press ENTER. You can press MENU to go back and edit the previous value. Press ENTER to save, or EXIT to start a new flight without saving.
+
+If you have an altimeter, then the altimeter start height will be pre-filled for you, otherwise, it defaults to 100 m. That way, you can practice and fly informal contests with a FrSky altimeter instead of an “official” F5J unit. If you restarted the motor, then everything will be zeroed, and you cannot edit anything.
+
+The second telemetry screen is a score browser, where you can recall the saved scores.
+
+=Graphing of log data=
+
+The third telemetry screen is a graph of log data. Use ± or Rotary to change the flight, press ENTER to change the parameter being plotted, and press MENU to view summary statistics.
+
+Data for the current model on the same day is shown. If you want to look at yesterday's file, then you must either set back the date on your radio, or rename the file in the transmitter’s SD CARD menu.
+
+Notice that individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then check that the FM sensor is working correctly, and that its data is being recorded.
