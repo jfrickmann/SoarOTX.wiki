@@ -99,6 +99,8 @@ If you have an altimeter, then the altimeter start height will be pre-filled for
 
 The second telemetry screen is a score browser, where you can recall the saved scores.
 
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jsb.png]]
+
 =Graphing of log data=
 
 The third telemetry screen is a graph of log data. Use ± or Rotary to change the flight, press ENTER to change the parameter being plotted, and press MENU to view summary statistics.
@@ -106,3 +108,5 @@ The third telemetry screen is a graph of log data. Use ± or Rotary to change th
 Data for the current model on the same day is shown. If you want to look at yesterday's file, then you must either set back the date on your radio, or rename the file in the transmitter’s SD CARD menu.
 
 Notice that individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then check that the FM sensor is working correctly, and that its data is being recorded.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jgraph.png]]
