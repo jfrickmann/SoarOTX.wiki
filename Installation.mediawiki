@@ -61,9 +61,13 @@ Enable logging for the relevant parameters (e.g. “RSSI”, and possibly “VSp
 
 If you accidentally deleted the three telemetry sensors that were set up in the program, then you will need to recreate them.
 
-“Rbat” is a calculated sensor. Set “RxBt” or “A1” as the first source. It is used the following places: L09, L10, SF4 by the F3K program, and L11, L12, SF8 by the F5J program. 
+“Rbat” is a calculated sensor. Set “RxBt” or “A1” as the first source. It is used the following places: 
+* L09, L10, SF4 by the F3K program.
+* L11, L12, SF8 by the F5J program. 
 
-“Alti” is also a calculated sensor. Set “Alt” as the first source if you have an altimeter, and check Auto Offset. It is used in SF6, SF7 (Alti+), SF8 by the F3K program, and in SF12, SF14, SF15 (Alti+) by the F5J program. 
+“Alti” is also a calculated sensor. Set “Alt” as the first source if you have an altimeter, and check Auto Offset. It is used in the following places:
+* SF6, SF7 (Alti+), SF8 by the F3K program.
+* SF12, SF14, SF15 (Alti+) by the F5J program. 
 
 “Rbat” and “Alti” are also used in the Top Bar under the DISPLAY menu.
 
