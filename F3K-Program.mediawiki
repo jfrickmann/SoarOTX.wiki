@@ -92,6 +92,8 @@ When the EoW (End of Window) option is selected, then the flight timer freezes a
 
 In the Poker task, use the two rotary knobs S1 and S2 to set minutes and seconds, respectively. When your first attempt has been started, then you must make your called time before moving on! 
 
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksk.png]]
+
 The Quick Relaunch task is meant to practice fast turnaround. The QR option is selected by default, and you set the target time with S1 and S2 as for Poker.
 
 The window timer is stopped automatically when a task is complete, but you can also stop and restart the window timer by pressing ENTER when the flight timer is not running. To reset the scores, change task when the window timer is stopped. If you have made scores, then you will be prompted to save to the SD card before changing task.
