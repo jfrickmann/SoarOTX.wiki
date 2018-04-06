@@ -24,7 +24,7 @@ Finally, copy the radio program over to your radio:
 
 * Open the .otx file for your transmitter in Companion.
 * Read models and settings from your own radio.
-* Drag the “JF Fxx” model over to your own radio’s file.
+* Drag the “Fxx” model over to your own radio’s file.
 * Write models and settings to the radio from your own file.
 
 =Telemetry setup=
