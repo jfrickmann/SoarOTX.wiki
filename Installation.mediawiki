@@ -9,7 +9,7 @@
 
 =Firmware=
 
-First of all, your transmitter must be updated to firmware version 2.2, and have the “lua” and “luac” build option checked. Open Companion, go to Settings, and check “lua” and “luac”:
+First of all, your transmitter must be updated to firmware version 2.2.1 or higher, and have the “lua” and “luac” build option checked. Open Companion, go to Settings, and check “lua” and “luac”:
 
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/FirmwareBuildOptions.png]]
