@@ -5,3 +5,5 @@
 [F5J Program](https://github.com/jfrickmann/SoarOTX/wiki/F5J-Program)
 
 [Installation](https://github.com/jfrickmann/SoarOTX/wiki/Installation)
+
+[Présentation en francais d'installation F3K](https://docs.google.com/presentation/d/150AcrCCLuts7qyIIeYCMWgLJXZF9rc1SKHlpONHkO6o)
