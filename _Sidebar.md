@@ -6,4 +6,4 @@
 
 [Installation](https://github.com/jfrickmann/SoarOTX/wiki/Installation)
 
-[Présentation en francais d'installation F3K](https://docs.google.com/presentation/d/150AcrCCLuts7qyIIeYCMWgLJXZF9rc1SKHlpONHkO6o)
+[Présentation en Français d'installation F3K](https://docs.google.com/presentation/d/150AcrCCLuts7qyIIeYCMWgLJXZF9rc1SKHlpONHkO6o)
