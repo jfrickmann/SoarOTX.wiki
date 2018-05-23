@@ -63,7 +63,7 @@ When the motor is running, a power-to-elevator mix is active. More power gives m
 {| class="wikitable"
 |-
 |
-'''Be careful with the power-to-elevator mix! Too much could make the model dive into the ground under full power after launching.'''
+'''Be careful with the power-to-elevator mix! Too much could cause the model to dive into the ground under full power after launching.'''
 
 |}
 
