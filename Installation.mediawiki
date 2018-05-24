@@ -14,7 +14,7 @@ First of all, your transmitter must be updated to firmware version 2.2.1 or high
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/FirmwareBuildOptions.png]]
 
-Then click Download and Check for Updates. Save the firmware, and click Write Firmware to Radio.
+Then click Download and Check for Updates. Download the firmware and save it, then click Write Firmware to Radio and select the newly downloaded firmware with the "lua" and "luac" build options.
 
 =Model .otx file and SD card files=
 
