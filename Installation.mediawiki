@@ -3,7 +3,7 @@
 |
 '''Sometimes, the telemetry menus crash the first time they are opened. Just cycle power on your radio, and it should work then. Lua errors do not affect control of the plane. ''' <br>
 
-'''If the problem persists, then it is probably because the "lua" and “luac” options were not selected before downloading the firmware and flashing the radio, as described below.'''
+'''If the problem persists, or the timers are not working, then it is probably because the "lua" and “luac” options were not selected before downloading the firmware and flashing the radio, as described below.'''
 
 |}
 
