@@ -93,7 +93,7 @@ Data for the current model on the same day is shown. If you want to look at yest
 
 Notice that individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then check that the FM sensor is working correctly, and that its data is being recorded.
 
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jgraph.png]]
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Jgraph.png]]
 
 =Logical switches=
 
