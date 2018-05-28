@@ -545,13 +545,10 @@ LUA1a = Tmr is off, and the trigger switch is pulled.
 |-
 |
 L47
-
 |
-L46 AND &#33;L41
-
+( L46 OR L29 ) AND &#33;L41
 |
-AND 10 sec. after the motor was stopped: stop the flight timer.
-
+Trigger pulled or KAPOW and 10 sec. after the motor was stopped: stop the flight timer.
 |-
 |
 L48
