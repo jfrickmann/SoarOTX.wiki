@@ -504,7 +504,7 @@ Elevator mix consists of air brake compensation and fixed position for KAPOW.
 CH25&#58;SnpFlp 
 |
 I5&#58;CbPS Weight(+100%) Offset(-GV7&#58;Snp) [Cbr-Snp]<br>
-*= I2&#58;Elev Weight(+100%) NoTrim Curve(CV7&#58;Snp)
+&#42;= I2&#58;Elev Weight(+100%) NoTrim Curve(CV7&#58;Snp)
 |
 Snap flap. Maximum deflection is independent of camber preset.
 |-
