@@ -172,7 +172,7 @@ Switch for announcing current altitude every 15 sec.
 |
 L11
 |
-TELE1&#58;RBat < 4.6
+TELE1&#58;RBat < 7.0
 |
 Low voltage alarm threshold for receiver battery.
 |-
@@ -313,7 +313,7 @@ L32
 |
 ( I4&#58;Brk > 90 ) AND &#33;L31
 |
-Stick up&#58;re-enable air brake.
+Stick up&#58; re-enable air brake.
 |-
 |
 L33
@@ -417,7 +417,7 @@ Disable aileron and camber for these two adjustment functions.
 |
 CH1&#58;Rudd 
 |
-I1&#58;Rudd Weight(+100%)
+I1&#58;Rudd Weight(+100%)<br>
 += I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]
 |
 Rudder.
@@ -425,7 +425,7 @@ Rudder.
 |
 CH2&#58;Elev 
 |
-I2&#58;Elev Weight(+100%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)
+I2&#58;Elev Weight(+100%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
 += CH23&#58;EleMix Weight(+100%)
 |
 Elevator. Stick input is disabled in KAPOW mode.
@@ -433,7 +433,7 @@ Elevator. Stick input is disabled in KAPOW mode.
 |
 CH3&#58;RgtAil 
 |
-I3&#58;Aile Weight(+GV1&#58;Ail) Switch(&#33;L46) Diff(GV4&#58;Dif)
+I3&#58;Aile Weight(+GV1&#58;Ail) Switch(&#33;L46) Diff(GV4&#58;Dif)<br>
 += CH31&#58;FlpAil Weight(+100%)
 |
 Right aileron.
@@ -441,7 +441,7 @@ Right aileron.
 |
 CH4&#58;LftAil 
 |
-I3&#58;Aile Weight(+GV1&#58;Ail) Switch(&#33;L46) Diff(-GV4&#58;Dif)
+I3&#58;Aile Weight(+GV1&#58;Ail) Switch(&#33;L46) Diff(-GV4&#58;Dif)<br>
 += CH31&#58;FlpAil Weight(-100%)
 |
 Left aileron.
@@ -449,7 +449,7 @@ Left aileron.
 |
 CH5&#58;RgtFlp 
 |
-I3&#58;Aile Weight(+GV2&#58;AiF) Switch(&#33;L46) Diff(GV4&#58;Dif)
+I3&#58;Aile Weight(+GV2&#58;AiF) Switch(&#33;L46) Diff(GV4&#58;Dif)<br>
 += CH32&#58;Flap Weight(+100%)
 |
 Right flap.
@@ -457,7 +457,7 @@ Right flap.
 |
 CH6&#58;LftFlp 
 |
-I3&#58;Aile Weight(+GV2&#58;AiF) Switch(&#33;L46) Diff(-GV4&#58;Dif)
+I3&#58;Aile Weight(+GV2&#58;AiF) Switch(&#33;L46) Diff(-GV4&#58;Dif)<br>
 += CH32&#58;Flap Weight(-100%)
 |
 Left flap.
@@ -465,9 +465,9 @@ Left flap.
 |
 CH8&#58;LftV 
 |
-I1&#58;Rudd Weight(+50%)
-+= I2&#58;Elev Weight(-50%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)
-+= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]
+I1&#58;Rudd Weight(+50%)<br>
++= I2&#58;Elev Weight(-50%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
++= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]<br>
 += CH23&#58;EleMix Weight(-50%)
 |
 Left V-tail is 50% rudder - 50% elevator.
@@ -475,9 +475,9 @@ Left V-tail is 50% rudder - 50% elevator.
 |
 CH9&#58;RgtV 
 |
-I1&#58;Rudd Weight(+50%)
-+= I2&#58;Elev Weight(+50%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)
-+= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]
+I1&#58;Rudd Weight(+50%)<br>
++= I2&#58;Elev Weight(+50%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
++= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]<br>
 += CH23&#58;EleMix Weight(+50%)
 |
 Right V-tail is 50% rudder + 50% elevator.
@@ -485,8 +485,8 @@ Right V-tail is 50% rudder + 50% elevator.
 |
 CH22&#58;Brake 
 |
-I4&#58;Brk Weight(+100%) Curve(CV10&#58;DB)
-&#58;= MAX Weight(+100%) Switch(L33) [BrakeOff]
+I4&#58;Brk Weight(+100%) Curve(CV10&#58;DB)<br>
+&#58;= MAX Weight(+100%) Switch(L33) [BrakeOff]<br>
 &#58;= I8&#58;Adj Weight(+100%) Switch(L43) [Adjust]
 |
 Air brake input, disabled by L33 and overridden by L43 for the airbrake curve adjustment.
@@ -494,8 +494,8 @@ Air brake input, disabled by L33 and overridden by L43 for the airbrake curve ad
 |
 CH23&#58;EleMix 
 |
-CH22&#58;Brake Weight(-GV6&#58;BkE) Offset(GV6&#58;BkE) Curve(CV5&#58;BrF) [BrkEle]
-+= MAX Weight(+GV6&#58;BkE) Offset(-GV6&#58;BkE) Curve(CV5&#58;BrF) [BEOffs]
+CH22&#58;Brake Weight(-GV6&#58;BkE) Offset(GV6&#58;BkE) Curve(CV5&#58;BrF) [BrkEle]<br>
++= MAX Weight(+GV6&#58;BkE) Offset(-GV6&#58;BkE) Curve(CV5&#58;BrF) [BEOffs]<br>
 &#58;= MAX Weight(+GV6&#58;BkE) Flight mode(KAPOW) [KAPOW]
 |
 Elevator mix consists of air brake compensation and fixed position for KAPOW.
@@ -503,7 +503,7 @@ Elevator mix consists of air brake compensation and fixed position for KAPOW.
 |
 CH25&#58;SnpFlp 
 |
-I5&#58;CbPS Weight(+100%) Offset(-GV7&#58;Snp) [Cbr-Snp]
+I5&#58;CbPS Weight(+100%) Offset(-GV7&#58;Snp) [Cbr-Snp]<br>
 *= I2&#58;Elev Weight(+100%) NoTrim Curve(CV7&#58;Snp)
 |
 Snap flap. Maximum deflection is independent of camber preset.
@@ -511,8 +511,8 @@ Snap flap. Maximum deflection is independent of camber preset.
 |
 CH26&#58;Camber 
 |
-I6&#58;Cmb Weight(+10%) Offset(-10%) Curve(CV10&#58;DB) [Slider]
-+= I5&#58;CbPS Weight(+100%)
+I6&#58;Cmb Weight(+10%) Offset(-10%) Curve(CV10&#58;DB) [Slider]<br>
++= I5&#58;CbPS Weight(+100%)<br>
 += CH25&#58;SnpFlp Weight(+100%) Diff(-100%)
 |
 Total camber, including slider input (if enabled), preset, and snap-flap.
@@ -520,8 +520,8 @@ Total camber, including slider input (if enabled), preset, and snap-flap.
 |
 CH27&#58;FlpAil 
 |
-CH22&#58;Brake Weight(+100%) Curve(CV6&#58;BrA)
-+= CH26&#58;Camber Weight(+GV5&#58;CbA) Switch(&#33;L43)
+CH22&#58;Brake Weight(+100%) Curve(CV6&#58;BrA)<br>
++= CH26&#58;Camber Weight(+GV5&#58;CbA) Switch(&#33;L43)<br>
 &#58;= MAX Weight(+100%) Flight mode(KAPOW)
 |
 Air brake and camber input to the ailerons, or KAPOW all up.
@@ -536,7 +536,7 @@ Absolute aileron deflection.
 |
 CH29&#58;UpExc 
 |
-CH27&#58;FlpAil Weight(+100%) Offset(-100%)
+CH27&#58;FlpAil Weight(+100%) Offset(-100%)<br>
 += CH28&#58;AbsAil Weight(+100%) Diff(GV4&#58;Dif) [AilUp]
 |
 Amount that total aileron up travel exceeds 100%.
@@ -544,7 +544,7 @@ Amount that total aileron up travel exceeds 100%.
 |
 CH30&#58;DnExc 
 |
-CH27&#58;FlpAil Weight(+100%) Offset(100%)
+CH27&#58;FlpAil Weight(+100%) Offset(100%)<br>
 += CH28&#58;AbsAil Weight(-100%) Diff(GV4&#58;Dif) [AilDown]
 |
 Amount that total aileron down travel exceeds -100%.
@@ -552,9 +552,9 @@ Amount that total aileron down travel exceeds -100%.
 |
 CH31&#58;FlpAil 
 |
-CH27&#58;FlpAil Weight(+100%)
-+= CH29&#58;UpExc Weight(-100%) Switch(&#33;L43) Diff(-100%) [BmpDn]
-+= CH30&#58;DnExc Weight(-100%) Switch(&#33;L43) Diff(100%) [BmpUp]
+CH27&#58;FlpAil Weight(+100%)<br>
++= CH29&#58;UpExc Weight(-100%) Switch(&#33;L43) Diff(-100%) [BmpDn]<br>
++= CH30&#58;DnExc Weight(-100%) Switch(&#33;L43) Diff(100%) [BmpUp]<br>
 &#58;= I8&#58;Adj Weight(+100%) Switch(L42) [Align]
 |
 Air brake, camber, and KAPOW input to ailerons, bumped up or down to allow for aileron deflection. Override for alignment mode.
@@ -562,9 +562,9 @@ Air brake, camber, and KAPOW input to ailerons, bumped up or down to allow for a
 |
 CH32&#58;Flap 
 |
-CH22&#58;Brake Weight(+100%) Curve(CV5&#58;BrF)
-+= CH26&#58;Camber Weight(+100%) Switch(&#33;L43)
-&#58;= MAX Weight(+100%) Flight mode(KAPOW)
+CH22&#58;Brake Weight(+100%) Curve(CV5&#58;BrF)<br>
++= CH26&#58;Camber Weight(+100%) Switch(&#33;L43)<br>
+&#58;= MAX Weight(+100%) Flight mode(KAPOW)<br>
 &#58;= I8&#58;Adj Weight(+100%) Switch(L42) [Align]
 |
 Airbrake, camber, and KAPOW input to the flaps. Override for alignment mode.
