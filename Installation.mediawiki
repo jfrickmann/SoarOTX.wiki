@@ -26,6 +26,8 @@ Finally, copy the radio program over to your radio:
 * Read models and settings from your own radio.
 * Drag the “Fxx” model over to your own radio’s file.
 * Write models and settings to the radio from your own file.
+* Before you bind the receiver, edit Receiver No. and choose a unique number. When you press ENTER, it will warn you if you have not chosen a unique ID:
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/RxId.png]]
 
 =Telemetry setup=
 
