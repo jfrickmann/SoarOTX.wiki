@@ -38,7 +38,7 @@ The program uses receiver battery voltage, altitude, and flight mode (FM) intern
 {| class="prettytable"
 |-
 |
-'''Do not delete these three sensors! If you did it anyway, then please read the section [https://github.com/jfrickmann/SoarOTX/wiki/Installation/#if-you-deleted-the-telemetry-sensors If you deleted the telemetry sensors] later in this document!'''
+'''Do not delete these three sensors! If you did it anyway, then please read the section [https://github.com/jfrickmann/SoarOTX/wiki/Installation/#if-you-deleted-the-telemetry-sensors If you deleted the telemetry sensors] below!'''
 |}
 
 Dive into the TELEMETRY menu and select “Discover new sensors”. Then set the sources for “RBat” and “Alti” to the actual sensors.
