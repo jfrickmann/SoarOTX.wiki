@@ -1,7 +1,5 @@
 =Overview=
-
 This program provides the following features:
-
 * Timing and score keeping for all of the official FAI F3K tasks.
 * Scores can be saved to the SD card and viewed later. That way, you can fly a self-timed contest and record scores on paper afterwards.
 * Graphing of telemetry log data. You can view e.g. receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
@@ -14,17 +12,11 @@ This program provides the following features:
 * Mixes for snap flap, flap-to-elevator, aileron differential, and aileron-to-rudder can easily be adjusted with trim buttons.
 * Flaperon travel can be adjusted on five-point curves, and the curves can be easily adjusted with the aileron trim button at each of the five points, to get perfect alignment of the flaperons.
 * Channels can easily be moved around, and servo directions, centering, and end points set with the channel configurator.
-
 =Model setup=
-
 All global variables should be changed by the menus below; there is no need to change global variables directly. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
-
 Now that the receiver is bound, and telemetry has been set up, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with four different sub-menus.
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcf.png]]
-
 The first sub menu is the Channel Configurator. The small black triangles show the current servo positions. Use ± or Rotary to select a channel. Press ENTER to edit. Use ± or Rotary to select what to edit for the channel. Press ENTER again to edit (selection is blinking). The following items can be edited.
-
 # Channel number. This moves the channel up or down on the list. 
 # Servo direction.
 # The entire servo interval. This keeps the center point in the middle between min. and max. and moves all three points up or down. If necessary, the interval is scaled to avoid exceeding ±125%.
@@ -32,641 +24,196 @@ The first sub menu is the Channel Configurator. The small black triangles show t
 # Minimum point.
 # Center point.
 # Maximum point.
-
 Press EXIT when you are done.<br><br>
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
-
 The second menu is for aligning the 5-point output curves for flaperon servos between the left and right sides. Use the throttle stick to move between the five points, and aileron trim to align the flaperons at each point.
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kalign.png]]
-
 The third menu is for setting air brake and aileron travels. Use throttle trim to adjust the flaperons to the position of maximum reflex. For most models, maximum reflex is where the flaperons are flush with the trailing edge of the wing. Flaps can travel from this position to 100% down. Ailerons use up the remaining servo movement.
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcenter.png]]
-
 The fourth and last menu is for adjusting various mixes. 
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kadjmix.png]]
-
 If you want additional camber on a slider, then set it up under Input 6: Cmb, by changing the input source from MAX to the desired slider.
-
 =Flying=
-
 Hold the launch switch F when you throw the plane, to activate the Launch flight mode, Flaps are hereby disabled, and the radio yells “Flaps up” if the throttle stick is not pushed forward. Re-enable flaps, and make the radio shut up, by moving the throttle stick all the way forward again. This feature helps you come in for a quick relaunch without having to worry about flaps being down during the launch.
-
 After the launch switch is released, the Zoom flight mode takes over. The plane should be trimmed for a nice straight climb-out in this mode. When you move the right stick to push over for level flight, then Zoom mode is ended, and the selected gliding flight mode is activated.
-
 When gliding, the three flight modes Float, Cruise, and Speed can be selected with switch B. Camber and elevator can be trimmed for each flight mode individually.
-
 =Altimeter=
-
 If you have an altimeter sensor connected to your receiver, then the program can report your launch height and the current altitude. The altimeter is reset every time you pull the launch switch. The launch altitude is reported 3 sec. after leaving Zoom mode, when switch A is either up or down. The variometer sound is turned on, when switch A is down. The current altitude is reported when switch H is pulled down and switch A is either up or down.
-
-{| class="prettytable"
-|-
-|
-'''When flying contests, you are not allowed to have altitude feedback. Therefore, switch A should be centered during contests.'''
-
-|}
-
+{| class="prettytable"|- |
+'''When flying contests, you are not allowed to have altitude feedback. Therefore, switch A should be centered during contests.''' |}
 =Timing and score keeping=
-
-{| class="prettytable"
-|-
-|
-'''The [https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcheatsheet.pdf Cheat Sheet] can be printed out to help remembering how to navigate the menus.'''
-
-|}
-
+{| class="prettytable"|- |
+'''The [https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcheatsheet.pdf Cheat Sheet] can be printed out to help remembering how to navigate the menus.''' |}
 Timing and score keeping is available for all of the 11 official F3K tasks, a “Quick Relaunch” task, and a “Just Fly” task. Long press PAGE to enter the telemetry screens. Timing and score keeping is on the first telemetry screen.
-
 Select the task with ± or rotary. Press ENTER to start the window timer. When the window is running, then the flight timer is controlled by the launch switch. There are two different modes for the flight timer:
-
 * In normal mode, you pull and release the launch switch to start the flight timer, and pull and release again to stop the timer.
 * In QR (Quick Relaunch) mode, the flight timer is stopped and started immediately again every time you pull and release the launch switch. You toggle QR by pressing + or Rotary right while the window timer is running.
-
 There is a 5 sec. "grace period" after the flight timer is started. So if you pull and release the launch switch by mistake, then just pull and release again immediately to cancel. If you land off the field, and need to score a zero, then do a long press on the MENU button instead of pulling the launch switch, to stop the timer.
-
-When the EoW (End of Window) option is selected, then the flight timer freezes as the task window ends. That way, you do not overfly the task window, and you can decide whether to keep the score by pulling the launch switch, or score a zero by long pressing the MENU button, after you have landed. EoW is toggled by pressing -  or Rotary left when the window timer is running.
-
+When the EoW (End of Window) option is selected, then the flight timer freezes as the task window ends. That way, you do not overfly the task window, and you can decide whether to keep the score by pulling the launch switch, or score a zero by long pressing the MENU button, after you have landed. EoW is toggled by pressing - or Rotary left when the window timer is running.
 In the Poker task, use the two rotary knobs S1 and S2 to set minutes and seconds, respectively. When your first attempt has been started, then you must make your called time before moving on! 
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksk.png]]
-
 The Quick Relaunch task is meant to practice fast turnaround. The QR option is selected by default, and you set the target time with S1 and S2 as for Poker.
-
 The window timer is stopped automatically when a task is complete, but you can also stop and restart the window timer by pressing ENTER when the flight timer is not running. To reset the scores, change task when the window timer is stopped. If you have made scores, then you will be prompted to save to the SD card before changing task.
-
 To view the scores that have been saved to the SD card, go to the second telemetry screen by pressing PAGE. Use ± or Rotary to browse the saved scores. If you see the text “Log getting too large” flashing, then it is time to delete all, or some, of your log file located in “/LOGS/JF&nbsp;F3K <nowiki>Scores.cs</nowiki>v”, before you run out of memory.
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksb.png]]
-
 =Graphing of log data=
-
 The third telemetry screen is a graph of log data. Use ± or Rotary to change the flight, press ENTER to change the parameter being plotted, and press MENU to view summary statistics.
-
 Data for the current model on the same day is shown. If you want to look at yesterday's file, then you must either set back the date on your radio, or rename the file in the transmitter’s SD CARD menu.
-
 Individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then please check that the FM sensor is working correctly, and that its data is being recorded.
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kgraph.png]]
-
 =Logical switches=
-
 ==Switch assignment==
-
-{| class="prettytable"
-|-
-|
+{| class="prettytable"|- |
 L1
-
-|
-&#33;SA- AND L29
-
-|
-Switch allowing altitude announcement 
-
-(should be off during contests).
-
-|-
-|
+ | &#33;SA- AND L29
+ | Switch allowing altitude announcement 
+(should be off during contests). |- |
 L2
-
-|
-SA↓ AND ----
-
-|
-Variometer switch.
-
-|-
-|
+ | SA↓ AND ----
+ | Variometer switch. |- |
 L3
-
-|
-SB↑ AND ----
-
-|
-Switch for speed flight mode.
-
-|-
-|
+ | SB↑ AND ----
+ | Switch for speed flight mode. |- |
 L4
-
-|
-SB↓ AND ----
-
-|
-Switch for float flight mode.
-
-|-
-|
+ | SB↓ AND ----
+ | Switch for float flight mode. |- |
 L5
-
-|
-&#33;SD- AND ----
-
-|
-Data logging switch.
-
-|-
-|
+ | &#33;SD- AND ----
+ | Data logging switch. |- |
 L6
-
-|
-SF↓ AND ----
-
-|
-Trigger switch for launch and timer stop.
-
-|-
-|
+ | SF↓ AND ----
+ | Trigger switch for launch and timer stop. |- |
 L7
-
-|
-SH↓ AND L01
-
-|
-Switch for announcing current altitude every 15 sec.
-
-|}
+ | SH↓ AND L01
+ | Switch for announcing current altitude every 15 sec. |}
 ==Battery voltage alarm==
-
-{| class="prettytable"
-|-
-|
+{| class="prettytable"|- |
 L9
-
-|
-TELE1:RBat &lt; 7
-
-|
-Low voltage alarm threshold for receiver battery.
-
-|-
-|
+ | TELE1:RBat &lt; 7
+ | Low voltage alarm threshold for receiver battery. |- |
 L10
-
-|
-TELE1:RBat &gt; 0
-
-|
-Battery voltage sensor connected (don’t alarm all the time!)
-
-|-
-|
+ | TELE1:RBat &gt; 0
+ | Battery voltage sensor connected (don’t alarm all the time!) |- |
 L11
-
-|
-( L09 AND L10 ) AND !L12
-
-|
-Battery low voltage alarm.
-
-|-
-|
+ | ( L09 AND L10 ) AND !L12
+ | Battery low voltage alarm. |- |
 L12
-
-|
-Sticky(L11, ----) Duration(25s) Delay(0.1s)
-
-|
-Take a 25 sec. break before repeating the alarm.
-
-|}
+ | Sticky(L11, ----) Duration(25s) Delay(0.1s)
+ | Take a 25 sec. break before repeating the alarm. |}
 ==Zoom flight mode==
-
-{| class="prettytable"
-|-
-|
+{| class="prettytable"|- |
 L14
-
-|
-&#124;d(Ail)&#124; &gt; 6
-
-|
-Aileron stick is being moved.
-
-|-
-|
+ | &#124;d(Ail)&#124; &gt; 6
+ | Aileron stick is being moved. |- |
 L15
-
-|
-&#124;d(Ele)&#124; &gt; 6
-
-|
-Elevator stick is being moved.
-
-|-
-|
+ | &#124;d(Ele)&#124; &gt; 6
+ | Elevator stick is being moved. |- |
 L16
-
-|
-L14 OR L15
-
-|
-Right stick is being moved.
-
-|-
-|
+ | L14 OR L15
+ | Right stick is being moved. |- |
 L17
-
-|
-Sticky(FM1, L16)
-
-|
-Zoom flight mode (lower priority than Launch).
-
-|}
+ | Sticky(FM1, L16)
+ | Zoom flight mode (lower priority than Launch). |}
 ==Disable air brake==
-
-{| class="prettytable"
-|-
-|
+{| class="prettytable"|- |
 L19
-
-|
-( I4:Brk &gt; 90 ) AND !FM1
-
-|
-Stick up: re-enable airbrake.
-
-|-
-|
+ | ( I4:Brk &gt; 90 ) AND !FM1
+ | Stick up: re-enable airbrake. |- |
 L20
-
-|
-Sticky(FM1, L19)
-
-|
-Air brake disabled.
-
-|-
-|
+ | Sticky(FM1, L19)
+ | Air brake disabled. |- |
 L21
-
-|
-( !FM1 AND L20 ) AND !L19 Delay(3s)
-
-|
-“Flaps up” warning.
-
-|-
-|
+ | ( !FM1 AND L20 ) AND !L19 Delay(3s)
+ | “Flaps up” warning. |- |
 L22
-
-|
-L20 OR L44
-
-|
-Also disable air brake when centering flaperons.
-
-|}
+ | L20 OR L44
+ | Also disable air brake when centering flaperons. |}
 ==Timer control==
-
-{| class="prettytable"
-|-
-|
+{| class="prettytable"|- |
 L24
-
-|
-LUA1a = 1
-
-|
-LUA1a = WTmr controls the window timer.
-
-|-
-|
+ | LUA1a = 1
+ | LUA1a = WTmr controls the window timer. |- |
 L25
-
-|
-LUA1b = 1
-
-|
-LUA1b = FTmr allows flight timer to run.
-
-|-
-|
+ | LUA1b = 1
+ | LUA1b = FTmr allows flight timer to run. |- |
 L26
-
-|
-<nowiki>( Edge(L06, [0:0]) ) AND L25</nowiki>
-
-|
-Trigger switch released and flight timer allowed to run.
-
-|-
-|
+ | <nowiki>( Edge(L06, [0:0]) ) AND L25</nowiki>
+ | Trigger switch released and flight timer allowed to run. |- |
 L27
-
-|
-<nowiki>Edge(!L06, [0:0])</nowiki>
-
-|
-Trigger switch pulled.
-
-|-
-|
+ | <nowiki>Edge(!L06, [0:0])</nowiki>
+ | Trigger switch pulled. |- |
 L28
-
-|
-&#33;L25 OR L27
-
-|
-FTmr is off or the trigger switch is being pulled.
-
-|-
-|
+ | &#33;L25 OR L27
+ | FTmr is off or the trigger switch is being pulled. |- |
 L29
-
-|
-Sticky(L26, L28)
-
-|
-Flight timer is running.
-
-|}
+ | Sticky(L26, L28)
+ | Flight timer is running. |}
 ==Altitude announcement==
-
-{| class="prettytable"
-|-
-|
+{| class="prettytable"|- |
 L31
-
-|
-<nowiki>Edge(!FM1, [0:0])</nowiki>
-
-|
-Launch mode activated – reset altimeter.
-
-|-
-|
+ | <nowiki>Edge(!FM1, [0:0])</nowiki>
+ | Launch mode activated – reset altimeter. |- |
 L32
-
-|
-FM1 OR FM2
-
-|
-Launch or Zoom mode active.
-
-|-
-|
+ | FM1 OR FM2
+ | Launch or Zoom mode active. |- |
 L33
-
-|
-Sticky(L32, L34)
-
-|
-Active during Launch, Zoom and another 3 sec.
-
-|-
-|
+ | Sticky(L32, L34)
+ | Active during Launch, Zoom and another 3 sec. |- |
 L34
-
-|
-&#33;L32 AND L33 Delay(3s)
-
-|
-3 sec. pause after end of Zoom.
-
-|-
-|
+ | &#33;L32 AND L33 Delay(3s)
+ | 3 sec. pause after end of Zoom. |- |
 L35
-
-|
-<nowiki>( Edge(L33, [0:0]) ) AND L01</nowiki>
-
-|
-Announce launch height 3 sec. after end of Zoom.
-
-|}
+ | <nowiki>( Edge(L33, [0:0]) ) AND L01</nowiki>
+ | Announce launch height 3 sec. after end of Zoom. |}
 ==Data logging==
-
-{| class="prettytable"
-|-
-|
+{| class="prettytable"|- |
 L37
-
-|
-( LUA1b &gt; 0 ) AND L05
-
-|
-Timer running and switch is on for data logging.
-
-|-
-|
+ | ( LUA1b &gt; 0 ) AND L05
+ | Timer running and switch is on for data logging. |- |
 L38
-
-|
-L37 AND L33
-
-|
-Fast data logging during Launch and Zoom.
-
-|-
-|
+ | L37 AND L33
+ | Fast data logging during Launch and Zoom. |- |
 L39
-
-|
-L37 AND !L33
-
-|
-Slow data logging during gliding.
-
-|}
+ | L37 AND !L33
+ | Slow data logging during gliding. |}
 ==Adjustment modes==
-
-{| class="prettytable"
-|-
-|
+{| class="prettytable"|- |
 L41
-
-|
-LUA1c = 1
-
-|
-LUA1a = Adj = 1: align flaperon output curves.
-
-|-
-|
+ | LUA1c = 1
+ | LUA1a = Adj = 1: align flaperon output curves. |- |
 L42
-
-|
-LUA1c = 2
-
-|
-LUA1a = Adj = 2: adjust airbrake and aileron travels.
-
-|-
-|
+ | LUA1c = 2
+ | LUA1a = Adj = 2: adjust airbrake and aileron travels. |- |
 L43
-
-|
-LUA1c = 3
-
-|
-LUA1a = Adj = 3: adjust aileron-rudder, differential, brake-elevator, and snap-flap mixes.
-
-|-
-|
+ | LUA1c = 3
+ | LUA1a = Adj = 3: adjust aileron-rudder, differential, brake-elevator, and snap-flap mixes. |- |
 L44
-
-|
-L41 OR L42
-
-|
-Disable aileron and camber for these two adjustment functions.
-
-|}
-
+ | L41 OR L42
+ | Disable aileron and camber for these two adjustment functions. |}
 =Mixers=
-
-{| class="prettytable" 
-|-
-|
-
-CH1:Rudd 
-
-|
-
-I1:Rudd Weight(+100%)<br>
-+= I3:Aile Weight(+GV3:AiR) NoTrim [AilRud]
-
-|
-
-Rudder.
-
-|-
-|
-CH2:Elev 
-
-|
-
-I2:Elev Weight(+100%)<br>
-+= CH26:Brake Weight(-GV5:BkE) Offset(GV5:BkE) Curve(CV3:BrF) [BrkEle]
-
-|
-
-Elevator.
-
-|-
-|
-CH3:Left 
-
-|
-
-I3:Aile Weight(+GV1:Ail) Switch(&#33;L44) Diff(-GV4:Dif)<br>
-+= CH32:Flap Weight(-100%)
-
-|
-
-Left flaperon.
-
-|-
-|
-CH4:Right 
-
-|
-
-I3:Aile Weight(+GV1:Ail) Switch(&#33;L44) Diff(GV4:Dif)<br>
-+= CH32:Flap Weight(+100%)
-
-|
-
-Right flaperon.
-
-|-
-|
-CH26:Brake 
-
-|
-
-I4:Brk Weight(+100%) Curve(CV6:DB)<br>
-&#58;= MAX Weight(+100%) Switch(L22) [BrakeOff]
-
-|
-
-Air brake input.
-
-|-
-|
-CH27:SnpFlp 
-
-|
-
-I5:CbPS Weight(+100%) Offset(-GV6:Snp) [Cbr-Snp]<br>
-&#42;= I2:Elev Weight(+100%) NoTrim Curve(CV4:Snp)
-
-|
-
-Snap-flap, compensated for camber preset.
-
-|-
-|
-CH28:Camber 
-
-|
-
-I6:Cmb Weight(+GV7:Cmb) Flight modes(Cruise, Speed, Float) 
+{| class="prettytable" |- |
+CH1:Rudd | I1:Rudd Weight(+100%)<br>
++= I3:Aile Weight(+GV3:AiR) NoTrim [AilRud] | Rudder. |- |
+CH2:Elev | I2:Elev Weight(+100%)<br>
++= CH26:Brake Weight(-GV5:BkE) Offset(GV5:BkE) Curve(CV3:BrF) [BrkEle] | Elevator. |- |
+CH3:Left | I3:Aile Weight(+GV1:Ail) Switch(&#33;L44) Diff(-GV4:Dif)<br>
++= CH32:Flap Weight(-100%) | Left flaperon. |- |
+CH4:Right | I3:Aile Weight(+GV1:Ail) Switch(&#33;L44) Diff(GV4:Dif)<br>
++= CH32:Flap Weight(+100%) | Right flaperon. |- |
+CH26:Brake | I4:Brk Weight(+100%) Curve(CV6:DB)<br>
+&#58;= MAX Weight(+100%) Switch(L22) [BrakeOff] | Air brake input. |- |
+CH27:SnpFlp | I5:CbPS Weight(+100%) Offset(-GV6:Snp) [Cbr-Snp]<br>
+&#42;= I2:Elev Weight(+100%) NoTrim Curve(CV4:Snp) | Snap-flap, compensated for camber preset. |- |
+CH28:Camber | I6:Cmb Weight(+GV7:Cmb) Flight modes(Cruise, Speed, Float) 
 Offset(-GV7:Cmb) Curve(CV6:DB) [Slider]<br>
 += I5:CbPS Weight(+100%)<br>
-+= CH27:SnpFlp Weight(+100%) Diff(-100%)
-
-|
-
-Camber from slider (if enabled), flight mode preset (throttle trim), and snap-flap.
-
-|-
-|
-CH29:Flap 
-
-|
-
-CH26:Brake Weight(+GV2:Brk) Curve(CV3:BrF)<br>
++= CH27:SnpFlp Weight(+100%) Diff(-100%) | Camber from slider (if enabled), flight mode preset (throttle trim), and snap-flap. |- |
+CH29:Flap | CH26:Brake Weight(+GV2:Brk) Curve(CV3:BrF)<br>
 += MAX Weight(+GV2:Brk) Offset(-100%) [Offset]<br>
-+= CH28:Camber Weight(+100%) Switch(&#33;L42)
-
-|
-
-Flap movement from air brake and camber.
-
-|-
-|
-CH30:AbsAil 
-
-|
-
-I3:Aile Weight(+GV1:Ail) NoTrim Curve(CV5:Abs)
-
-|
-
-Absolute aileron deflection.
-
-|-
-|
-CH31:DnExc 
-
-|
-
-CH29:Flap Weight(+100%) Offset(100%)<br>
-+= CH30:AbsAil Weight(-100%) Diff(GV4:Dif) [AilDown]
-
-|
-
-Amount that total flaperon down travel exceeds -100%.
-
-|-
-|
-
-CH32:Flap 
-
-|
-
-CH29:Flap Weight(+100%)<br>
++= CH28:Camber Weight(+100%) Switch(&#33;L42) | Flap movement from air brake and camber. |- |
+CH30:AbsAil | I3:Aile Weight(+GV1:Ail) NoTrim Curve(CV5:Abs) | Absolute aileron deflection. |- |
+CH31:DnExc | CH29:Flap Weight(+100%) Offset(100%)<br>
++= CH30:AbsAil Weight(-100%) Diff(GV4:Dif) [AilDown] | Amount that total flaperon down travel exceeds -100%. |- |
+CH32:Flap | CH29:Flap Weight(+100%)<br>
 += CH31:DnExc Weight(-100%) Switch(&#33;L42) Diff(100%) [BmpUp]<br>
-&#58;= I7:Aln Weight(+100%) Switch(L41) [Align]
-
-|
-
-Flap movement, bumped up if necessary, to allow aileron travel.
-|}
+&#58;= I7:Aln Weight(+100%) Switch(L41) [Align] | Flap movement, bumped up if necessary, to allow aileron travel. |}
