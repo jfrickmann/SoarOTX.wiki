@@ -1,3 +1,5 @@
+A printable version is available [https://github.com/jfrickmann/SoarOTX/raw/master/wiki/media/SoarOTX%20F3K.pdf here].
+
 =Overview=
 
 This program provides the following features:
