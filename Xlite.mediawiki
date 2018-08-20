@@ -6,6 +6,7 @@ Xlite is a little different from the Taranis models.
 
 Because Xlite has less switches than Taranis, the following switch assignments have been made to the F3K program.
 
+
 {| class="prettytable"
 |-
 
