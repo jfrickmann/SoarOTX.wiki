@@ -4,7 +4,7 @@ Xlite is a little different from the Taranis models.
 *To enter telemetry, long press DOWN.
 *To change telemetry screen, SHIFT + long press LEFT/RIGHT.
 
-Because Xlite has much less switches than Taranis, the following switch assignments have been made.
+Because Xlite has less switches than Taranis, the following switch assignments have been made to the F3K program.
 
 {| class="prettytable"
 |-
