@@ -10,24 +10,6 @@ Because Xlite has less switches than Taranis, the following switch assignments h
 |-
 
 |
-SB↓
-
-|
-Switch allowing altitude announcement 
-
-(should be off during contests).
-
-|-
-
-|
-Off
-
-|
-Variometer switch.
-
-|-
-
-|
 SA↑
 
 |
@@ -40,6 +22,16 @@ SA↓
 
 |
 Switch for float flight mode.
+
+|-
+
+|
+SB↓
+
+|
+Switch allowing altitude announcement 
+
+(should be off during contests).
 
 |-
 
@@ -64,5 +56,13 @@ SD↓
 
 |
 Switch for announcing current altitude every 15 sec.
+
+|-
+
+|
+Off
+
+|
+Variometer switch.
 
 |}
