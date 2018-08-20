@@ -8,6 +8,7 @@ Because Xlite has much less switches than Taranis, the following switch assignme
 
 {| class="prettytable"
 |-
+
 |
 SB↓
 
@@ -17,6 +18,7 @@ Switch allowing altitude announcement
 (should be off during contests).
 
 |-
+
 |
 Off
 
@@ -24,6 +26,7 @@ Off
 Variometer switch.
 
 |-
+
 |
 SA↑
 
@@ -31,6 +34,7 @@ SA↑
 Switch for speed flight mode.
 
 |-
+
 |
 SA↓
 
@@ -38,6 +42,7 @@ SA↓
 Switch for float flight mode.
 
 |-
+
 |
 &#33;SB-
 
@@ -45,6 +50,7 @@ Switch for float flight mode.
 Data logging switch.
 
 |-
+
 |
 SC↓
 
@@ -52,6 +58,7 @@ SC↓
 Trigger switch for launch and timer stop.
 
 |-
+
 |
 SD↓
 
