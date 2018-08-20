@@ -1,5 +1,3 @@
-==Xlite differences==
-
 Xlite is a little different from the Taranis models. 
 *To enter telemetry, long press DOWN.
 *To change telemetry screen, SHIFT + long press LEFT/RIGHT.
