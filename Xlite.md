@@ -5,6 +5,7 @@ Xlite is a little different from the Taranis models.
 *To change telemetry screen, SHIFT + long press LEFT/RIGHT.
 
 Because Xlite has much less switches than Taranis, the following switch assignments have been made.
+
 {| class="prettytable"
 |-
 |
