@@ -9,12 +9,20 @@
 
 =Firmware=
 
-First of all, your transmitter must be updated to firmware version 2.2.1 or higher, and have the “lua” and “luac” build option checked. Open Companion, go to Settings, and check “lua” and “luac”:
-
+First of all, your transmitter must be updated to firmware version 2.2.2 or higher, and have the “lua” and “luac” build option checked. Open Companion, go to Settings, and check “lua” and “luac”:
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/FirmwareBuildOptions.png]]
 
 Then click Download and Check for Updates. Download the firmware and save it, then click Write Firmware to Radio and select the newly downloaded firmware with the "lua" and "luac" build options.
+
+{| class="prettytable"
+|-
+|
+'''You can download the latest version of OpenTX Companion and the SD card files here. ''' <br>
+
+'''If the problem persists, <U>or the timers are not working</U>, then it is probably because the "lua" and “luac” options were not selected before downloading the firmware and flashing the radio, as described below.'''
+
+|}
 
 =Model .otx file and SD card files=
 
