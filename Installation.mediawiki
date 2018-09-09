@@ -18,9 +18,7 @@ Then click Download and Check for Updates. Download the firmware and save it, th
 {| class="prettytable"
 |-
 |
-'''You can download the latest version of OpenTX Companion and the SD card files here. ''' <br>
-
-'''If the problem persists, <U>or the timers are not working</U>, then it is probably because the "lua" and “luac” options were not selected before downloading the firmware and flashing the radio, as described below.'''
+'''You can download the latest version of OpenTX Companion and the SD card files [http://www.open-tx.org/downloads here]. '''
 
 |}
 
