@@ -24,10 +24,12 @@ Then click Download and Check for Updates. Download the firmware and save it, th
 
 =Model .otx file and SD card files=
 
+When the firmware and OpenTX SD card files have been taken care of, it is time to download the SoarOTX program.
+
 {| class="prettytable"
 |-
 |
-'''Download the SoarOTX program files and SD card files from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here]. '''
+'''Download a ZIP archive with the SoarOTX program files and SD card files from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here]. '''
 
 |}
 
