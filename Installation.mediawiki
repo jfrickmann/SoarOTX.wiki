@@ -29,7 +29,7 @@ When the firmware and OpenTX SD card files have been taken care of, it is time t
 {| class="prettytable"
 |-
 |
-'''Download a ZIP archive with the SoarOTX program files and SD card files from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here]. '''
+'''Download a ZIP archive with the SoarOTX program files and the SD card files for SoarOTX from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here]. '''
 
 |}
 
