@@ -19,7 +19,7 @@ Then click Download and Check for Updates. Download the firmware and save it, th
 |-
 |
 '''You can download the latest version of OpenTX Companion and the SD card files [http://www.open-tx.org/downloads here]. 
-Don't forget the SD card files! The link is easy to overlook.'''
+<br> Don't forget the SD card files! The link is easy to overlook.'''
 
 |}
 
