@@ -1,25 +1,20 @@
 =Overview=
 == UNDER CONSTRUCTION - NOT READY YET! ==
-This program for large gliders comes with powerful configuration features, making setup of a new model quick and easy. It also provides timing and score keeping, as well as graphing of telemetry data.
+This program for F3RES gliders provides timing and score keeping, as well as graphing of telemetry data and some setup features.
 
-* Air brake responses for flaps and ailerons can be set arbitrarily with 5-point curves, so e.g. flaps or crow can be configured.
-* There are mixes for aileron differential, aileron-to-rudder, flap-to-elevator, and snap-flap.
-* Camber preset for the current flight mode is adjusted with the throttle trim, making it easy to adjust in flight.
-* Full aileron response is available for any air brake position, as ailerons on both sides are “bumped” up or down, if necessary.
-* Controls and switches can easily be re-assigned to meet personal preferences. 
-* Everything, including channel assignment, servo directions, centering, end points, mixes, and 5-point curves for air brakes and servo outputs for flaps and ailerons, can be configured easily in five sub-menus, where the trim buttons are used to adjust the various parameters and curves.
-* Timing and electronic score card for F3J contests. Scores are saved to the SD card, and can be recalled later.
+* Support for two airbrake servos, and airbrake-to-elevator compensation.
+* Controls and switches can easily be re-assigned to meet personal preferences.
+* Everything, including channel assignment, servo directions, centering, end points, mixes, can be configured easily in the configuration menu.
+* Timing and electronic score card for F3RES contests. Scores are saved to the SD card, and can be recalled later.
 * Graphing of telemetry log data. You can view receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
 
 =Model setup=
 
-The program comes with both rudder, elevator, and left and right v-tail channels; there are not separate versions for cross- and v-tail. This is because the channel outputs can be moved around very easily with the Channel Configurator sub-menu, as described below. Just move the unused channels out of the way.
+Channel outputs can be moved around very easily with the Channel Configurator sub-menu, and airbrake-to-elevator can be adjusted with a trim button in the Adjust sub-menu. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
 
-All global variables should be changed by the menus below; there is no need to change global variables directly. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
+Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menu. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with two sub-menus.
 
-Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with five different sub-menus.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jcf.png]]
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Rcf.png]]
 
 The first sub menu is the Channel Configurator. The small black triangles show the current servo positions. Use ± or Rotary to select a channel. Press ENTER to edit. Use ± or Rotary to select what to edit for the channel. Press ENTER again to edit (selection is blinking). The following items can be edited.
 
@@ -35,35 +30,23 @@ Press EXIT when you are done.<br><br>
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
 
-The second menu is for aligning the 5-point output curves for flap and aileron servos between the left and right sides. Use the throttle stick to move between the five points, and use rudder and aileron trims, respectively, to align flaps and ailerons at each point.
+The second menu is for adjusting the airbrake-to-elevator mix.
 
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jalign.png]]
-
-The third menu is for adjusting the air brake curves. Use the throttle stick to move between the five points, and use throttle and elevator trims, respectively, to set flaps and aileron positions at each point. First, you want to push the throttle stick all the way forward, and set the point where no air brake is applied. Both flaps and ailerons should be in the maximum reflex position here. This is usually where flaps and ailerons are flush with the trailing edge of the wing. Then, move the stick back and set the desired flap and aileron positions at each of the four other points.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jbrkcrv.png]]
-
-The fourth menu is for setting aileron travels for ailerons and flaps, and camber travel for the ailerons. Aileron camber is the amount that the ailerons move when camber is applied by flight mode presets, snap-flaps, and camber on the slider, if it is enabled. Typically, you want to have about the same amount of camber movement for the ailerons as for the flaps.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jailcmb.png]]
-
-The fifth and last menu is for adjusting various mixes. 
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jadjmix.png]]
-
-If you want additional camber on a slider, then set it up under Input 7: Cmb, by changing the input source from MAX to the desired slider.
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Radjust.png]]
 
 =Flying=
 
-Move switch C to neutral position, and then up, to activate Launch mode. Launch mode deactivates the air brake. Pull and release switch F to start the task window timer. When the tow line releases, pull switch F again to start the flight timer and deactivate Launch mode.
+Use ± or Rotary to change the window time, press ENTER to set the flight time in a similar manner. Press MENU to go back to the window time, if needed.
 
-When gliding, the three flight modes Float, Cruise, and Speed can be selected with switch B. Camber preset can be adjusted with the throttle trim for each individual flight mode. Elevator trim is set to mode 0 (Cruise) plus own trim, so you should first trim the model in Cruise mode, before Float and Speed.
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Rsk.png]]
 
-The KAPOW mode for landing moves ailerons and flaps 100% up, and the elevator goes to a fixed position that can be adjusted with the elevator trim. in “classic” KAPOW, the elevator is set to full down, to “dork” the plane into the ground. I use a neutral elevator position to get a “belly flop” instead. KAPOW is enabled by moving switch C to the down position. The radio announces “Landing mode”. KAPOW is then activated by giving more than half air brake and full down elevator.
+Pull and release the Launch switch to start the window. Pull again to start the flight timer. And pull one more time to stop the flight.
 
-After Launch and KAPOW modes, the air brake is disabled, and the radio yells “Flaps up” if the throttle stick is not all the way forward. Re-enable the air brake, and make the radio shut up, by moving the throttle stick all the way forward again.
+After the flight, set the landing points with ± or Rotary, and press ENTER. Press ENTER again to save, or EXIT to start a new flight without saving.
 
-KAPOW mode stops the flight timer. It can also be stopped by pulling switch F again, if you do not use KAPOW for landing.
+The second telemetry screen is a score browser, where you can recall the saved scores.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Rsb.png]]
 
 =Altimeter=
 
@@ -75,15 +58,6 @@ If you have an altimeter sensor connected to your receiver, then the program can
 '''When flying contests, you are not allowed to have altitude feedback, hence, switch A should be centered during contests. '''
 
 |}
-=Timing and score keeping=
-
-The first telemetry screen is used for timing and score keeping. Use ± or Rotary to set the target time between 1 and 99 minutes.
-
-After landing, set landing points with ± or Rotary, and press ENTER. You can press MENU to go back and edit again. Press ENTER to save, or EXIT to start a new flight without saving.
-
-The second telemetry screen is a score browser, where you can recall the saved scores.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Jsb.png]]
 
 =Graphing of log data=
 
@@ -408,164 +382,4 @@ L46
 L42 OR L43
 |
 Disable aileron and camber for these two adjustment functions.
-|}
-
-=Mixers=
-
-{| class="wikitable"
-|-
-|
-CH1&#58;Rudd 
-|
-I1&#58;Rudd Weight(+100%)<br>
-+= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]
-|
-Rudder.
-|-
-|
-CH2&#58;Elev 
-|
-I2&#58;Elev Weight(+100%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
-+= CH23&#58;EleMix Weight(+100%)
-|
-Elevator. Stick input is disabled in KAPOW mode.
-|-
-|
-CH3&#58;RgtAil 
-|
-I3&#58;Aile Weight(+GV1&#58;Ail) Switch(&#33;L46) Diff(GV4&#58;Dif)<br>
-+= CH31&#58;FlpAil Weight(+100%)
-|
-Right aileron.
-|-
-|
-CH4&#58;LftAil 
-|
-I3&#58;Aile Weight(+GV1&#58;Ail) Switch(&#33;L46) Diff(-GV4&#58;Dif)<br>
-+= CH31&#58;FlpAil Weight(-100%)
-|
-Left aileron.
-|-
-|
-CH5&#58;RgtFlp 
-|
-I3&#58;Aile Weight(+GV2&#58;AiF) Switch(&#33;L46) Diff(GV4&#58;Dif)<br>
-+= CH32&#58;Flap Weight(+100%)
-|
-Right flap.
-|-
-|
-CH6&#58;LftFlp 
-|
-I3&#58;Aile Weight(+GV2&#58;AiF) Switch(&#33;L46) Diff(-GV4&#58;Dif)<br>
-+= CH32&#58;Flap Weight(-100%)
-|
-Left flap.
-|-
-|
-CH8&#58;LftV 
-|
-I1&#58;Rudd Weight(+50%)<br>
-+= I2&#58;Elev Weight(-50%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
-+= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]<br>
-+= CH23&#58;EleMix Weight(-50%)
-|
-Left V-tail is 50% rudder - 50% elevator.
-|-
-|
-CH9&#58;RgtV 
-|
-I1&#58;Rudd Weight(+50%)<br>
-+= I2&#58;Elev Weight(+50%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
-+= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]<br>
-+= CH23&#58;EleMix Weight(+50%)
-|
-Right V-tail is 50% rudder + 50% elevator.
-|-
-|
-CH22&#58;Brake 
-|
-I4&#58;Brk Weight(+100%) Curve(CV10&#58;DB)<br>
-&#58;= MAX Weight(+100%) Switch(L33) [BrakeOff]<br>
-&#58;= I8&#58;Adj Weight(+100%) Switch(L43) [Adjust]
-|
-Air brake input, disabled by L33 and overridden by L43 for the airbrake curve adjustment.
-|-
-|
-CH23&#58;EleMix 
-|
-CH22&#58;Brake Weight(-GV6&#58;BkE) Offset(GV6&#58;BkE) Curve(CV5&#58;BrF) [BrkEle]<br>
-+= MAX Weight(+GV6&#58;BkE) Offset(-GV6&#58;BkE) Curve(CV5&#58;BrF) [BEOffs]<br>
-&#58;= MAX Weight(+GV6&#58;BkE) Flight mode(KAPOW) [KAPOW]
-|
-Elevator mix consists of air brake compensation and fixed position for KAPOW.
-|-
-|
-CH25&#58;SnpFlp 
-|
-I5&#58;CbPS Weight(+100%) Offset(-GV7&#58;Snp) [Cbr-Snp]<br>
-&#42;= I2&#58;Elev Weight(+100%) NoTrim Curve(CV7&#58;Snp)
-|
-Snap flap. Maximum deflection is independent of camber preset.
-|-
-|
-CH26&#58;Camber 
-|
-I6&#58;Cmb Weight(+10%) Offset(-10%) Curve(CV10&#58;DB) [Slider]<br>
-+= I5&#58;CbPS Weight(+100%)<br>
-+= CH25&#58;SnpFlp Weight(+100%) Diff(-100%)
-|
-Total camber, including slider input (if enabled), preset, and snap-flap.
-|-
-|
-CH27&#58;FlpAil 
-|
-CH22&#58;Brake Weight(+100%) Curve(CV6&#58;BrA)<br>
-+= CH26&#58;Camber Weight(+GV5&#58;CbA) Switch(&#33;L43)<br>
-&#58;= MAX Weight(+100%) Flight mode(KAPOW)
-|
-Air brake and camber input to the ailerons, or KAPOW all up.
-|-
-|
-CH28&#58;AbsAil 
-|
-I3&#58;Aile Weight(+GV1&#58;Ail) NoTrim Curve(CV9&#58;Abs)
-|
-Absolute aileron deflection.
-|-
-|
-CH29&#58;UpExc 
-|
-CH27&#58;FlpAil Weight(+100%) Offset(-100%)<br>
-+= CH28&#58;AbsAil Weight(+100%) Diff(GV4&#58;Dif) [AilUp]
-|
-Amount that total aileron up travel exceeds 100%.
-|-
-|
-CH30&#58;DnExc 
-|
-CH27&#58;FlpAil Weight(+100%) Offset(100%)<br>
-+= CH28&#58;AbsAil Weight(-100%) Diff(GV4&#58;Dif) [AilDown]
-|
-Amount that total aileron down travel exceeds -100%.
-|-
-|
-CH31&#58;FlpAil 
-|
-CH27&#58;FlpAil Weight(+100%)<br>
-+= CH29&#58;UpExc Weight(-100%) Switch(&#33;L43) Diff(-100%) [BmpDn]<br>
-+= CH30&#58;DnExc Weight(-100%) Switch(&#33;L43) Diff(100%) [BmpUp]<br>
-&#58;= I8&#58;Adj Weight(+100%) Switch(L42) [Align]
-|
-Air brake, camber, and KAPOW input to ailerons, bumped up or down to allow for aileron deflection. Override for alignment mode.
-|-
-|
-CH32&#58;Flap 
-|
-CH22&#58;Brake Weight(+100%) Curve(CV5&#58;BrF)<br>
-+= CH26&#58;Camber Weight(+100%) Switch(&#33;L43)<br>
-&#58;= MAX Weight(+100%) Flight mode(KAPOW)<br>
-&#58;= I8&#58;Adj Weight(+100%) Switch(L42) [Align]
-|
-Airbrake, camber, and KAPOW input to the flaps. Override for alignment mode.
 |}
