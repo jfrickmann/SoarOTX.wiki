@@ -50,7 +50,7 @@ The second telemetry screen is a score browser, where you can recall the saved s
 
 =Altimeter=
 
-If you have an altimeter sensor connected to your receiver, then the program can report your start height and the current altitude. The altimeter is reset every time the scoring menu allows to set the task time. The start height is reported 10 sec. after starting the flight timer, when switch A is either up or down. The variometer sound is turned on, when switch A is down. The current altitude is reported when switch H is pulled down and switch A is either up or down.
+If you have an altimeter sensor connected to your receiver, then the program can report your start height and the current altitude. The altimeter is reset every time the scoring menu allows to set the task time. The start height is reported 3 sec. after starting the flight timer, when switch A is either up or down. The variometer sound is turned on, when switch A is down. The current altitude is reported when switch H is pulled down and switch A is either up or down.
 
 {| class="wikitable"
 |-
