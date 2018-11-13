@@ -2,9 +2,9 @@
 
 [Installation](https://github.com/jfrickmann/SoarOTX/wiki/Installation)
 
-[Xlite](https://github.com/jfrickmann/SoarOTX/wiki/Xlite)
+* [Xlite](https://github.com/jfrickmann/SoarOTX/wiki/Xlite)
 
-[[F3K Program]](https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program)
+[F3K Program](https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program)
 
 [F3J Program](https://github.com/jfrickmann/SoarOTX/wiki/F3J-Program)
 
