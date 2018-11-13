@@ -14,4 +14,4 @@ There are several programs available:
 
 Please see the [Installation instructions](https://github.com/jfrickmann/SoarOTX/wiki/Installation).
 
-Horus transmitters can unfortunately not be supported at this time, because the lack the ability to use keys with Lua scripts. This is a design decision made by the OpenTX team, and outside my control. Sorry!
+Horus transmitters can unfortunately not be supported at this time, because they lack the ability to use keys with Lua scripts. This is a design decision made by the OpenTX team, and outside my control. Sorry!
