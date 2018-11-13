@@ -1,5 +1,5 @@
 =Overview=
-== UNDER CONSTRUCTION - NOT READY YET! ==
+
 This program for F3RES gliders provides timing and score keeping, as well as graphing of telemetry data and some setup features.
 
 * Support for two airbrake servos, and airbrake-to-elevator compensation.
