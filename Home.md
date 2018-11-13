@@ -8,7 +8,7 @@ There are several programs available:
 
 *  [F3J](https://github.com/jfrickmann/SoarOTX/wiki/F3J-Program) for large gliders.
 
-*  [F3RES](https://github.com/jfrickmann/SoarOTX/wiki/F3J-Program) for 2 m F3RES gliders.
+*  [F3RES](https://github.com/jfrickmann/SoarOTX/wiki/F3RES-Program) for 2 m F3RES gliders.
 
 *  [F5J](https://github.com/jfrickmann/SoarOTX/wiki/F5J-Program) for  electric gliders.
 
