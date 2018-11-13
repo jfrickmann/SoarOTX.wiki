@@ -2,7 +2,7 @@
 
 [Installation](https://github.com/jfrickmann/SoarOTX/wiki/Installation)
 
-* [Xlite](https://github.com/jfrickmann/SoarOTX/wiki/Xlite)
+[Xlite transmitter](https://github.com/jfrickmann/SoarOTX/wiki/Xlite)
 
 [F3K Program](https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program)
 
