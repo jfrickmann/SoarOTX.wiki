@@ -1,6 +1,6 @@
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg]]
 
-So far, FrSky Taranis QX7, X9D, and X9D+ transmitters are supported.
+So far, FrSky Taranis QX7, X9D, X9D+, and Xlite transmitters are supported.
 
 There are several programs available:
 
