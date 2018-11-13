@@ -8,6 +8,8 @@
 
 [F3J Program](https://github.com/jfrickmann/SoarOTX/wiki/F3J-Program)
 
+[F3RES Program](https://github.com/jfrickmann/SoarOTX/wiki/F3RES-Program)
+
 [F5J Program](https://github.com/jfrickmann/SoarOTX/wiki/F5J-Program)
 
 [Présentation en Français d'installation F3K](https://docs.google.com/presentation/d/150AcrCCLuts7qyIIeYCMWgLJXZF9rc1SKHlpONHkO6o)
