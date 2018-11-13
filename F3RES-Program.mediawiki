@@ -78,7 +78,7 @@ Notice that individual flights are identified by time gaps and by the flight mod
 |
 L1
 |
-&#33;SA- AND L23
+&#33;SA- AND L18
 |
 Switch allowing altitude announcement (should be off during contests).
 |-
@@ -99,40 +99,26 @@ Switch for speed flight mode.
 |
 L4
 |
-SB↓ AND ----
-|
-Switch for float flight mode.
-|-
-|
-L5
-|
 SC↑ AND ----
 |
 Switch for Launch mode.
 |-
 |
-L6
-|
-SC↓ AND ----
-|
-Switch enabling KAPOW mode.
-|-
-|
-L7
+L5
 |
 &#33;SD- AND ----
 |
 Switch for data logging.
 |-
 |
-L8
+L6
 |
-SF↓ AND ----
+SF↓ OR L37
 |
 Switch for starting and stopping timers.
 |-
 |
-L9
+L7
 |
 SH↓ AND L01
 |
@@ -144,51 +130,32 @@ Switch for announcing current altitude every 15 sec.
 {| class="wikitable"
 |-
 |
-L11
+L9
 |
 TELE1&#58;RBat < 7.0
 |
 Low voltage alarm threshold for receiver battery.
 |-
 |
-L12
+L10
 |
 TELE1&#58;RBat > 0
 |
 Battery voltage sensor connected (don’t alarm all the time&#33;)
 |-
 |
-L13
+L11
 |
-( L11 AND L12 ) AND &#33;L14
+( L9 AND L10 ) AND &#33;L12
 |
 Battery low voltage alarm.
 |-
 |
-L14
+L12
 |
-Sticky(L13, ----) Duration(25s) Delay(0.1s)
+Sticky(L11, ----) Duration(25s) Delay(0.1s)
 |
 Take a 25 sec. break before repeating the alarm.
-|}
-
-==KAPOW mode==
-
-{| class="wikitable"
-|-
-|
-L16
-|
-( I4&#58;Brk < 0 ) AND L06
-|
-Airbrake on and KAPOW enabled.
-|-
-|
-L17
-|
-( Ele > 90 ) AND L16
-|
-… and elevator down&#58; KAPOW flight mode.
 |}
 
 ==Timer control==
@@ -196,53 +163,60 @@ L17
 {| class="wikitable"
 |-
 |
-L19
+L14
 |
 LUA1a = 1
 |
 LUA1a = Tmr is on&#58; allow starting the task window timer.
 |-
 |
-L20
+L15
 |
-( Edge(L08, [0&#58;0]) ) AND L19
+( Edge(L06, [0&#58;0]) ) AND L14
 |
 Timer switch is released; start the window timer.
 |-
 |
-L21
+L16
 |
-Sticky(L20, L25)
+Sticky(L15, L21)
 |
 Task window timer.
 |-
 |
-L22
+L17
 |
-( Edge(&#33;L08, [0&#58;0]) ) AND L21
+( Edge(&#33;L06, [0&#58;0]) ) AND L16
 |
 Window running and timer switch is pulled&#58; start the flight timer.
 |-
 |
-L23
+L18
 |
-Sticky(L22, L25)
+Sticky(L17, L21)
 |
 Flight timer.
 |-
 |
-L24
+L19
 |
-Edge(&#33;L08, [0&#58;0])
+Edge(&#33;L06, [0&#58;0]) AND L18
 |
-Timer switch is pulled.
+Timer switch is pulled again.
 |-
 |
-L25
+L20
 |
-( L17 OR L24 ) AND L23
+Timer1 < 0
 |
-Timer switch or KAPOW&#58; stop timers.
+Window timer has expired.
+|-
+|
+L21
+|
+L19 OR L20
+|
+Timer switch pulled or window has expired; stop timers.
 |}
 
 ==Launch mode==
@@ -250,58 +224,25 @@ Timer switch or KAPOW&#58; stop timers.
 {| class="wikitable"
 |-
 |
-L27
+L23
 |
-Edge(&#33;L05, [0&#58;0])
+Edge(&#33;L04, [0&#58;0])
 |
 Launch mode switch is triggered.
 |-
 |
-L28
+L24
 |
-&#33;L05 OR L22
+&#33;L04 OR L17
 |
 Launch mode switch is deactivated or flight timer started&#58; de-activate Launch mode.
 |-
 |
-L29
+L25
 |
-Sticky(L27, L28)
+Sticky(L23, L24)
 |
 Launch mode.
-|}
-
-==Disable air brake==
-
-{| class="wikitable"
-|-
-|
-L31
-|
-L29 OR L17
-|
-Launch or KAPOW mode&#58; disable air brake.
-|-
-|
-L32
-|
-( I4&#58;Brk > 90 ) AND &#33;L31
-|
-Stick up&#58; re-enable air brake.
-|-
-|
-L33
-|
-Sticky(L31, L32)
-|
-Air brake is disabled.
-|-
-|
-L34
-|
-( L33 AND &#33;L31 ) AND &#33;L32 Delay(3s)
-|
-“Flaps up” warning.
 |}
 
 ==Launch Altitude==
@@ -310,16 +251,16 @@ L34
 
 |-
 |
-L36
+L27
 |
-Sticky(L22, ----) Duration(10s)
+Sticky(L17, ----) Duration(3s)
 |
-Wait 10 sec. after starting the flight timer.
+Wait 3 sec. after starting the flight timer.
 |-
 |
-L37
+L28
 |
-( Edge(L36, [0&#58;0]) ) AND L01
+( Edge(L27, [0&#58;0]) ) AND L01
 |
 Report Launch height.
 |}
@@ -330,56 +271,37 @@ Report Launch height.
 
 |-
 |
-L39
+L30
 |
-Edge(&#33;L19, [0&#58;0])
+Edge(&#33;L14, [0&#58;0])
 |
 Reset altimeter before start of flight.
 |-
 |
-L40
+L31
 |
-L07 AND L21
+L05 AND L16
 |
 Data logging.
-|}
-
-==Adjustment modes==
-
-{| class="wikitable"
 |-
 |
-L42
+L33
 |
 LUA1b = 1
 |
-LUA1a = Adj = 1&#58; align flaps and aileron output curves.
+LUA1a = Adj = 1&#58; adjust brake-elevator mix.
 |-
 |
-L43
+L35
 |
-LUA1b = 2
+I3&#58;Brk < 90 Delay(10s)
 |
-LUA1a = Adj = 2&#58; adjust airbrake curves.
+Play "spoiler up" warning.
 |-
 |
-L44
+L37
 |
-LUA1b = 3
+AND(L06, ----) Duration(0.3s)
 |
-LUA1a = Adj = 3&#58; adjust flaperon, aileron, and aileron camber.
-|-
-|
-L45
-|
-LUA1b = 4
-|
-LUA1a = Adj = 4&#58; adjust aileron-rudder, differential, brake-elevator, and snap-flap mixes.
-|-
-|
-L46
-|
-L42 OR L43
-|
-Disable aileron and camber for these two adjustment functions.
+Make sure that the timer switch is active for at least 0.3s, so the timer "gets the memo".
 |}
