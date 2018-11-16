@@ -61,9 +61,11 @@ Dive into the TELEMETRY menu and select “Discover new sensors”. Then set the
 
 Edit the “RBat” sensor, and set Source 1 to “RxBt” (or “A1” in some cases).
 
-If you need to change the battery voltage warning threshold, then do so in logical switch line where it says "RBat < 7.0".
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryRBat.png]]
+
+Set the battery voltage warning threshold in logical switch line where it says "RBat < 7.0".
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryLS-LV.png]]
 
 If you have an altimeter, then edit the “Alti” sensor, and set Source 1 to “Alt”.
 
