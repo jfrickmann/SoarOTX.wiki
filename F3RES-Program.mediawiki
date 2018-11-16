@@ -10,6 +10,12 @@ This program for F3RES gliders provides timing and score keeping, as well as gra
 
 =Model setup=
 
+{| class="wikitable"
+|-
+|
+''' Please read the [https://github.com/jfrickmann/SoarOTX/wiki/Installation Installation instructions] before proceeding! '''
+|}
+
 Channel outputs can be moved around very easily with the Channel Configurator sub-menu, and airbrake-to-elevator can be adjusted with a trim button in the Adjust sub-menu. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
 
 Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menu. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with two sub-menus.
