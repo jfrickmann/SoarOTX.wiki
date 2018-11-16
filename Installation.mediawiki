@@ -1,12 +1,3 @@
-{| class="prettytable"
-|-
-|
-'''Sometimes, the telemetry menus crash the first time they are opened. Just cycle power on your radio, and it should work then. Lua errors do not affect control of the plane. ''' <br>
-
-'''If the problem persists, <U>or the timers are not working</U>, then it is probably because the "lua" and “luac” options were not selected before downloading the firmware and flashing the radio, as described below.'''
-
-|}
-
 =Firmware=
 
 First of all, your transmitter must be updated to firmware version 2.2.2 or higher, and have the “lua” and “luac” build option checked. Open Companion, go to Settings, and check “lua” and “luac”:
@@ -34,9 +25,7 @@ When the firmware and OpenTX SD card files have been taken care of, it is time t
 
 |}
 
-Next, copy the files from the SCRIPTS and IMAGES folders over to your radio’s SD card. Drag the entire folders over, and merge the files into the existing folders on your radio’s SD card. If prompted, select overwrite existing files.
-
-Finally, copy the radio program over to your radio:
+Next, copy the radio program over to your radio:
 
 * Open the .otx file for your transmitter in Companion.
 * Read models and settings from your own radio.
@@ -44,6 +33,17 @@ Finally, copy the radio program over to your radio:
 * Write models and settings to the radio from your own file.
 * Before you bind the receiver, edit Receiver No. and choose a unique number. When you press ENTER, it will warn you if you have not chosen a unique ID:
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/RxId.png]]
+
+Finally, copy the files from the SCRIPTS and IMAGES folders over to your radio’s SD card. Drag the entire folders over, and merge the files into the existing folders on your radio’s SD card. If prompted, select overwrite existing files.
+
+{| class="prettytable"
+|-
+|
+'''Sometimes, the telemetry menus crash the first time they are opened. Just cycle power on your radio, and it should work then. Lua errors do not affect control of the plane. ''' <br>
+
+'''If the problem persists, <U>or the timers are not working</U>, then it is probably because the "lua" and “luac” options were not selected before downloading the firmware and flashing the radio, as described below.'''
+
+|}
 
 =Telemetry setup=
 
