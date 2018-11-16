@@ -1,5 +1,3 @@
-=SoarOTX Sailplane Programs for Taranis Transmitters=
-
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg]]
 
 SoarOTX is a family of radio programs for sailplanes. The package also includes a number of Lua script telemetry screens for timing and score keeping, browsing saved scores, graphing of telemetry data (e.g. altitude graphs), and model setup and configuration.
