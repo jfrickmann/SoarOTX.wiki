@@ -16,7 +16,59 @@ This program for F3RES gliders provides timing and score keeping, as well as gra
 ''' Please read the [https://github.com/jfrickmann/SoarOTX/wiki/Installation Installation instructions] before proceeding! '''
 |}
 
-Channel outputs can be moved around very easily with the Channel Configurator sub-menu, and airbrake-to-elevator can be adjusted with a trim button in the Adjust sub-menu. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
+Channel outputs can be moved around very easily with the Channel Configurator sub-menu, and airbrake-to-elevator can be adjusted with a trim button in the Adjust sub-menu. If you want to re-assign switches, then do so under logical switches - please refer to the table below.
+
+{| class="wikitable"
+|-
+|
+L1
+|
+&#33;SA- AND L18
+|
+Switch allowing altitude announcement (should be off during contests).
+|-
+|
+L2
+|
+SA↓ AND ----
+|
+Variometer switch.
+|-
+|
+L3
+|
+SB↑ AND ----
+|
+Switch for speed flight mode.
+|-
+|
+L4
+|
+SC↑ AND ----
+|
+Switch for Launch mode.
+|-
+|
+L5
+|
+&#33;SD- AND ----
+|
+Switch for data logging.
+|-
+|
+L6
+|
+SF↓ OR L37
+|
+Switch for starting and stopping timers.
+|-
+|
+L7
+|
+SH↓ AND L01
+|
+Switch for announcing current altitude every 15 sec.
+|}
 
 Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menu. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with two sub-menus.
 
@@ -74,240 +126,3 @@ Data for the current model on the same day is shown. If you want to look at yest
 Notice that individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then check that the FM sensor is working correctly, and that its data is being recorded.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Jgraph.png]]
-
-=Logical switches=
-
-==Switch assignment==
-
-{| class="wikitable"
-|-
-|
-L1
-|
-&#33;SA- AND L18
-|
-Switch allowing altitude announcement (should be off during contests).
-|-
-|
-L2
-|
-SA↓ AND ----
-|
-Variometer switch.
-|-
-|
-L3
-|
-SB↑ AND ----
-|
-Switch for speed flight mode.
-|-
-|
-L4
-|
-SC↑ AND ----
-|
-Switch for Launch mode.
-|-
-|
-L5
-|
-&#33;SD- AND ----
-|
-Switch for data logging.
-|-
-|
-L6
-|
-SF↓ OR L37
-|
-Switch for starting and stopping timers.
-|-
-|
-L7
-|
-SH↓ AND L01
-|
-Switch for announcing current altitude every 15 sec.
-|}
-
-==Battery voltage alarm==
-
-{| class="wikitable"
-|-
-|
-L9
-|
-TELE1&#58;RBat < 7.0
-|
-Low voltage alarm threshold for receiver battery.
-|-
-|
-L10
-|
-TELE1&#58;RBat > 0
-|
-Battery voltage sensor connected (don’t alarm all the time&#33;)
-|-
-|
-L11
-|
-( L9 AND L10 ) AND &#33;L12
-|
-Battery low voltage alarm.
-|-
-|
-L12
-|
-Sticky(L11, ----) Duration(25s) Delay(0.1s)
-|
-Take a 25 sec. break before repeating the alarm.
-|}
-
-==Timer control==
-
-{| class="wikitable"
-|-
-|
-L14
-|
-LUA1a = 1
-|
-LUA1a = Tmr is on&#58; allow starting the task window timer.
-|-
-|
-L15
-|
-( Edge(L06, [0&#58;0]) ) AND L14
-|
-Timer switch is released; start the window timer.
-|-
-|
-L16
-|
-Sticky(L15, L21)
-|
-Task window timer.
-|-
-|
-L17
-|
-( Edge(&#33;L06, [0&#58;0]) ) AND L16
-|
-Window running and timer switch is pulled&#58; start the flight timer.
-|-
-|
-L18
-|
-Sticky(L17, L21)
-|
-Flight timer.
-|-
-|
-L19
-|
-Edge(&#33;L06, [0&#58;0]) AND L18
-|
-Timer switch is pulled again.
-|-
-|
-L20
-|
-Timer1 < 0
-|
-Window timer has expired.
-|-
-|
-L21
-|
-L19 OR L20
-|
-Timer switch pulled or window has expired; stop timers.
-|}
-
-==Launch mode==
-
-{| class="wikitable"
-|-
-|
-L23
-|
-Edge(&#33;L04, [0&#58;0])
-|
-Launch mode switch is triggered.
-|-
-|
-L24
-|
-&#33;L04 OR L17
-|
-Launch mode switch is deactivated or flight timer started&#58; de-activate Launch mode.
-|-
-|
-L25
-|
-Sticky(L23, L24)
-|
-Launch mode.
-|}
-
-==Launch Altitude==
-
-{| class="wikitable"
-
-|-
-|
-L27
-|
-Sticky(L17, ----) Duration(3s)
-|
-Wait 3 sec. after starting the flight timer.
-|-
-|
-L28
-|
-( Edge(L27, [0&#58;0]) ) AND L01
-|
-Report Launch height.
-|}
-
-==Miscellaneous==
-
-{| class="wikitable"
-
-|-
-|
-L30
-|
-Edge(&#33;L14, [0&#58;0])
-|
-Reset altimeter before start of flight.
-|-
-|
-L31
-|
-L05 AND L16
-|
-Data logging.
-|-
-|
-L33
-|
-LUA1b = 1
-|
-LUA1a = Adj = 1&#58; adjust brake-elevator mix.
-|-
-|
-L35
-|
-I3&#58;Brk < 90 Delay(10s)
-|
-Play "spoiler up" warning.
-|-
-|
-L37
-|
-AND(L06, ----) Duration(0.3s)
-|
-Make sure that the timer switch is active for at least 0.3s, so the timer "gets the memo".
-|}
