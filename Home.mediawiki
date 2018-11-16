@@ -6,6 +6,6 @@ The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program F3K], [https://githu
 
 The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs F3K Simple and F3K RE programs] do not have telemetry screens for graphing of log data and model configuration, and the mixes are more simple and conventional. They do not require the special installation scripts that are needed for the full featured programs. 
 
-The score keeping screen that is used by F3K Simple and F3K RE can also easily be set up to work with third party programs - please [https://github.com/jfrickmann/SoarOTX/wiki/Score-Keeping-for-Third-Party-Programs see this guide].
+Please see [https://github.com/jfrickmann/SoarOTX/wiki/Score-Keeping-for-Third-Party-Programs this guide], if you want to add the timing and score keeping screen to a third party program.
 
 So far, FrSky Taranis QX7, X9D, X9D+, and Xlite transmitters are supported. Please see the [https://github.com/jfrickmann/SoarOTX/wiki/Xlite special instructions for the Xlite]. Horus transmitters can unfortunately not be supported at this time, because they lack the ability to use keys with Lua scripts. This is a design decision made by the OpenTX team, and outside my control. Sorry!
