@@ -21,7 +21,73 @@ This program for large gliders comes with powerful configuration features, makin
 
 The program comes with both rudder, elevator, and left and right v-tail channels; there are not separate versions for cross- and v-tail. This is because the channel outputs can be moved around very easily with the Channel Configurator sub-menu, as described below. Just move the unused channels out of the way.
 
-All global variables should be changed by the menus below; there is no need to change global variables directly. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
+All global variables should be changed by the menus below; there is no need to change global variables directly. If you want to re-assign switches, then do so under logical switches - please refer to the table below.
+
+{| class="wikitable"
+|-
+|
+L1
+|
+&#33;SA- AND L23
+|
+Switch allowing altitude announcement (should be off during contests).
+|-
+|
+L2
+|
+SA↓ AND ----
+|
+Variometer switch.
+|-
+|
+L3
+|
+SB↑ AND ----
+|
+Switch for speed flight mode.
+|-
+|
+L4
+|
+SB↓ AND ----
+|
+Switch for float flight mode.
+|-
+|
+L5
+|
+SC↑ AND ----
+|
+Switch for Launch mode.
+|-
+|
+L6
+|
+SC↓ AND ----
+|
+Switch enabling KAPOW mode.
+|-
+|
+L7
+|
+&#33;SD- AND ----
+|
+Switch for data logging.
+|-
+|
+L8
+|
+SF↓ OR L48
+|
+Switch for starting and stopping timers.
+|-
+|
+L9
+|
+SH↓ AND L01
+|
+Switch for announcing current altitude every 15 sec.
+|}
 
 Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with five different sub-menus.
 
@@ -100,478 +166,3 @@ Data for the current model on the same day is shown. If you want to look at yest
 Notice that individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then check that the FM sensor is working correctly, and that its data is being recorded.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Jgraph.png]]
-
-=Logical switches=
-
-==Switch assignment==
-
-{| class="wikitable"
-|-
-|
-L1
-|
-&#33;SA- AND L23
-|
-Switch allowing altitude announcement (should be off during contests).
-|-
-|
-L2
-|
-SA↓ AND ----
-|
-Variometer switch.
-|-
-|
-L3
-|
-SB↑ AND ----
-|
-Switch for speed flight mode.
-|-
-|
-L4
-|
-SB↓ AND ----
-|
-Switch for float flight mode.
-|-
-|
-L5
-|
-SC↑ AND ----
-|
-Switch for Launch mode.
-|-
-|
-L6
-|
-SC↓ AND ----
-|
-Switch enabling KAPOW mode.
-|-
-|
-L7
-|
-&#33;SD- AND ----
-|
-Switch for data logging.
-|-
-|
-L8
-|
-SF↓ AND ----
-|
-Switch for starting and stopping timers.
-|-
-|
-L9
-|
-SH↓ AND L01
-|
-Switch for announcing current altitude every 15 sec.
-|}
-
-==Battery voltage alarm==
-
-{| class="wikitable"
-|-
-|
-L11
-|
-TELE1&#58;RBat < 7.0
-|
-Low voltage alarm threshold for receiver battery.
-|-
-|
-L12
-|
-TELE1&#58;RBat > 0
-|
-Battery voltage sensor connected (don’t alarm all the time&#33;)
-|-
-|
-L13
-|
-( L11 AND L12 ) AND &#33;L14
-|
-Battery low voltage alarm.
-|-
-|
-L14
-|
-Sticky(L13, ----) Duration(25s) Delay(0.1s)
-|
-Take a 25 sec. break before repeating the alarm.
-|}
-
-==KAPOW mode==
-
-{| class="wikitable"
-|-
-|
-L16
-|
-( I4&#58;Brk < 0 ) AND L06
-|
-Airbrake on and KAPOW enabled.
-|-
-|
-L17
-|
-( Ele > 90 ) AND L16
-|
-… and elevator down&#58; KAPOW flight mode.
-|}
-
-==Timer control==
-
-{| class="wikitable"
-|-
-|
-L19
-|
-LUA1a = 1
-|
-LUA1a = Tmr is on&#58; allow starting the task window timer.
-|-
-|
-L20
-|
-( Edge(L08, [0&#58;0]) ) AND L19
-|
-Timer switch is released; start the window timer.
-|-
-|
-L21
-|
-Sticky(L20, L25)
-|
-Task window timer.
-|-
-|
-L22
-|
-( Edge(&#33;L08, [0&#58;0]) ) AND L21
-|
-Window running and timer switch is pulled&#58; start the flight timer.
-|-
-|
-L23
-|
-Sticky(L22, L25)
-|
-Flight timer.
-|-
-|
-L24
-|
-Edge(&#33;L08, [0&#58;0])
-|
-Timer switch is pulled.
-|-
-|
-L25
-|
-( L17 OR L24 ) AND L23
-|
-Timer switch or KAPOW&#58; stop timers.
-|}
-
-==Launch mode==
-
-{| class="wikitable"
-|-
-|
-L27
-|
-Edge(&#33;L05, [0&#58;0])
-|
-Launch mode switch is triggered.
-|-
-|
-L28
-|
-&#33;L05 OR L22
-|
-Launch mode switch is deactivated or flight timer started&#58; de-activate Launch mode.
-|-
-|
-L29
-|
-Sticky(L27, L28)
-|
-Launch mode.
-|}
-
-==Disable air brake==
-
-{| class="wikitable"
-|-
-|
-L31
-|
-L29 OR L17
-|
-Launch or KAPOW mode&#58; disable air brake.
-|-
-|
-L32
-|
-( I4&#58;Brk > 90 ) AND &#33;L31
-|
-Stick up&#58; re-enable air brake.
-|-
-|
-L33
-|
-Sticky(L31, L32)
-|
-Air brake is disabled.
-|-
-|
-L34
-|
-( L33 AND &#33;L31 ) AND &#33;L32 Delay(3s)
-|
-“Flaps up” warning.
-|}
-
-==Launch Altitude==
-
-{| class="wikitable"
-
-|-
-|
-L36
-|
-Sticky(L22, ----) Duration(10s)
-|
-Wait 10 sec. after starting the flight timer.
-|-
-|
-L37
-|
-( Edge(L36, [0&#58;0]) ) AND L01
-|
-Report Launch height.
-|}
-
-==Miscellaneous==
-
-{| class="wikitable"
-
-|-
-|
-L39
-|
-Edge(&#33;L19, [0&#58;0])
-|
-Reset altimeter before start of flight.
-|-
-|
-L40
-|
-L07 AND L21
-|
-Data logging.
-|}
-
-==Adjustment modes==
-
-{| class="wikitable"
-|-
-|
-L42
-|
-LUA1b = 1
-|
-LUA1a = Adj = 1&#58; align flaps and aileron output curves.
-|-
-|
-L43
-|
-LUA1b = 2
-|
-LUA1a = Adj = 2&#58; adjust airbrake curves.
-|-
-|
-L44
-|
-LUA1b = 3
-|
-LUA1a = Adj = 3&#58; adjust flaperon, aileron, and aileron camber.
-|-
-|
-L45
-|
-LUA1b = 4
-|
-LUA1a = Adj = 4&#58; adjust aileron-rudder, differential, brake-elevator, and snap-flap mixes.
-|-
-|
-L46
-|
-L42 OR L43
-|
-Disable aileron and camber for these two adjustment functions.
-|}
-
-=Mixers=
-
-{| class="wikitable"
-|-
-|
-CH1&#58;Rudd 
-|
-I1&#58;Rudd Weight(+100%)<br>
-+= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]
-|
-Rudder.
-|-
-|
-CH2&#58;Elev 
-|
-I2&#58;Elev Weight(+100%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
-+= CH23&#58;EleMix Weight(+100%)
-|
-Elevator. Stick input is disabled in KAPOW mode.
-|-
-|
-CH3&#58;RgtAil 
-|
-I3&#58;Aile Weight(+GV1&#58;Ail) Switch(&#33;L46) Diff(GV4&#58;Dif)<br>
-+= CH31&#58;FlpAil Weight(+100%)
-|
-Right aileron.
-|-
-|
-CH4&#58;LftAil 
-|
-I3&#58;Aile Weight(+GV1&#58;Ail) Switch(&#33;L46) Diff(-GV4&#58;Dif)<br>
-+= CH31&#58;FlpAil Weight(-100%)
-|
-Left aileron.
-|-
-|
-CH5&#58;RgtFlp 
-|
-I3&#58;Aile Weight(+GV2&#58;AiF) Switch(&#33;L46) Diff(GV4&#58;Dif)<br>
-+= CH32&#58;Flap Weight(+100%)
-|
-Right flap.
-|-
-|
-CH6&#58;LftFlp 
-|
-I3&#58;Aile Weight(+GV2&#58;AiF) Switch(&#33;L46) Diff(-GV4&#58;Dif)<br>
-+= CH32&#58;Flap Weight(-100%)
-|
-Left flap.
-|-
-|
-CH8&#58;LftV 
-|
-I1&#58;Rudd Weight(+50%)<br>
-+= I2&#58;Elev Weight(-50%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
-+= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]<br>
-+= CH23&#58;EleMix Weight(-50%)
-|
-Left V-tail is 50% rudder - 50% elevator.
-|-
-|
-CH9&#58;RgtV 
-|
-I1&#58;Rudd Weight(+50%)<br>
-+= I2&#58;Elev Weight(+50%) Flight modes(Cruise, Launch, Speed, Float, FM5, FM6, FM7, FM8)<br>
-+= I3&#58;Aile Weight(+GV3&#58;AiR) NoTrim [AileRudd]<br>
-+= CH23&#58;EleMix Weight(+50%)
-|
-Right V-tail is 50% rudder + 50% elevator.
-|-
-|
-CH22&#58;Brake 
-|
-I4&#58;Brk Weight(+100%) Curve(CV10&#58;DB)<br>
-&#58;= MAX Weight(+100%) Switch(L33) [BrakeOff]<br>
-&#58;= I8&#58;Adj Weight(+100%) Switch(L43) [Adjust]
-|
-Air brake input, disabled by L33 and overridden by L43 for the airbrake curve adjustment.
-|-
-|
-CH23&#58;EleMix 
-|
-CH22&#58;Brake Weight(-GV6&#58;BkE) Offset(GV6&#58;BkE) Curve(CV5&#58;BrF) [BrkEle]<br>
-+= MAX Weight(+GV6&#58;BkE) Offset(-GV6&#58;BkE) Curve(CV5&#58;BrF) [BEOffs]<br>
-&#58;= MAX Weight(+GV6&#58;BkE) Flight mode(KAPOW) [KAPOW]
-|
-Elevator mix consists of air brake compensation and fixed position for KAPOW.
-|-
-|
-CH25&#58;SnpFlp 
-|
-I5&#58;CbPS Weight(+100%) Offset(-GV7&#58;Snp) [Cbr-Snp]<br>
-&#42;= I2&#58;Elev Weight(+100%) NoTrim Curve(CV7&#58;Snp)
-|
-Snap flap. Maximum deflection is independent of camber preset.
-|-
-|
-CH26&#58;Camber 
-|
-I6&#58;Cmb Weight(+10%) Offset(-10%) Curve(CV10&#58;DB) [Slider]<br>
-+= I5&#58;CbPS Weight(+100%)<br>
-+= CH25&#58;SnpFlp Weight(+100%) Diff(-100%)
-|
-Total camber, including slider input (if enabled), preset, and snap-flap.
-|-
-|
-CH27&#58;FlpAil 
-|
-CH22&#58;Brake Weight(+100%) Curve(CV6&#58;BrA)<br>
-+= CH26&#58;Camber Weight(+GV5&#58;CbA) Switch(&#33;L43)<br>
-&#58;= MAX Weight(+100%) Flight mode(KAPOW)
-|
-Air brake and camber input to the ailerons, or KAPOW all up.
-|-
-|
-CH28&#58;AbsAil 
-|
-I3&#58;Aile Weight(+GV1&#58;Ail) NoTrim Curve(CV9&#58;Abs)
-|
-Absolute aileron deflection.
-|-
-|
-CH29&#58;UpExc 
-|
-CH27&#58;FlpAil Weight(+100%) Offset(-100%)<br>
-+= CH28&#58;AbsAil Weight(+100%) Diff(GV4&#58;Dif) [AilUp]
-|
-Amount that total aileron up travel exceeds 100%.
-|-
-|
-CH30&#58;DnExc 
-|
-CH27&#58;FlpAil Weight(+100%) Offset(100%)<br>
-+= CH28&#58;AbsAil Weight(-100%) Diff(GV4&#58;Dif) [AilDown]
-|
-Amount that total aileron down travel exceeds -100%.
-|-
-|
-CH31&#58;FlpAil 
-|
-CH27&#58;FlpAil Weight(+100%)<br>
-+= CH29&#58;UpExc Weight(-100%) Switch(&#33;L43) Diff(-100%) [BmpDn]<br>
-+= CH30&#58;DnExc Weight(-100%) Switch(&#33;L43) Diff(100%) [BmpUp]<br>
-&#58;= I8&#58;Adj Weight(+100%) Switch(L42) [Align]
-|
-Air brake, camber, and KAPOW input to ailerons, bumped up or down to allow for aileron deflection. Override for alignment mode.
-|-
-|
-CH32&#58;Flap 
-|
-CH22&#58;Brake Weight(+100%) Curve(CV5&#58;BrF)<br>
-+= CH26&#58;Camber Weight(+100%) Switch(&#33;L43)<br>
-&#58;= MAX Weight(+100%) Flight mode(KAPOW)<br>
-&#58;= I8&#58;Adj Weight(+100%) Switch(L42) [Align]
-|
-Airbrake, camber, and KAPOW input to the flaps. Override for alignment mode.
-|}
