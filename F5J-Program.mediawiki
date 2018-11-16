@@ -14,6 +14,12 @@ This program for electric gliders comes with powerful configuration features, ma
 
 =Model setup=
 
+{| class="wikitable"
+|-
+|
+''' Please read the [https://github.com/jfrickmann/SoarOTX/wiki/Installation Installation instructions] before proceeding! '''
+|}
+
 The program comes with both rudder, elevator, and left and right v-tail channels; there are not separate versions for cross- and v-tail. This is because the channel outputs can be moved around very easily with the Channel Configurator sub-menu, as described below. Just move the unused channels out of the way.
 
 All global variables should be changed by the menus below; there is no need to change global variables directly. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
