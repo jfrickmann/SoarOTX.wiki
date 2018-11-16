@@ -2,7 +2,7 @@
 
 SoarOTX is a family of radio programs for sailplanes. The package also includes a number of Lua script telemetry screens for timing and score keeping, browsing saved scores, graphing of telemetry data (e.g. altitude graphs), and model setup and configuration.
 
-The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program F3K], [https://github.com/jfrickmann/SoarOTX/wiki/F3J-Program F3J], [https://github.com/jfrickmann/SoarOTX/wiki/F5J-Program F5J], and [https://github.com/jfrickmann/SoarOTX/wiki/F3RES-Program F3RES] programs offer the full set of features, but require a few extra steps for installation. Therefore, please follow the [https://github.com/jfrickmann/SoarOTX/wiki/Installation installation instructions] carefully!
+The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program F3K], [https://github.com/jfrickmann/SoarOTX/wiki/F3J-Program F3J], [https://github.com/jfrickmann/SoarOTX/wiki/F5J-Program F5J], and [https://github.com/jfrickmann/SoarOTX/wiki/F3RES-Program F3RES] programs offer the full set of features, but require firmware with some special options enabled. Therefore, please follow the [https://github.com/jfrickmann/SoarOTX/wiki/Installation installation instructions] carefully!
 
 The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs F3K Simple and F3K RE programs] do not have telemetry screens for graphing of log data and model configuration, and the mixes are more simple and conventional. They only require OpenTX 2.2 to work. 
 
