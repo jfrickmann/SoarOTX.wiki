@@ -39,7 +39,7 @@ Finally, copy the files from the SCRIPTS and IMAGES folders over to your radio�
 {| class="prettytable"
 |-
 |
-'''Sometimes, the telemetry menus crash the first time they are opened. Just cycle power on your radio, and it should work then. Lua errors do not affect control of the plane. ''' <br>
+'''Sometimes, the telemetry menus crash the first time they are opened. Just cycle power on your radio, and it should work then. Lua errors do not affect control of the plane. ''' <br><br>
 
 '''If the problem persists, <U>or the timers are not working</U>, then it is probably because the "lua" and “luac” options were not selected before downloading the firmware and flashing the radio, as described above.'''
 
@@ -61,7 +61,7 @@ Dive into the TELEMETRY menu and select “Discover new sensors”. Then set the
 
 Edit the “RBat” sensor, and set Source 1 to “RxBt” (or “A1” in some cases).
 
-If you need to change the battery voltage warning threshold, then do so in logical switch line L09.
+If you need to change the battery voltage warning threshold, then do so in logical switch line where it says "7.0V".
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryRBat.png]]
 
