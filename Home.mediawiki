@@ -1,0 +1,21 @@
+=SoarOTX Sailplane Programs for Taranis Transmitters=
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg]]
+
+SoarOTX is a family of radio programs for sailplanes. The package also includes a number of Lua script telemetry screens for timing and score keeping, browsing saved scores, graphing of telemetry data (e.g. altitude graphs), and model setup and configuration.
+
+The following programs offer the full set of features, but require a few extra steps for installation. Therefore, please follow the [https://github.com/jfrickmann/SoarOTX/wiki/Installation installation instructions] carefully!
+
+*  [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program F3K] for DLG hand launch gliders.
+
+*  [https://github.com/jfrickmann/SoarOTX/wiki/F3J-Program F3J] for large gliders.
+
+*  [https://github.com/jfrickmann/SoarOTX/wiki/F3RES-Program F3RES] for 2 m F3RES gliders.
+
+*  [https://github.com/jfrickmann/SoarOTX/wiki/F5J-Program F5J] for  electric gliders.
+
+The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-%22Simple%22-and-F3K-RE-Programs F3K "Simple" and F3K RE] only require standard OpenTX version 2.2 to work. They do not have telemetry screens for graphing of log data and model configuration, and the mixes are more simple and conventional.
+
+The score keeping screen that is used by F3K "Simple" and F3K RE can also easily be set up to work with third party programs - please [https://github.com/jfrickmann/SoarOTX/wiki/Score-Keeping-for-Third-Party-Programs see this guide].
+
+So far, FrSky Taranis QX7, X9D, X9D+, and Xlite transmitters are supported. Please see the [https://github.com/jfrickmann/SoarOTX/wiki/Xlite special instructions for the Xlite]. Horus transmitters can unfortunately not be supported at this time, because they lack the ability to use keys with Lua scripts. This is a design decision made by the OpenTX team, and outside my control. Sorry!
