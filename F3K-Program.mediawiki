@@ -19,6 +19,12 @@ This program provides the following features:
 
 =Model setup=
 
+{| class="wikitable"
+|-
+|
+''' Please read the [https://github.com/jfrickmann/SoarOTX/wiki/Installation Installation instructions] before proceeding! '''
+|}
+
 All global variables should be changed by the menus below; there is no need to change global variables directly. If you want to re-assign switches, then do so under logical switches. Please refer to “Logical switches” below, to see where to change the respective switches.
 
 Now that the receiver is bound, and telemetry has been set up, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with four different sub-menus.
