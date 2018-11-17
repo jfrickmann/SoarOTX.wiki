@@ -1,1 +1,21 @@
-To be written.
+This is a guide for how to download and install the telemetry script for timing and score keeping with "third party" programs on Taranis radios. The script does require OpenTX firmware version 2.2 or higher. All QX7 and Xlite transmitters come with 2.2, but some X9Ds come with 2.0 or 2.1.
+
+Download the [https://github.com/jfrickmann/SoarOTX/raw/master/SCRIPTS/TELEMETRY/JF3K.lua JF3K.lua] script, and copy it to the folder /SCRIPTS/TELEMETRY on your radio's SD card.
+
+Then, set up a telemetry screen to run the script:
+
+[[https://github.com/jfrickmann/SoarOTX/raw/master/wiki/media/TelemetryJF3K.png]]
+
+The script assumes that flight mode 1 is Launch. If your program uses a different flight mode for launch, then edit the following line at the top of the script:
+
+<code>
+local FM_LAUNCH = 1 -- Flight mode used for launch
+</code>
+
+The script starts a task window automatically when the launch switch is pulled. If you want to be able to fly without the script being active (e.g. because it takes control of the timers), then edit the following line at the top of the script:
+
+<code>
+local autoStart = true -- Start a window automatically when Launch trigger is pulled
+</code>
+
+For how to use the script for timing and score keeping, please see [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs#timing-and-score-keeping here].
