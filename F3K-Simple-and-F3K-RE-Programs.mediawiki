@@ -29,6 +29,8 @@ When the firmware and OpenTX SD card files have been taken care of, it is time t
 '''Download a ZIP archive with the SoarOTX program files and the SD card files for SoarOTX from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here]. '''
 |}
 
+Copy the file /SCRIPTS/TELEMETRY/F3K.lua over to the same folder on your radio’s SD card.
+
 Next, copy the radio program over to your radio:
 
 * Open the .otx file for your transmitter in Companion.
@@ -38,8 +40,6 @@ Next, copy the radio program over to your radio:
 * Before you bind the receiver, edit Receiver No. and choose a unique number. When you press ENTER, it will warn you if you have not chosen a unique ID:
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/RxId.png]]
-
-Finally, copy the file /SCRIPTS/TELEMETRY/F3K.lua over to the same folder on your radio’s SD card.
 
 =Model setup=
 
