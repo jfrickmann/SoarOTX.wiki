@@ -21,8 +21,6 @@ The transmitter firmware must be version 2.2 or higher. All QX7 and Xlite transm
 
 |}
 
-=Model .otx file and SD card files=
-
 When the firmware and OpenTX SD card files have been taken care of, it is time to download the SoarOTX program.
 
 {| class="prettytable"
