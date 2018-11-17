@@ -29,7 +29,6 @@ When the firmware and OpenTX SD card files have been taken care of, it is time t
 |-
 |
 '''Download a ZIP archive with the SoarOTX program files and the SD card files for SoarOTX from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here]. '''
-
 |}
 
 Next, copy the radio program over to your radio:
@@ -87,37 +86,52 @@ SF↓ AND ----
 Trigger switch for launch and timer stop.
 |}
 
-Now that the receiver is bound, and telemetry has been set up, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with four different sub-menus.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcf.png]]
-
-The first sub menu is the Channel Configurator. The small black triangles show the current servo positions. Use ± or Rotary to select a channel. Press ENTER to edit. Use ± or Rotary to select what to edit for the channel. Press ENTER again to edit (selection is blinking). The following items can be edited.
-
-# Channel number. This moves the channel up or down on the list. 
-# Servo direction.
-# The entire servo interval. This keeps the center point in the middle between min. and max. and moves all three points up or down. If necessary, the interval is scaled to avoid exceeding ±125%.
-# Servo end points. Adjusts the range while keeping the end points symmetrical around the center.
-# Minimum point.
-# Center point.
-# Maximum point.
-
-Press EXIT when you are done.<br><br>
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
-
-The second menu is for aligning the 5-point output curves for flaperon servos between the left and right sides. Use the throttle stick to move between the five points, and aileron trim to align the flaperons at each point.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kalign.png]]
-
-The third menu is for setting air brake and aileron travels. Use throttle trim to adjust the flaperons to the position of maximum reflex. For most models, maximum reflex is where the flaperons are flush with the trailing edge of the wing. Flaps can travel from this position to 100% down. Ailerons use up the remaining servo movement.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcenter.png]]
-
-The fourth and last menu is for adjusting various mixes. 
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kadjmix.png]]
-
 If you want additional camber on a slider, then set it up under Input 6: Cmb, by changing the input source from MAX to the desired slider.
+
+The following global variables can be adjusted to setup flaps and mixes.
+
+{| class="prettytable"
+|-
+|
+GV1 Ail
+|
+Aileron throws
+|-
+|
+GV2 Brk
+|
+Flap airbrake throws
+|-
+|
+GV3 Off
+|
+Flaps offset (use to center flaps)
+|-
+|
+GV4 AiR
+|
+Aileron-to-Rudder
+|-
+|
+GV5 Dif
+|
+Aileron differential
+|-
+|
+GV6 BkE
+|
+Airbrake-to-elevator
+|-
+|
+GV7 Snp
+|
+Snap-flaps
+|-
+|
+GV8 Cmb
+|
+Camber on the slider
+|}
 
 =Flying=
 
