@@ -95,42 +95,42 @@ The following global variables can be adjusted to setup flaps and mixes.
 |
 GV1 Ail
 |
-Aileron throws
+Aileron throws.
 |-
 |
 GV2 Brk
 |
-Flap airbrake throws
+Flap airbrake throws.
 |-
 |
 GV3 Off
 |
-Flaps offset (use to center flaps)
+Flaps offset (use to center flaps).
 |-
 |
 GV4 AiR
 |
-Aileron-to-Rudder
+Aileron-to-Rudder.
 |-
 |
 GV5 Dif
 |
-Aileron differential
+Aileron differential.
 |-
 |
 GV6 BkE
 |
-Airbrake-to-elevator
+Airbrake-to-elevator.
 |-
 |
 GV7 Snp
 |
-Snap-flaps
+Snap-flaps.
 |-
 |
 GV8 Cmb
 |
-Camber on the slider
+Camber on the slider.
 |}
 
 =Flying=
@@ -141,24 +141,12 @@ After the launch switch is released, the Zoom flight mode takes over. The plane 
 
 When gliding, the three flight modes Float, Cruise, and Speed can be selected with switch B. Camber and elevator can be trimmed for each flight mode individually.
 
-=Altimeter=
-
-If you have an altimeter sensor connected to your receiver, then the program can report your launch height and the current altitude. The altimeter is reset every time you pull the launch switch. The launch altitude is reported 3 sec. after leaving Zoom mode, when switch A is either up or down. The variometer sound is turned on, when switch A is down. The current altitude is reported when switch H is pulled down and switch A is either up or down.
-
-{| class="prettytable"
-|-
-|
-'''When flying contests, you are not allowed to have altitude feedback. Therefore, switch A should be centered during contests.'''
-
-|}
-
 =Timing and score keeping=
 
 {| class="prettytable"
 |-
 |
-'''The [https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcheatsheet.pdf Cheat Sheet] can be printed out to help remembering how to navigate the menus.'''
-
+'''The [https://github.com/jfrickmann/SoarOTX/raw/master/wiki/media/JF3Ksimplecheatsheet.pdf Cheat Sheet] can be printed out to help remembering how to navigate the menus.'''
 |}
 
 Timing and score keeping is available for all of the 11 official F3K tasks, a “Quick Relaunch” task, and a “Just Fly” task. Long press PAGE to enter the telemetry screens. Timing and score keeping is on the first telemetry screen.
@@ -180,16 +168,6 @@ The Quick Relaunch task is meant to practice fast turnaround. The QR option is s
 
 The window timer is stopped automatically when a task is complete, but you can also stop and restart the window timer by pressing ENTER when the flight timer is not running. To reset the scores, change task when the window timer is stopped. If you have made scores, then you will be prompted to save to the SD card before changing task.
 
-To view the scores that have been saved to the SD card, go to the second telemetry screen by pressing PAGE. Use ± or Rotary to browse the saved scores. If you see the text “Log getting too large” flashing, then it is time to delete all, or some, of your log file located in “/LOGS/JF&nbsp;F3K <nowiki>Scores.cs</nowiki>v”, before you run out of memory.
+To view the scores that have been saved to the SD card, press MENU when the Window timer is stopped. Use ± or Rotary to browse the saved scores. If you see the text “Log getting too large” flashing, then it is time to delete all, or some, of your log file located in “/LOGS/JF&nbsp;F3K <nowiki>Scores.cs</nowiki>v”, before you run out of memory.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksb.png]]
-
-=Graphing of log data=
-
-The third telemetry screen is a graph of log data. Use ± or Rotary to change the flight, press ENTER to change the parameter being plotted, and press MENU to view summary statistics.
-
-Data for the current model on the same day is shown. If you want to look at yesterday's file, then you must either set back the date on your radio, or rename the file in the transmitter’s SD CARD menu.
-
-Individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then please check that the FM sensor is working correctly, and that its data is being recorded.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kgraph.png]]
