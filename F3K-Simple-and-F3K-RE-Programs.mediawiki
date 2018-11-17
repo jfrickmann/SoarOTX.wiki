@@ -1,1 +1,181 @@
-To be written.
+=Overview=
+
+F3K RE is a program for hand launch gliders with only rudder and elevator. F3K Simple is a simplified version of the [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program F3K] program, providing the following features:
+
+* Timing and score keeping for all of the official FAI F3K tasks.
+* Scores can be saved to the SD card and viewed later.
+* Controls and mixes: flaps, camber control, ailerons, aileron differential, aileron-to-rudder, snap flaps, flap-to-elevator, and flight modes.
+* Zoom flight mode is entered after the Launch mode, to facilitate a straight climb-out. 
+* Flaps are disabled at launch, and remain disabled until the throttle stick is pushed forward, for quick turnaround.
+* Camber preset for each flight mode is adjusted with the throttle trim button.
+
+=Installation=
+
+The transmitter firmware must be version 2.2 or higher. All QX7 and Xlite transmitters ship with at least 2.2, but some X9Ds come with older firmware.
+
+{| class="prettytable"
+|-
+|
+'''You can download the latest version of OpenTX Companion and the SD card files [http://www.open-tx.org/downloads here]. 
+<br> Don't forget the SD card files! The link is easy to overlook.'''
+
+|}
+
+=Model .otx file and SD card files=
+
+When the firmware and OpenTX SD card files have been taken care of, it is time to download the SoarOTX program.
+
+{| class="prettytable"
+|-
+|
+'''Download a ZIP archive with the SoarOTX program files and the SD card files for SoarOTX from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here]. '''
+
+|}
+
+Next, copy the radio program over to your radio:
+
+* Open the .otx file for your transmitter in Companion.
+* Read models and settings from your own radio.
+* Drag the “F3K simple” and/or the "F3K RE" model over to your own radio’s file.
+* Write models and settings to the radio from your own file.
+* Before you bind the receiver, edit Receiver No. and choose a unique number. When you press ENTER, it will warn you if you have not chosen a unique ID:
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/RxId.png]]
+
+Finally, copy the file /SCRIPTS/TELEMETRY/F3K.lua over to the same folder on your radio’s SD card.
+
+=Model setup=
+
+If you want to re-assign switches, then do so under logical switches - please refer to the following table.
+
+{| class="prettytable"
+|-
+|
+L1
+
+|
+SA↑ AND SA↓
+|
+Flight timer - always off (Lua updates the timer).
+|-
+|
+L2
+|
+SA↑ AND SA↓
+|
+Window timer - always off (Lua updates the timer).
+|-
+|
+L3
+|
+SB↑ AND ----
+|
+Switch for speed flight mode.
+|-
+|
+L4
+|
+SB↓ AND ----
+|
+Switch for float flight mode.
+|-
+|
+L5
+|
+SF↓ AND ----
+|
+Trigger switch for launch and timer stop.
+|}
+
+Now that the receiver is bound, and telemetry has been set up, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with four different sub-menus.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcf.png]]
+
+The first sub menu is the Channel Configurator. The small black triangles show the current servo positions. Use ± or Rotary to select a channel. Press ENTER to edit. Use ± or Rotary to select what to edit for the channel. Press ENTER again to edit (selection is blinking). The following items can be edited.
+
+# Channel number. This moves the channel up or down on the list. 
+# Servo direction.
+# The entire servo interval. This keeps the center point in the middle between min. and max. and moves all three points up or down. If necessary, the interval is scaled to avoid exceeding ±125%.
+# Servo end points. Adjusts the range while keeping the end points symmetrical around the center.
+# Minimum point.
+# Center point.
+# Maximum point.
+
+Press EXIT when you are done.<br><br>
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
+
+The second menu is for aligning the 5-point output curves for flaperon servos between the left and right sides. Use the throttle stick to move between the five points, and aileron trim to align the flaperons at each point.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kalign.png]]
+
+The third menu is for setting air brake and aileron travels. Use throttle trim to adjust the flaperons to the position of maximum reflex. For most models, maximum reflex is where the flaperons are flush with the trailing edge of the wing. Flaps can travel from this position to 100% down. Ailerons use up the remaining servo movement.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcenter.png]]
+
+The fourth and last menu is for adjusting various mixes. 
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kadjmix.png]]
+
+If you want additional camber on a slider, then set it up under Input 6: Cmb, by changing the input source from MAX to the desired slider.
+
+=Flying=
+
+Hold the launch switch F when you throw the plane, to activate the Launch flight mode, Flaps are hereby disabled, and the radio yells “Flaps up” if the throttle stick is not pushed forward. Re-enable flaps, and make the radio shut up, by moving the throttle stick all the way forward again. This feature helps you come in for a quick relaunch without having to worry about flaps being down during the launch.
+
+After the launch switch is released, the Zoom flight mode takes over. The plane should be trimmed for a nice straight climb-out in this mode. When you move the right stick to push over for level flight, then Zoom mode is ended, and the selected gliding flight mode is activated.
+
+When gliding, the three flight modes Float, Cruise, and Speed can be selected with switch B. Camber and elevator can be trimmed for each flight mode individually.
+
+=Altimeter=
+
+If you have an altimeter sensor connected to your receiver, then the program can report your launch height and the current altitude. The altimeter is reset every time you pull the launch switch. The launch altitude is reported 3 sec. after leaving Zoom mode, when switch A is either up or down. The variometer sound is turned on, when switch A is down. The current altitude is reported when switch H is pulled down and switch A is either up or down.
+
+{| class="prettytable"
+|-
+|
+'''When flying contests, you are not allowed to have altitude feedback. Therefore, switch A should be centered during contests.'''
+
+|}
+
+=Timing and score keeping=
+
+{| class="prettytable"
+|-
+|
+'''The [https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcheatsheet.pdf Cheat Sheet] can be printed out to help remembering how to navigate the menus.'''
+
+|}
+
+Timing and score keeping is available for all of the 11 official F3K tasks, a “Quick Relaunch” task, and a “Just Fly” task. Long press PAGE to enter the telemetry screens. Timing and score keeping is on the first telemetry screen.
+
+Select the task with ± or rotary. Press ENTER to start the window timer. When the window is running, then the flight timer is controlled by the launch switch. There are two different modes for the flight timer:
+
+* In normal mode, you pull and release the launch switch to start the flight timer, and pull and release again to stop the timer.
+* In QR (Quick Relaunch) mode, the flight timer is stopped and started immediately again every time you pull and release the launch switch. You toggle QR by pressing + or Rotary right while the window timer is running.
+
+There is a 5 sec. "grace period" after the flight timer is started. So if you pull and release the launch switch by mistake, then just pull and release again immediately to cancel. If you land off the field, and need to score a zero, then do a long press on the MENU button instead of pulling the launch switch, to stop the timer.
+
+When the EoW (End of Window) option is selected, then the flight timer freezes as the task window ends. That way, you do not overfly the task window, and you can decide whether to keep the score by pulling the launch switch, or score a zero by long pressing the MENU button, after you have landed. EoW is toggled by pressing -  or Rotary left when the window timer is running.
+
+In the Poker task, use the two rotary knobs S1 and S2 to set minutes and seconds, respectively. When your first attempt has been started, then you must make your called time before moving on! 
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksk.png]]
+
+The Quick Relaunch task is meant to practice fast turnaround. The QR option is selected by default, and you set the target time with S1 and S2 as for Poker.
+
+The window timer is stopped automatically when a task is complete, but you can also stop and restart the window timer by pressing ENTER when the flight timer is not running. To reset the scores, change task when the window timer is stopped. If you have made scores, then you will be prompted to save to the SD card before changing task.
+
+To view the scores that have been saved to the SD card, go to the second telemetry screen by pressing PAGE. Use ± or Rotary to browse the saved scores. If you see the text “Log getting too large” flashing, then it is time to delete all, or some, of your log file located in “/LOGS/JF&nbsp;F3K <nowiki>Scores.cs</nowiki>v”, before you run out of memory.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksb.png]]
+
+=Graphing of log data=
+
+The third telemetry screen is a graph of log data. Use ± or Rotary to change the flight, press ENTER to change the parameter being plotted, and press MENU to view summary statistics.
+
+Data for the current model on the same day is shown. If you want to look at yesterday's file, then you must either set back the date on your radio, or rename the file in the transmitter’s SD CARD menu.
+
+Individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then please check that the FM sensor is working correctly, and that its data is being recorded.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kgraph.png]]
