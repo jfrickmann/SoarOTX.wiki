@@ -18,4 +18,8 @@ The script starts a task window automatically when the launch switch is pulled. 
 local autoStart = true -- Start a window automatically when Launch trigger is pulled
 </code>
 
+If the timers are flickering, and not running, then your program is probably resetting them with Special Functions. Try flipping the switch that starts the timers in your program, to let them run.
+
+=Timing and score keeping=
+
 For how to use the script for timing and score keeping, please see [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs#timing-and-score-keeping here].
