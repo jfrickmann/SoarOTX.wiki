@@ -11,7 +11,12 @@ Then click Download and Check for Updates. Download the firmware and save it, th
 |
 '''You can download the latest version of OpenTX Companion and the SD card files [http://www.open-tx.org/downloads here]. 
 <br> Don't forget the SD card files! The link is easy to overlook.'''
+|}
 
+{| class="prettytable"
+|-
+|
+'''To connect your radio to the computer, press the rudder and aileron trim buttons together towards the middle, and turn on the radio. Then connect it to the computer with a USB cable.'''
 |}
 
 =Model .otx file and SD card files=
