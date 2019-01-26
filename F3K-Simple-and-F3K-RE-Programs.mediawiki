@@ -141,12 +141,6 @@ When gliding, the three flight modes Float, Cruise, and Speed can be selected wi
 
 =Timing and score keeping=
 
-{| class="prettytable"
-|-
-|
-'''The [https://github.com/jfrickmann/SoarOTX/raw/master/wiki/media/JF3Ksimplecheatsheet.pdf Cheat Sheet] can be printed out to help remembering how to navigate the menus.'''
-|}
-
 Timing and score keeping is available for all of the 11 official F3K tasks, a “Quick Relaunch” task, and a “Just Fly” task. Long press PAGE to enter the telemetry screens. Timing and score keeping is on the first telemetry screen.
 
 Select the task with ± or rotary. Press ENTER to start the window timer. When the window is running, then the flight timer is controlled by the launch switch. There are two different modes for the flight timer:
