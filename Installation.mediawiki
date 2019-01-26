@@ -59,7 +59,8 @@ The program uses receiver battery voltage, altitude, and flight mode (FM) intern
 {| class="prettytable"
 |-
 |
-'''Do not delete these three sensors! If you did it anyway, then go back to the original file to see how they are restored. In Companion, go to File, Compare Models, and compare your model file to the original. Differences are highlighted with color.''' |}
+'''Do not delete these three sensors! If you did it anyway, then open Companion, go to File, Compare Models, and compare your model file to the original. Differences are highlighted with color.''' 
+|}
 
 Dive into the TELEMETRY menu and select “Discover new sensors”. Then set the sources for “RBat” and “Alti” to the actual sensors.
 
