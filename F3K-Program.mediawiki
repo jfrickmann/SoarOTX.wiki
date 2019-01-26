@@ -33,7 +33,7 @@ All global variables should be changed by the menus below; there is no need to c
 L1
 
 |
-&#33;SA- AND L29
+&#33;SA- AND L31
 
 |
 Switch allowing altitude announcement 
@@ -85,7 +85,7 @@ Data logging switch.
 L6
 
 |
-SF↓ OR L46
+SF↓ OR L08
 
 |
 Trigger switch for launch and timer stop.
