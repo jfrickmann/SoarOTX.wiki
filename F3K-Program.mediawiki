@@ -169,7 +169,7 @@ When the window is running, then the flight timer is controlled by the launch sw
 * In QR (Quick Relaunch) mode, the flight timer is stopped and started immediately again every time you pull and release the launch switch.
 
 You toggle QR by pressing + or Rotary right.
-
+ 
 If you land off the field, and need to score a zero, then do a long press on the MENU button instead of pulling the launch switch, to stop the timer.
 
 When the EoW (End of Window) option is selected, then the flight timer freezes as the task window ends. That way, you do not overfly the task window, and you can decide whether to keep the score by pulling the launch switch, or score a zero by long pressing the MENU button, after you have landed. EoW is toggled by pressing -  or Rotary left when the window timer is running.
