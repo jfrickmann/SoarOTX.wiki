@@ -155,13 +155,6 @@ If you have an altimeter sensor connected to your receiver, then the program can
 
 =Timing and score keeping=
 
-{| class="prettytable"
-|-
-|
-'''The [https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcheatsheet.pdf Cheat Sheet] can be printed out to help remembering how to navigate the menus.'''
-
-|}
-
 Timing and score keeping is available for all of the 11 official F3K tasks, a “Quick Relaunch” task, and a “Just Fly” task. Long press PAGE to enter the telemetry screens. Timing and score keeping is on the first telemetry screen.
 
 Select the task with ± or rotary. Press ENTER to start the window timer. When the window is running, then the flight timer is controlled by the launch switch. There are two different modes for the flight timer:
@@ -197,4 +190,4 @@ Data for the current model on the same day is shown. If you want to look at yest
 
 Individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then please check that the FM sensor is working correctly, and that its data is being recorded.
 
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kgraph.png]]
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFgraph.png]]
