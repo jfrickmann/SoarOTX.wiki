@@ -18,12 +18,6 @@ The script assumes that flight mode 1 is Launch. If your program uses a differen
 local FM_LAUNCH = 1 -- Flight mode used for launch
 </code>
 
-The script starts a task window automatically when the launch switch is pulled. If you want to be able to fly without the script being active (e.g. because it takes control of the timers), then edit the following line at the top of the script:
-
-<code>
-local autoStart = true -- Start a window automatically when Launch trigger is pulled
-</code>
-
 If the timers are flickering, and not running, then your program is probably resetting them with Special Functions. Try flipping the switch that starts the timers in your program, to let them run.
 
 =Timing and score keeping=
