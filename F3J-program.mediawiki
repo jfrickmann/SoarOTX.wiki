@@ -97,8 +97,8 @@ The first sub menu is the Channel Configurator. The small black triangles show t
 
 # Channel number. This moves the channel up or down on the list. 
 # Servo direction.
-# The entire servo interval. This keeps the center point in the middle between min. and max. and moves all three points up or down. If necessary, the interval is scaled to avoid exceeding ±125%.
-# Servo end points. Adjusts the range while keeping the end points symmetrical around the center.
+# The entire servo interval, including the center point. Min. and max. cannot go beyond ±150%.
+# Servo end points. Adjusts the range of min. - max.
 # Minimum point.
 # Center point.
 # Maximum point.
