@@ -88,6 +88,8 @@ Press EXIT when you are done.<br><br>
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
 
+'''Tip:''' If you want to reduce the input of a stick or change exponential, do so in the radio's INPUTS menu.
+
 The second menu is for adjusting the airbrake-to-elevator mix.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Radjust.png]]
