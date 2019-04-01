@@ -103,9 +103,11 @@ The first sub menu is the Channel Configurator. The small black triangles show t
 # Center point.
 # Maximum point.
 
-Press EXIT when you are done.<br><br>
+Press EXIT when you are done.<br>
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JFchannels.png]]
+
+'''Tip:''' If you want to reduce the input of a stick or change exponential, do so in the radio's INPUTS menu.
 
 The second menu is for aligning the 5-point output curves for flap and aileron servos between the left and right sides. Use the throttle stick to move between the five points, and use rudder and aileron trims, respectively, to align flaps and ailerons at each point.
 
