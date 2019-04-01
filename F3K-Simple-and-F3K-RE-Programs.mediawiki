@@ -131,6 +131,8 @@ GV8 Cmb
 Camber on the slider.
 |}
 
+'''Tip:''' If you want to reduce the input of a stick or change exponential, do so in the radio's INPUTS menu.
+
 =Flying=
 
 Hold the launch switch F when you throw the plane, to activate the Launch flight mode, Flaps are hereby disabled, and the radio yells “Flaps up” if the throttle stick is not pushed forward. Re-enable flaps, and make the radio shut up, by moving the throttle stick all the way forward again. This feature helps you come in for a quick relaunch without having to worry about flaps being down during the launch.
