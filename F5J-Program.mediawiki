@@ -155,6 +155,8 @@ The fifth and last menu is for adjusting various mixes.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jadjmix.png]]
 
+BkE is also used to set the elevator position in KAPOW mode, and for power-elevator compensation. Enable KAPOW mode to set it in the above menu. See below for how to adjust power-elevator compensation.
+
 If you want additional camber on a slider, then set it up under Input 7: Cmb, by changing the input source from MAX to the desired slider.
 
 =Flying=
