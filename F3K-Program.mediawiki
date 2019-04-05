@@ -132,6 +132,8 @@ The fourth and last menu is for adjusting various mixes.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kadjmix.png]]
 
+Camber is subtracted from snap flap, so the flap position at full up elevator is independent of the camber preset. If camber preset exceeds snap flap, then no snap flap is added. If you setup snap flap in the Speed mode with zero camber, then you can see the full snap flap movement. Snap flap can only move down; not up.
+
 If you want additional camber on a slider, then set it up under Input 6: Cmb, by changing the input source from MAX to the desired slider.
 
 =Flying=
