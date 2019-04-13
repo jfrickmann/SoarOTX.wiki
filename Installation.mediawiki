@@ -106,7 +106,7 @@ local FIRST_EXCLUDED = "Rud" -- ENGLISH or DUTCH log files
 </code>
 
 <code>
---local FIRST_EXCLUDED = "Sme" -- CHECH log files
+--local FIRST_EXCLUDED = "Pln" -- CHECH log files
 </code>
 
 
