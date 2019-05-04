@@ -22,4 +22,4 @@ If the timers are flickering, and not running, then your program is probably res
 
 =Timing and score keeping=
 
-For how to use the script for timing and score keeping, please see [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs#timing-and-score-keeping here].
+For how to use the script for timing and score keeping, please see [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program#timing-and-score-keeping here].
