@@ -204,7 +204,7 @@ The motor is stopped by pulling switch F again, or it stops automatically after 
 
 When gliding, the three flight modes Float, Cruise, and Speed can be selected with switch B. Camber preset can be adjusted with the throttle trim for each individual flight mode. Elevator trim is set to mode 0 (Cruise) plus own trim, so you should first trim the model in Cruise mode, before Float and Speed.
 
-The KAPOW mode for landing moves ailerons and flaps 100% up, and the elevator goes to a fixed position that can be adjusted with the elevator trim. in “classic” KAPOW, the elevator is set to full down, to “dork” the plane into the ground. I do not want to “dork” my electric gliders, so I use a neutral elevator position to get a “belly flop” instead. KAPOW is enabled by moving switch C to the down position. The radio announces “Landing mode”. KAPOW is then activated by giving more than half air brake and full down elevator.
+The KAPOW mode for landing moves ailerons and flaps 100% up, and the elevator goes to a fixed position that can be adjusted with the elevator trim. in “classic” KAPOW, the elevator is set to full down, to “dork” the plane into the ground. I do not want to “dork” my electric gliders, so I use a up elevator position to get a “belly flop” instead (See "adjust other mixes" above for how to set KAPOW elevator). KAPOW is enabled by moving switch C to the down position. The radio announces “Landing mode”. KAPOW is then activated by giving more than half air brake and full down elevator.
 
 After motor run and KAPOW, the air brake is disabled, and the radio yells “Flaps up” if the throttle stick is not all the way forward. Re-enable the air brake, and make the radio shut up, by moving the throttle stick all the way forward again.
 
