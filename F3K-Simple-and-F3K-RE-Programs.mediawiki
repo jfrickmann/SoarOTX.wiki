@@ -143,41 +143,4 @@ When gliding, the three flight modes Float, Cruise, and Speed can be selected wi
 
 =Timing and score keeping=
 
-Long press PAGE to enter the telemetry screens. Timing and score keeping is on the first telemetry screen. A few different "plugins" are available:
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kplugins.png]]
-
-The '''F3K''' plugin provides all of the 11 official F3K tasks.
-
-Select the task with ± or rotary. Press ENTER to start the window timer. 
-
-When the window is running, then the flight timer is controlled by the launch switch. There is a 5 sec. "grace period" after the flight timer is started. So if you pull and release the launch switch by mistake, then just pull and release again immediately to cancel. There are two different modes for the flight timer:
-
-* In normal mode, you pull and release the launch switch to start the flight timer, and pull and release again to stop the timer.
-* In QR (Quick Relaunch) mode, the flight timer is stopped and started immediately again every time you pull and release the launch switch.
-
-You toggle QR by pressing + or Rotary right.
-
-If you land off the field, and need to score a zero, then do a long press on the MENU button instead of pulling the launch switch, to stop the timer.
-
-When the EoW (End of Window) option is selected, then the flight timer freezes as the task window ends. That way, you do not overfly the task window, and you can decide whether to keep the score by pulling the launch switch, or score a zero by long pressing the MENU button, after you have landed. EoW is toggled by pressing -  or Rotary left when the window timer is running.
-
-In the Poker task, use the two rotary knobs S1 and S2 to set minutes and seconds, respectively. When your first attempt has been started, then you must make your called time before moving on! 
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksk.png]]
-
-The window timer is stopped automatically when a task is complete, but you can also stop and restart the window timer by pressing ENTER when the flight timer is not running.
-
-After flying a task, press EXIT to return to the task menu. You will be prompted to save the scores first.
-
-The '''Practice''' plugin provides a “Just Fly” and a “Quick Relaunch” task. The Quick Relaunch task is meant to practice fast turnarounds, and you set the target time with S1 and S2 as for Poker.
-
-The '''Altimeter''' plugin provides four tasks based on height data from an altimeter. Always 7 min. window.
-* "Height gain" scores the three biggest height gains from launch until the highest point of the flight. 50 m max.
-* "Under ceiling" is like "Last flight" in F3K, except that the timer is also stopped if the height exceeds the ceiling. The ceiling height can be set with the S1 knob.
-* "Throw low 2:00" scores 100 minus launch height, if the flight time is at least 2:00 min. I.e. lower launch gives higher score.
-* "Height poker" is similar to "Height gain", except that the target height gain is set with S1, and must be made to get a score.
-
-The '''Saved scores''' plugin is used to view the scores that have been saved to the SD card. Use ± or Rotary to browse the saved scores. If you see the text “Log getting too large” flashing, then it is time to delete all, or some, of your log file located in “/LOGS/JF&nbsp;F3K <nowiki>Scores.cs</nowiki>v”, before you run out of memory.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Ksb.png]]
+Works the same way as for the full F3K program - please see the instructions [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program#timing-and-score-keeping here].
