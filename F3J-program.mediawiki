@@ -9,7 +9,7 @@ This program for large gliders comes with powerful configuration features, makin
 * Controls and switches can easily be re-assigned to meet personal preferences. 
 * Everything, including channel assignment, servo directions, centering, end points, mixes, and 5-point curves for air brakes and servo outputs for flaps and ailerons, can be configured easily in five sub-menus, where the trim buttons are used to adjust the various parameters and curves.
 * Timing and electronic score card for F3J contests. Scores are saved to the SD card, and can be recalled later.
-* Graphing of telemetry log data. You can view receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
+* [https://github.com/jfrickmann/SoarOTX/wiki/Graphing-of-Telemetry-Data Graphing of telemetry data]. You can view receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
 
 =Model setup=
 
@@ -160,13 +160,3 @@ After landing, set landing points with ± or Rotary, and press ENTER. You can pr
 The second telemetry screen is a score browser, where you can recall the saved scores.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Jsb.png]]
-
-=Graphing of log data=
-
-The third telemetry screen is a graph of log data. Use ± or Rotary to change the flight, press ENTER to change the parameter being plotted, and press MENU to view summary statistics.
-
-Data for the current model on the same day is shown. If you want to look at yesterday's file, then you must either set back the date on your radio, or rename the file in the transmitter’s SD CARD menu.
-
-Notice that individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then check that the FM sensor is working correctly, and that its data is being recorded.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Jgraph.png]]
