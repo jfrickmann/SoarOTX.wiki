@@ -136,6 +136,17 @@ Camber is subtracted from snap flap, so the flap position at full up elevator is
 
 If you want additional camber on a slider, then set it up under Input 6: Cmb, by changing the input source from MAX to the desired slider.
 
+=Monitoring battery cell voltages=
+
+The F5J program has two different minimum battery voltage levels: L12 with the motor off, and L13 with the motor running.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryLS-LV-F5J.png]]
+
+If you use a [ MLVSS] or [ LVSS] to monitor the voltage of the individual LiPo cells, then you can set up the minimum cell voltage for the battery alarm, instead of the total battery pack voltage.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryRBatF5J.png]]
+
+
 =Flying=
 
 Hold the launch switch F when you throw the plane, to activate the Launch flight mode, Flaps are hereby disabled, and the radio yells “Flaps up” if the throttle stick is not pushed forward. Re-enable flaps, and make the radio shut up, by moving the throttle stick all the way forward again. This feature helps you come in for a quick relaunch without having to worry about flaps being down during the launch.
