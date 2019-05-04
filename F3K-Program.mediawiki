@@ -4,7 +4,6 @@ This program provides the following features:
 
 * Timing and score keeping for all of the official FAI F3K tasks.
 * Scores can be saved to the SD card and viewed later. That way, you can fly a self-timed contest and record scores on paper afterwards.
-* Graphing of telemetry log data. You can view e.g. receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
 * Controls and mixes: flaps, camber control, ailerons, aileron differential, aileron-to-rudder, snap flaps, flap-to-elevator, and flight modes.
 * Zoom flight mode is entered after the Launch mode, to facilitate a straight climb-out. 
 * Flaps are disabled at launch, and remain disabled until the throttle stick is pushed forward, for quick turnaround.
@@ -14,6 +13,7 @@ This program provides the following features:
 * Mixes for snap flap, flap-to-elevator, aileron differential, and aileron-to-rudder can easily be adjusted with trim buttons.
 * Flaperon travel can be adjusted on five-point curves, and the curves can be easily adjusted with the aileron trim button at each of the five points, to get perfect alignment of the flaperons.
 * Channels can easily be moved around, and servo directions, centering, and end points set with the channel configurator.
+* [https://github.com/jfrickmann/SoarOTX/wiki/Graphing-of-Telemetry-Data Graphing of telemetry data]. You can view receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
 
 =Model setup=
 
