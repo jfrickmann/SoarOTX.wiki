@@ -165,7 +165,7 @@ The F5J program has two different minimum battery voltage levels: L12 with the m
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryLS-LV-F5J.png]]
 
-If you use a [ MLVSS] or [ LVSS] to monitor the voltage of the individual LiPo cells, then you can set up the minimum cell voltage for the battery alarm, instead of the total battery pack voltage.
+If you use a [https://www.frsky-rc.com/product/mlvss MLVSS] or [https://www.frsky-rc.com/product/flvss FLVSS] sensor to monitor the voltage of the individual LiPo cells, then you can set up the minimum cell voltage for the battery alarm, instead of the total battery pack voltage.
 
 {| class="wikitable"
 |-
