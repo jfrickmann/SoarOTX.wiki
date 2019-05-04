@@ -100,7 +100,7 @@ Switch for announcing current altitude every 15 sec.
 
 |}
 
-Now that the receiver is bound, and telemetry has been set up, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with four different sub-menus.
+Now that the receiver is bound, and telemetry has been set up, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #3. This screen is a menu with four different sub-menus.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kcf.png]]
 
