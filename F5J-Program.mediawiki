@@ -10,7 +10,7 @@ This program for electric gliders comes with powerful configuration features, ma
 * Switches are each set up on a single logical switch line each, and can therefore easily be changed.
 * Everything, including channel assignment, servo directions, centering, end points, mixes, and 5-point curves for air brakes and servo outputs for flaps and ailerons, can be configured easily in five sub-menus, where the trim buttons are used to adjust the various parameters.
 * Timing and electronic score card for F5J contests. For launch height, you can use telemetry values (for practice and informal contests) or you can enter the value from an official unit like CamF5J or Altis. Scores are saved to the SD card, and can be recalled later.
-* Graphing of telemetry log data. You can view receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
+* [https://github.com/jfrickmann/SoarOTX/wiki/Graphing-of-Telemetry-Data Graphing of telemetry data]. You can view receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
 
 =Model setup=
 
@@ -119,7 +119,7 @@ Switch for announcing current altitude every 15 sec.
 
 |}
 
-Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with five different sub-menus.
+Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #3. This screen is a menu with five different sub-menus.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jcf.png]]
 
@@ -207,13 +207,3 @@ If you have an altimeter, then the altimeter start height will be pre-filled for
 The second telemetry screen is a score browser, where you can recall the saved scores.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jsb.png]]
-
-=Graphing of log data=
-
-The third telemetry screen is a graph of log data. Use ± or Rotary to change the flight, press ENTER to change the parameter being plotted, and press MENU to view summary statistics.
-
-Data for the current model on the same day is shown. If you want to look at yesterday's file, then you must either set back the date on your radio, or rename the file in the transmitter’s SD CARD menu.
-
-Notice that individual flights are identified by time gaps and by the flight mode sensor “FM” being equal to 1 for Launch mode. If there is a problem with identifying the flights correctly, then check that the FM sensor is working correctly, and that its data is being recorded.
-
-[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jgraph.png]]
