@@ -89,7 +89,7 @@ SH↓ AND L01
 Switch for announcing current altitude every 15 sec.
 |}
 
-Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #4. This screen is a menu with five different sub-menus.
+Now that the receiver is bound, telemetry has been set up, and the motor is disconnected, it is time to dive into the configuration menus. Two long presses on the PAGE button will get you to telemetry screen #3. This screen is a menu with five different sub-menus.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jcf.png]]
 
