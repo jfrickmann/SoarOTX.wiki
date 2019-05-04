@@ -146,6 +146,11 @@ If you use a [ MLVSS] or [ LVSS] to monitor the voltage of the individual LiPo c
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryRBatF5J.png]]
 
+You can also set up telemetry screen #4 to display the individual cell voltages:
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryBars.png]]
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jcells.png]]
 
 =Flying=
 
