@@ -187,6 +187,9 @@ After flying a task, press EXIT to return to the task menu. You will be prompted
 The '''Practice''' plugin provides a “Just Fly” and a “Quick Relaunch” task. The Quick Relaunch task is meant to practice fast turnarounds, and you set the target time with S1 and S2 as for Poker.
 
 The '''Altimeter''' plugin provides four tasks based on height data from an altimeter. Always 7 min. window.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/ThrowLow.png]]
+
 * "Height gain" scores the three biggest height gains from launch until the highest point of the flight. 50 m max.
 * "Under ceiling" is like "Last flight" in F3K, except that the timer is also stopped if the height exceeds the ceiling. The ceiling height can be set with the S1 knob.
 * "Throw low 2:00" scores 100 minus launch height, if the flight time is at least 2:00 min. I.e. lower launch gives higher score.
