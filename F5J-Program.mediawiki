@@ -159,6 +159,30 @@ BkE is also used to set the elevator position in KAPOW mode, and for power-eleva
 
 If you want additional camber on a slider, then set it up under Input 7: Cmb, by changing the input source from MAX to the desired slider.
 
+=Monitoring battery cell voltages=
+
+The F5J program has two different minimum battery voltage levels: L12 with the motor off, and L13 with the motor running.
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryLS-LV-F5J.png]]
+
+If you use a [ MLVSS] or [ LVSS] to monitor the voltage of the individual LiPo cells, then you can set up the minimum cell voltage for the battery alarm, instead of the total battery pack voltage.
+
+{| class="wikitable"
+|-
+|
+''' The MLVSS will short, and fry everything if the balance connector is reversed. Therefore, please solder a balance connector onto the electrical pins, instead of sticking the battery balance connector directly onto the pins.
+
+Also, exposed pins can short against a carbon fuse and burn a hole. Therefore, please cover up all the pins. '''
+|}
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryRBatF5J.png]]
+
+You can also set up telemetry screen #4 to display the individual cell voltages:
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/TelemetryBars.png]]
+
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jcells.png]]
+
 =Flying=
 
 The motor has to be armed before starting it. Arm the motor by moving switch C up from the center position. When the motor is armed, the transmitter will warn you with a siren sound and shake. The motor is then started by pulling and releasing switch F. This also starts the timers.
@@ -196,6 +220,7 @@ If you have an altimeter sensor connected to your receiver, then the program can
 '''When flying contests, you are not allowed to have altitude feedback, hence, switch A should be centered during contests. '''
 
 |}
+
 =Timing and score keeping=
 
 The first telemetry screen is used for timing and score keeping. Before arming the motor, use ± or Rotary to set the target time between 1 and 99 minutes.
