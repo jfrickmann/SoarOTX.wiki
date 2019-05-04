@@ -200,10 +200,14 @@ If you have an altimeter sensor connected to your receiver, then the program can
 
 The first telemetry screen is used for timing and score keeping. Before arming the motor, use ± or Rotary to set the target time between 1 and 99 minutes.
 
+[[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jsk.png]]
+
 After landing, set landing points with ± or Rotary, and press ENTER. Then set the start height and press ENTER. You can press MENU to go back and edit the previous value. Press ENTER to save, or EXIT to start a new flight without saving.
 
 If you have an altimeter, then the altimeter start height will be pre-filled for you, otherwise, it defaults to 100 m. That way, you can practice and fly informal contests with a FrSky altimeter instead of an “official” F5J unit. If you restarted the motor, then everything will be zeroed, and you cannot edit anything.
 
-The second telemetry screen is a score browser, where you can recall the saved scores.
+In between flights, press MENU to browse the saved scores.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jsb.png]]
+
+Use ± or Rotary to change the saved flight being viewed.
