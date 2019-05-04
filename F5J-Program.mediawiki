@@ -227,9 +227,11 @@ The first telemetry screen is used for timing and score keeping. Before arming t
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF5Jsk.png]]
 
-After landing, set landing points with ± or Rotary, and press ENTER. Then set the start height and press ENTER. You can press MENU to go back and edit the previous value. Press ENTER to save, or EXIT to start a new flight without saving.
+After landing, set landing points with ± or Rotary, and press ENTER. Then set the start height and press ENTER. Then flight time. You can press MENU to go back and edit the previous value. If you restarted the motor, then everything will be zeroed, and you cannot edit anything.
 
-If you have an altimeter, then the altimeter start height will be pre-filled for you, otherwise, it defaults to 100 m. That way, you can practice and fly informal contests with a FrSky altimeter instead of an “official” F5J unit. If you restarted the motor, then everything will be zeroed, and you cannot edit anything.
+If you have an altimeter, then the altimeter start height will be pre-filled for you, otherwise, it defaults to 100 m. That way, you can practice and fly informal contests with a FrSky altimeter instead of an “official” F5J unit. But you can also fill in the "official value" from your AMRT, and the "official time" from your time keeper. That way, your radio can be used as an electronic score card during contests.
+
+Press ENTER to save, or EXIT to start a new flight without saving.
 
 In between flights, press MENU to browse the saved scores.
 
