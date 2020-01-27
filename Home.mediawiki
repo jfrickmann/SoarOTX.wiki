@@ -10,6 +10,6 @@ The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs F
 
 Please see [https://github.com/jfrickmann/SoarOTX/wiki/Score-Keeping-for-Third-Party-Model-Definitions this guide], if you want to add the timing and score keeping screen to a your own model.
 
-So far, FrSky Taranis QX7, X9D, X9D+, X9lite, and Xlite transmitters are supported. Since switches vary between radio models, I have had to reassign some of them. To reassign your own switches, please go to the logical switches menu on your radio, and refer to the tables under Model Setup for the respective models. 
+'''You <u>must</u> run OpenTX version 2.2.x.''' Do <u>not</u> use 2.3.x - they have messed up the keys on the Lua screens. So far, FrSky Taranis QX7, X9D, X9D+, X9lite, and Xlite transmitters are supported. Since switches vary between radio models, I have had to reassign some of them. To reassign your own switches, please go to the logical switches menu on your radio, and refer to the tables under Model Setup for the respective models. 
 
 Horus transmitters can unfortunately not be supported at this time, because they lack the ability to use keys with Lua scripts. This is a design decision made by the OpenTX team, and outside my control. Sorry!
