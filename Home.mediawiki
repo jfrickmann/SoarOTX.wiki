@@ -6,7 +6,7 @@ The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Program F3K], [https://githu
 
 You can finde the guide for graphing of telemetry data [https://github.com/jfrickmann/SoarOTX/wiki/Graphing-of-Telemetry-Data here].
 
-The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs F3K Simple and F3K RE programs] only have the score keeping screen, and the mixes are more simple and conventional. They only require OpenTX 2.2 to work. 
+The [https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs F3K Simple and F3K RE programs] only have the score keeping screen, and the mixes are more simple and conventional. 
 
 Please see [https://github.com/jfrickmann/SoarOTX/wiki/Score-Keeping-for-Third-Party-Model-Definitions this guide], if you want to add the timing and score keeping screen to a your own model.
 
