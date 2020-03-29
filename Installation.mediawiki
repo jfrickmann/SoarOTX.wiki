@@ -1,10 +1,10 @@
 =Firmware=
 
-First of all, your transmitter must be updated to firmware version 2.2.2 or higher, and have the “lua” and “luac” build option checked. '''OpenTX 2.3.5 has messed up the buttons on X9D transmitters, so the menus do not work properly.''' Open Companion, go to Settings, and check “lua” and “luac”:
+First of all, your transmitter must run firmware version 2.2 with the “lua” and “luac” build options checked, or 2.3 with the "lua" option checked. Open Companion, go to Settings, and check “lua” (and “luac” on 2.2) ''before'' downloading the firmware:
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/FirmwareBuildOptions.png]]
 
-Then click Download and Check for Updates. Download the firmware and save it, then click Write Firmware to Radio and select the newly downloaded firmware with the "lua" and "luac" build options.
+Then click Download and Check for Updates. Download the firmware and save it, then click Write Firmware to Radio and select the newly downloaded firmware.
 
 {| class="prettytable"
 |-
