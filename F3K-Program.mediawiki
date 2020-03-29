@@ -23,6 +23,13 @@ This program provides the following features:
 ''' Please read the [https://github.com/jfrickmann/SoarOTX/wiki/Installation Installation instructions] before proceeding! '''
 |}
 
+{| class="wikitable"
+|-
+|
+''' [https://youtu.be/w33z5zdzU4M This video] shows you how to setup a DLG glider with the F3K program.
+'''
+|}
+
 All global variables should be changed by the menus below; there is no need to change global variables directly. If you want to re-assign switches, then do so under logical switches - please refer to the following table.
 
 {| class="prettytable"
