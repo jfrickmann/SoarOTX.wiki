@@ -13,3 +13,5 @@ Please see [https://github.com/jfrickmann/SoarOTX/wiki/Score-Keeping-for-Third-P
 So far, FrSky Taranis QX7, X9D, X9D+, X9lite, and Xlite transmitters are supported. Since switches vary between radio models, I have had to reassign some of them. To reassign your own switches, please go to the logical switches menu on your radio, and refer to the tables under Model Setup for the respective models. 
 
 Horus transmitters can unfortunately not be supported at this time, because they lack the ability to use keys with Lua scripts. This is a design decision made by the OpenTX team, and outside my control. Sorry!
+
+I have made [https://youtu.be/w33z5zdzU4M this video] showing you how to setup a DLG glider with the F3K program.
