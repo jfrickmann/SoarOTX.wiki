@@ -15,6 +15,19 @@ This program provides the following features:
 * Channels can easily be moved around, and servo directions, centering, and end points set with the channel configurator.
 * [https://github.com/jfrickmann/SoarOTX/wiki/Graphing-of-Telemetry-Data Graphing of telemetry data]. You can view receiver battery volts, RSSI signal strength and, if you have an altimeter, altitude and vertical speed.
 
+{| class="wikitable"
+|-
+|
+''' Please have a look at these videos showing you how to setup a DLG glider with the F3K program:
+<br>
+[https://youtu.be/yZ3TWdJupy0 Part 1: Channel Configuration]
+<br>
+[https://youtu.be/cAIwm9n5Qq4 Part 2: Flaperon Setup]
+<br>
+[https://youtu.be/fA9GMYDGCUk Part 3: The Rest]
+'''
+|}
+
 =Model setup=
 
 {| class="wikitable"
