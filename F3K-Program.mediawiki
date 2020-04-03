@@ -20,7 +20,7 @@ This program provides the following features:
 |
 ''' Please have a look at these videos showing you how to setup a DLG glider with the F3K program:
 <br>
-[https://youtu.be/cAIwm9n5Qq4 Part 1: Channel Configuration]
+[https://youtu.be/jjedsOoY6gs Part 1: Channel Configuration]
 <br>
 [https://youtu.be/q-HaNRglSJ4 Part 2: Flaperon Setup]
 <br>
