@@ -140,7 +140,7 @@ Press EXIT when you are done.<br><br>
 
 '''Tip:''' If you want to reduce the input of a stick or change exponential, do so in the radio's INPUTS menu.
 
-The second menu is for aligning the 5-point output curves for flaperon servos between the left and right sides. Use the throttle stick to move between the five points, and aileron trim to align the flaperons at each point.
+The second menu is for adjusting the flaperon outputs and aligning the 5-point curves between the left and right sides. Use the throttle stick to select a point, use the throttle trim to move both sides up or down, and the aileron trim to align the left and right side. Notice that the curves stretch across points like when you pull a rubber band at a single point. Therefore, start with the end points, then the center point, and finally make the fine adjustments across all the points.
 
 [[https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/JF3Kalign.png]]
 
