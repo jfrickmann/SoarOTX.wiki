@@ -1,0 +1,7 @@
+=2020-04-04=
+* The Lua scripts have been refactored to better support the growing number of radio models. The new scripts will generally work with the existing models, but all of the Lua scripts should be replaced, to avoid having old and new scripts mixed together.
+* If you copy the new scripts to your SD card by overwriting instead of deleting the existing scripts, then you will have to manually delete the script /SCRIPTS/TELEMETRY/JF3K/SK4.lua, as it is not replaced, and will cause an error if left in place.
+* Key inputs have been "standardized" across different radio models. As a consequence, some keys have changed.
+* There is a new on-screen help function, showing which keys do what. It is activate when the first menu is opened, and can be toggled with the MENU key (SHIFT key on Xlite).
+* There is a new Flaperon Alignment script for the F3K program, allowing you to set end points and make common curve adjustment with the throttle trim, in addition to the existing alignment with the aileron trim. Now you can set up flaperons in one menu, instead of going back and forth between Alignment and Channel Configuration to set end points. Start with the end points, and then the center point. To use the new alignment script with an old model setup, you have to add the following Special Function (you may copy and modify SF14):
+:: <code>L43 - Adjust GV8:Aux (TrmT)</code>
