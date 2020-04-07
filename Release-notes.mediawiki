@@ -1,3 +1,5 @@
+=Upgrading OpenTX from 2.2.x to 2.3.x=
+I have noticed that the "instance" number of the FM sensor 5050 has been changed from 0 to 32 during the upgrade, and the sensor therefore stops working. This has the consequence that the flight mode is no longer logged, and the log graphing script cannot always distinguish flights. It was not possible to correct the issue on the radio screen, so if you have the same problem, you must open Companion, read models and settings from the radio, edit every SoarOTX model with the FM sensor under Telemetry, and set the Instance of the FM sensor to 0.
 =2020-04-04=
 * The Lua scripts have been refactored to better support the growing number of radio models. The new scripts will generally work with the existing models, but all of the Lua scripts should be replaced, to avoid having old and new scripts mixed together.
 * If you copy the new scripts to your SD card by overwriting instead of deleting the existing scripts, then you will have to manually delete the script /SCRIPTS/TELEMETRY/JF3K/SK4.lua, as it is not replaced, and will cause an error if left in place.
