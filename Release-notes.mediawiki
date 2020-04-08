@@ -1,3 +1,5 @@
+=2020-04-08
+Jumper T12 support has been added.
 =2020-04-07=
 In the F5J program, the following logical switch has been changed from:
 <br><code>
