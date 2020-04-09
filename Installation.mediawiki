@@ -26,8 +26,9 @@ When the firmware and OpenTX SD card files have been taken care of, it is time t
 {| class="prettytable"
 |-
 |
-'''Download a ZIP archive with the SoarOTX program files and the SD card files for SoarOTX from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here]. '''
-
+'''Download a ZIP archive with the SoarOTX program files and the SD card files for SoarOTX from [https://github.com/jfrickmann/SoarOTX/archive/master.zip here].
+<br>
+Users who are still running OpenTX 2.2.x, please download [https://github.com/jfrickmann/SoarOTX/raw/master/wiki/media/SoarOTX-2.2.zip this snapshot]. '''
 |}
 
 Copy the content in SD-CARD over to your radio’s SD card. Drag the entire folders over, and merge the files into the existing folders on your radio’s SD card. If prompted, select overwrite existing files.
