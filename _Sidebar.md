@@ -4,7 +4,7 @@
 
 [F3K Program](https://github.com/jfrickmann/SoarOTX/wiki/F3K-program)
 
-[F3K Simple and F3K RE Programs](https://github.com/jfrickmann/SoarOTX/wiki/F3J-RE-program)
+[F3K Simple and F3K RE Programs](https://github.com/jfrickmann/SoarOTX/wiki/F3K-Simple-and-F3K-RE-Programs)
 
 [F3RES Program](https://github.com/jfrickmann/SoarOTX/wiki/F3RES-program)
 
