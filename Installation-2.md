@@ -1,5 +1,4 @@
-## Firmware
-Your transmitter must run OpenTX version 2.3.x to use the SoarOTX programs. 
+FrSky Taranis and Xlite transmitters, and Jumper T12 are currently supported. Unfortunately, FrSky Horus and Jumper T16 cannot currently be supported. Your transmitter must run OpenTX version 2.3.x to use the SoarOTX programs. 
 
 ### If you are running OpenTX 2.2.x
 
