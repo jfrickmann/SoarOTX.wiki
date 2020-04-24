@@ -12,7 +12,7 @@ After installing Companion on your computer, create a radio profile matching you
 ***
 Copy the content in SD-CARD over to your radio’s SD card. Copy the SCRIPTS and IMAGES folders on top of the existing ones, so files will merge to the right places. If you have an earlier version of SoarOTX already, then it is a good idea to delete the existing script files, to avoid conflicts. Next, copy the models over to your radio:
 
-* Open the SoarOTX radio file. If you have an Xlite radio, open the Xlite file, otherwise opend the X9D+ file and let Companion convert it to your radio.
+* Open the SoarOTX radio file. If you have an Xlite radio, open the Xlite file, otherwise open the X9D+ file and let Companion convert it to your radio.
 * Read models and settings from your own radio.
 * Drag the model templates over to your own radio’s file.
 * Write models and settings to the radio from your own radio's file.
