@@ -19,6 +19,6 @@ The issue is that if someone accidentally disables or deletes the special functi
 * There is a new Flaperon Alignment script for the F3K program, allowing you to set end points and make common curve adjustment with the throttle trim, in addition to the existing alignment with the aileron trim. Now you can set up flaperons in one menu, instead of going back and forth between Alignment and Channel Configuration to set end points. Start with the end points, and then the center point. To use the new alignment script with an old model setup, you have to add the following Special Function (you may copy and modify SF14):
 ` L43 - Adjust GV8:Aux (TrmT) `
 * Finally, I have made a three-part video on how to setup a new plane with the F3K program:
-** [Channel Configuration](https://youtu.be/jjedsOoY6gs)
-** [Flaperon Setup](https://youtu.be/q-HaNRglSJ4)
-** [The Rest](https://youtu.be/fA9GMYDGCUk)
+1. [Channel Configuration](https://youtu.be/jjedsOoY6gs)
+1. [Flaperon Setup](https://youtu.be/q-HaNRglSJ4)
+1. [The Rest](https://youtu.be/fA9GMYDGCUk)
