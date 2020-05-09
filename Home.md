@@ -13,7 +13,9 @@ Please read this Wiki carefully, and if you have any questions afterwards, pleas
 ---
 -->
 
-![](https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg)
+<p align="center">
+<img src="https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg" >
+</p>
 
 SoarOTX is a family of radio programs for sailplanes. The package also includes a number of Lua script telemetry screens for timing and score keeping, browsing saved scores, graphing of telemetry data (e.g. altitude graphs), and model setup and configuration.
 
