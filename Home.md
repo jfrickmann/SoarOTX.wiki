@@ -8,7 +8,7 @@ SoarOTX is a package of sailplane models for OpenTX transmitters. It provides Lu
 1. F5J - Electric thermal duration gliders with flaps and ailerons.
 1. F3RES - Gliders with rudder, elevator, and spoilers, launched with a hi-start.
 
-Please read this Wiki carefully, and if you have any questions afterwards, feel free to ask me at my threads on RCGroups ([F3K](https://www.rcgroups.com/forums/showthread.php?2578134-F3K-program-for-Taranis-QX7-and-X9D-with-scripts-for-score-keeping-and-graphing), [F5J](https://www.rcgroups.com/forums/showthread.php?3061554-F5J-program-for-Taranis-QX7-and-X9D-with-Lua-scripts) or [F3-RES](https://www.rcgroups.com/forums/showthread.php?3158853-F3RES-program-for-Taranis), or on the [SoarOTX Facebook page](https://www.facebook.com/SoarOTX) ).
+Please read this Wiki carefully, and if you have any questions afterwards, feel free to ask me at my threads on RCGroups ([F3K](https://www.rcgroups.com/forums/showthread.php?2578134-F3K-programs-for-OpenTX-transmitters#post33675170), [F5J and F5K](https://www.rcgroups.com/forums/showthread.php?3061554-F5J-and-F5K-programs-for-OpenTX-transmitters) or [F3J and F3-RES](https://www.rcgroups.com/forums/showthread.php?3158853-F3J-and-F3RES-programs-for-OpenTX-transmitters#post40468913), or on the [SoarOTX Facebook page](https://www.facebook.com/SoarOTX) ).
 
 <p align="center">
 <img src="https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg" >
