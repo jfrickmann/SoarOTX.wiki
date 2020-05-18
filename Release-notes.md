@@ -1,3 +1,16 @@
+### 2020-05-18
+A new version with some major changes has been committed. It can <u>not</u> co-exist with the previous version. Scripts and models from this new version can <u>not</u> be mixed with previous versions.
+The main updates are:
+* It runs on "stock" OpenTX 2.3 firmware. It is thus no longer necessary to check the "lua" option and re-download firmware.
+* There is a new "Adjust" flight mode, which is used when some of the configuration menus are active.
+* Sensor management and timer control have been moved to Lua scripts. This has simplified the model file, and there are no longer the calculated sensors of past versions. Therefore, the only thing needed for setting up sensors on new models, is to run "discover new sensors".
+* An F5K model has been added. Since I do not have an F5K plane myself, it has not been flight tested. If you do flight test it, then I would appreciate to hear your feedback.
+* The [instructions](https://github.com/jfrickmann/SoarOTX/wiki) have been revised in an effort to make them more concise.
+
+I have left snapshots of the previous release here:
+* [OpenTX 2.2](https://github.com/jfrickmann/SoarOTX/raw/master/wiki/media/SoarOTX-2.2.zip)
+* [OpenTX 2.3](https://github.com/jfrickmann/SoarOTX/raw/master/wiki/media/SoarOTX-2020-05-18.zip)
+
 ### 2020-04-08
 Jumper T12 support has been added.
 ### 2020-04-07
