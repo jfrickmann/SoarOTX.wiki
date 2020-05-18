@@ -5,6 +5,7 @@ The main updates are:
 * There is a new "Adjust" flight mode, which is used when some of the configuration menus are active.
 * Sensor management and timer control have been moved to Lua scripts. This has simplified the model file, and there are no longer the calculated sensors of past versions. Therefore, the only thing needed for setting up sensors on new models, is to run "discover new sensors".
 * An F5K model has been added. Since I do not have an F5K plane myself, it has not been flight tested. If you do flight test it, then I would appreciate to hear your feedback.
+* I have decided to only post .otx files for X9D+ and Xlite transmitters, because Companion converts the files to other transmitter models. I own an X9D+ myself, and Xlite is representative for the "lite" family of transmitters with less switches than X9D and QX7. This reduces the work needed to keep the many transmitter files synchronized, and eliminates a source of error.
 * The [instructions](https://github.com/jfrickmann/SoarOTX/wiki) have been revised in an effort to make them more concise.
 
 I have left snapshots of the previous release here:
