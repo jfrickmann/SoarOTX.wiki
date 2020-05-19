@@ -1,5 +1,5 @@
 ### 2020-05-18
-A new version with some major changes has been committed. It can <u>not</u> co-exist with the previous version. Scripts and models from this new version can <u>not</u> be mixed with previous versions.
+A new version with some major changes has been released. It can <u>not</u> co-exist with the previous version. Scripts and models from this new version can <u>not</u> be mixed with previous versions.
 The main updates are:
 * It runs on "stock" OpenTX 2.3 firmware. It is thus no longer necessary to check the "lua" option and re-download firmware.
 * There is a new "Adjust" flight mode, which is used when some of the configuration menus are active.
