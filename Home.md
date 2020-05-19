@@ -1,4 +1,4 @@
-SoarOTX is a package of sailplane models for OpenTX transmitters. It provides Lua scripts for timing and score keeping, graphing of log data (e.g. altitude graphs), and model configuration. FrSky Taranis and Jumper T12 transmitters are supported, but Horus and Jumper T16 are not currently supported, due to lack of interactive Lua scripts. The following models are available:
+SoarOTX is a package of sailplane models for OpenTX transmitters. It provides Lua scripts for timing and score keeping, graphing of log data (e.g. altitude graphs), and model configuration. FrSky Taranis and Jumper T12 transmitters are supported, but Horus and T16 are not currently supported, due to lack of interactive Lua scripts. The following models are available:
 
 1. F3K - Discus Launch Glider (DLG) with flaperons. 
 1. F3K Traditional - DLG without some [special features](../wiki/3.-Using-the-SoarOTX-models#f3k-models) of the above.
