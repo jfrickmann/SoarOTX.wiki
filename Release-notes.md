@@ -1,3 +1,4 @@
+I will list important updates on this page. But if you want to see every update, please have a look at the [Commit page](https://github.com/jfrickmann/SoarOTX/commits/master).
 ### 2020-05-18
 A new version with some major changes has been released. It can <u>not</u> co-exist with the previous version. Scripts and models from this new version can <u>not</u> be mixed with previous versions.
 The main updates are:
