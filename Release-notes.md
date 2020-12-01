@@ -1,4 +1,10 @@
 I will list important updates on this page. But if you want to see every update, please have a look at the [Commit page](https://github.com/jfrickmann/SoarOTX/commits/master).
+
+### 2020-11-30
+A few minor changes.
+* V-tail channels were added to the F5K model.
+* KAPOW mix on the FxJ models is now activated by elevator down only. I found that also having worry about the airbrake stick was an unnecessary distraction.
+
 ### 2020-05-18
 A new version with some major changes has been released. It can <u>not</u> co-exist with the previous version. Scripts and models from this new version can <u>not</u> be mixed with previous versions.
 The main updates are:
