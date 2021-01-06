@@ -1,5 +1,10 @@
 I will list important updates on this page. But if you want to see every update, please have a look at the [Commit page](https://github.com/jfrickmann/SoarOTX/commits/master).
 
+### 2021-01-05
+* All key events have been changed to use the OpenTX provided virtual events. This has been done to better accommodate for the growing number of transmitter models with different button layouts. If you notice something odd with how the buttons work for your transmitter model, please let me know!
+* For OpenTX 2.3.11 and above, sensors like e.g. Alt can now be reset from the Lua script. Therefore, there is no internally reset Alti sensor anymore, if you use firmware 2.3.11 and above.
+* I made a small fix for logging with the F3K models, to alleviate a problem where it could not separate different flights with short turnaround between.
+
 ### 2020-11-30
 A few minor changes.
 * V-tail channels were added to the F5K model.
