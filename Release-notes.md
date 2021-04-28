@@ -1,5 +1,12 @@
 I will list important updates on this page. But if you want to see every update, please have a look at the [Commit page](https://github.com/jfrickmann/SoarOTX/commits/master).
 
+### 2021-04-27
+I added an F3K model with a full house wing. It uses the same mixes and configuration as the J models.
+
+I moved the new model and the F5K model to a file named X9D+untested.otx, because I have not flight tested them, and I have not had any confirmations from users that they work.
+
+I also fixed a minor error in the flaperon mix for the J models. Aileron -> Flaps mix was supposed to go to zero for full flaps, but did not. If you want to update an existing model, then delete the two existing mixer lines on CH32, and copy over the three new mixer lines from the current FxJ template.
+
 ### 2021-01-05
 * All key events have been changed to use the OpenTX provided virtual events. This has been done to better accommodate for the growing number of transmitter models with different button layouts. If you notice something odd with how the buttons work for your transmitter model, please let me know!
 * For OpenTX 2.3.11 and above, sensors like e.g. Alt can now be reset from the Lua script. Therefore, there is no internally reset Alti sensor anymore, if you use firmware 2.3.11 and above.
