@@ -2,6 +2,8 @@
 Please refer to the [EdgeTX Installation Guide](https://github.com/EdgeTX/edgetx.github.io/wiki/EdgeTX-Installation-Guide).
 And notice that EdgeTX has had a lot of new features added, and is under very active development. So I would personally recommend that you start out with an older and not too precious plane when you test it out - just in case!
 
+Also, you should go for EdgeTX 2.5, rather than e.g. the latest nightly build. Please remember to also get the SD card contents. Especially the LibGUI widget that contains a Lua library, which is needed for SoarETX.
+
 # Getting SoarETX
 SoarETX is just my name for the color screen models and scripts in SoarOTX. But since it is still in the early development phase, I have not yet merged it in with the main branch, but you can download it [here](https://github.com/jfrickmann/SoarOTX/archive/refs/heads/SoarETX.zip).
 
