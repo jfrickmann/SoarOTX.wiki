@@ -1,3 +1,5 @@
+This project is still in early development, but if you want to be on the Edge, please feel free to test it out!
+
 # Getting EdgeTX
 Please refer to the [EdgeTX Installation Guide](https://github.com/EdgeTX/edgetx.github.io/wiki/EdgeTX-Installation-Guide).
 And notice that EdgeTX has had a lot of new features added, and is under very active development. So I would personally recommend that you start out with an older and not too precious plane when you test it out - just in case!
