@@ -12,7 +12,7 @@ SoarOTX is a package of sailplane models for OpenTX transmitters. It provides Lu
 | The models marked `untested` above have not been flight tested by me (because I do not own such models), and I have not received feedback from any users confirming that they work. <br> ```So if you try them out, please let me know - also if everything works!``` |
 | :-- |
 -->
-Please read this Wiki carefully, and if you have any questions afterwards, feel free to ask me at my threads on RCGroups ([F3K](https://www.rcgroups.com/forums/showthread.php?2578134-F3K-programs-for-OpenTX-transmitters#post33675170), [F5J and F5K](https://www.rcgroups.com/forums/showthread.php?3061554-F5J-and-F5K-programs-for-OpenTX-transmitters) or [F3J and F3-RES](https://www.rcgroups.com/forums/showthread.php?3158853-F3J-and-F3RES-programs-for-OpenTX-transmitters#post40468913)), or on the [SoarOTX Facebook page](https://www.facebook.com/SoarOTX).
+Please read this Wiki carefully, and if you have any questions afterwards, feel free to ask me at my threads on RCGroups ([F3K](https://www.rcgroups.com/forums/showthread.php?2578134-F3K-programs-for-OpenTX-transmitters#post33675170), [F5J and F5K](https://www.rcgroups.com/forums/showthread.php?3061554-F5J-and-F5K-programs-for-OpenTX-transmitters) or [F3J and F3-RES](https://www.rcgroups.com/forums/showthread.php?3158853-F3J-and-F3RES-programs-for-OpenTX-transmitters#post40468913)).
 
 <p align="center">
 <img src="https://github.com/jfrickmann/SoarOTX/blob/master/wiki/media/Lua-girl.jpg" >
